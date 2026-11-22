@@ -1,5 +1,35 @@
 [
   {
+    "id": "radar-0056552be3132638",
+    "title": "三个月做出20万条广告，这家华人 AI 公司开始替商家管广告投放了",
+    "url": "https://www.woshipm.com/chuangye/6497546.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-b3507d475a9cf0c1",
+    "title": "AI Shopping Tools Deliver Mixed Results in Black Friday Tests",
+    "url": "https://cwibc.co.id/en/ai-black-friday-shopping-tests",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-cf3f1047912a7524",
+    "title": "Daydream – AI Fashion Shopping Agent, Personalized Search & Virtual Try-On",
+    "url": "https://quasa.io/video/daydream-ai-fashion-shopping-agent-personalized-search-virtual-try-on",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-40e42e6942ba2565",
+    "title": "Muse to Shop Walmart and Query Its AI Sparky, Analyst Says",
+    "url": "https://fourweekmba.com/ai-muse-to-shop-walmart-and-query-its-ai-sparky-analyst-says/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-2195bea7673b1f47",
+    "title": "5大场景实测Kling Image 4.0，一句话直出电商长图+原生8K",
+    "url": "https://www.woshipm.com/ai/6497881.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-e388667fa0e4c6de",
     "title": "AI Is the New Search. Here’s How Retailers Win the Answer",
     "url": "https://www.bain.com/insights/ai-is-the-new-search-heres-how-retailers-win-the-answer/",
@@ -18,9 +48,27 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-beef88cfe6e86c45",
+    "title": "AI shopping models failed 42.8% of Visa benchmark runs",
+    "url": "https://streamlinefeed.co.ke/news/ai-shopping-models-failed-428-of-visa-benchmark-runs",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-a36e17d48c85df3b",
+    "title": "Closing the trust gap: How to properly implement AI shopping agents",
+    "url": "https://www.scworld.com/resource/closing-the-trust-gap-how-to-properly-implement-ai-shopping-agents",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-616c1d4469a6ee2f",
     "title": "Adyen Opens Agentic Checkout to Klarna in First Non-Card Deal",
     "url": "https://www.financexmagazine.com/post/adyen-opens-agentic-checkout-to-klarna-in-first-non-card-deal",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-71dbf670e71c0fdf",
+    "title": "66.7%的人用AI辅助下单？年轻人的购物搭子正在变成一个对话框_商业资讯",
+    "url": "https://bank.stockstar.com/IG2026112100013955.shtml",
     "status": "evidence_question"
   },
   {
@@ -54,9 +102,33 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-69f19de802fd5089",
+    "title": "AI shopping queries favour five big retailers in Australia",
+    "url": "https://ecommercenews.com.au/story/ai-shopping-queries-favour-five-big-retailers-in-australia",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-bf1063bf8b666288",
     "title": "Walmart’s Sparky AI Usage Jumps 129% as Annual Outlook Rises",
     "url": "https://www.unite.ai/walmarts-sparky-ai-usage-jumps-129-as-annual-outlook-rises/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-909342bb0a9b8c04",
+    "title": "华为星芒OSTA新机AI交互功能曝光：购物问“小艺”可直接下单京东商品_行业动态",
+    "url": "https://news.pedaily.cn/20261120/143776.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-678a0cd7c9d40adb",
+    "title": "Adyen Recruits Klarna for Payments on Adyen Agentic",
+    "url": "https://www.digitaltransactions.net/adyen-recruits-klarna-for-payments-on-adyen-agentic/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-52d5fd8ac229974a",
+    "title": "Something for the Weekend - Black Frid-AI is here! Nothing personal, but consumers are giving no thanks to agents taking over Holiday shopping",
+    "url": "https://diginomica.com/something-weekend-black-frid-ai-here-nothing-personal-consumers-are-giving-no-thanks-agents-taking",
     "status": "evidence_question"
   },
   {
@@ -72,9 +144,21 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-42a90f07f5eee963",
+    "title": "速卖通双11中国商家狂揽全球订单：品牌成交大涨近50%，美巴创历史新高",
+    "url": "https://www.leiphone.com/category/industrynews/PyCDSvzY37FZLkZA.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-b8f8745f9c2fc063",
     "title": "京东AI Agent与华为打通AI生态，用星芒新机AI助手可直接下单京东商品_产经_资讯频道",
     "url": "https://www.xyxww.com.cn/jhtml/chanj/103923.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-b362466d2aba29a2",
+    "title": "Visa发布首个AI购物行业基准测试，近半数测试失败",
+    "url": "https://www.mpaypass.com.cn/news/202611/20151206.html",
     "status": "evidence_question"
   },
   {
@@ -114,6 +198,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-81d228000fd09428",
+    "title": "How Is Shopify Inc. (TSX:SHOP) Positioning Its Merchants for AI Agent Shopping?",
+    "url": "https://kalkinemedia.com/ca/stocks/bluechip/how-is-shopify-inc-tsxshop-positioning-its-merchants-for-ai-agent-shopping",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-e8b3256e8d0c62dc",
     "title": "Top Ecommerce Fraud Risks for 2027",
     "url": "https://www.practicalecommerce.com/top-ecommerce-fraud-risks-for-2027",
@@ -141,6 +231,12 @@
     "id": "radar-d4efb965060f5e90",
     "title": "ChatGPT杀入电商，中国卖家先别急着\"开店\"!",
     "url": "https://www.globalpod.cn/article/5294",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-a6814b44e53bbfb1",
+    "title": "Shopify：AI入口重塑流量版图独立品牌、小众商品迎来突围机遇|黑五微访谈- 跨境电商",
+    "url": "https://www.ebrun.com/20261119/721637.shtml",
     "status": "evidence_question"
   },
   {
@@ -1416,6 +1512,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-86149eb3a1fd4a82",
+    "title": "零售日报：京东双11服务订单1.5亿超2000万件AI产品加速渗透消费端- 栏目",
+    "url": "https://m.ebrun.com/718066.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-d3a110fd55ca3ccf",
     "title": "一双鞋被买走背后，AI如何量化重构零售经营？",
     "url": "https://www.21jingji.com/article/20261102/herald/0dbdc4c892d3aaabcd71830925b9d49c.html",
@@ -2598,6 +2700,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-fd8d16599e2d2a26",
+    "title": "跨境电商周报：Shopify全面拥抱AI购物智能体；SHEIN物流管控持续收紧",
+    "url": "https://www.ebrun.com/20261018/714729.shtml",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-2ffe9acbf69c23a9",
     "title": "OpenAI下线对话内下单功能：智能体商务首回合遇阻，电商履约与结账仍由平台掌握",
     "url": "https://www.huxiu.com/article/4898348.html",
@@ -3297,6 +3405,12 @@
     "id": "radar-b46388607ecf70f7",
     "title": "Shopify AI 购物代理如今不仅能浏览，还能下单",
     "url": "https://www.remio.ai/zh/post/shopify-ai-shopping-agents-can-now-buy-not-just-browse-zh",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ff0c121f2dd5c9b5",
+    "title": "eBay, Walmart and Etsy limit AI shopping automation beyond buyer consent",
+    "url": "https://superpowerdaily.com/posts/ebay-walmart-and-etsy-limit-ai-shopping-automation-beyond-buyer-consent",
     "status": "evidence_question"
   },
   {
@@ -4440,6 +4554,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-f2bf063c1772b4cf",
+    "title": "紫鸟不只是“管账号“：跨境电商 AI 运营的真实底座",
+    "url": "https://www.csdn.net/article/2026-07-28/163280937",
+    "status": "evidence_question"
+  },
+  {
     "id": "2026-09-01-pymnts-com-global-digital-shopp-ed73b3bba4",
     "title": "Global Digital Shopping Index: The Agentic Commerce Deep Dive",
     "url": "https://www.pymnts.com/report/study/global-digital-shopping-index-agentic-commerce-deep-dive/",
@@ -4449,6 +4569,24 @@
     "id": "radar-a6a16d4a2899b429",
     "title": "Agentic commerce is going to require rethinking consumer payments",
     "url": "https://www.americanbanker.com/payments/opinion/agentic-commerce-is-going-to-require-rethinking-consumer-payments",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-671c0b8f0930b690",
+    "title": "Adyen on Agentic Commerce: The AI Was Never the Hard Part",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/adyen-on-agentic-commerce-the-ai-was-never-the-hard-part/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-b946f4704dc9c1e1",
+    "title": "New York's top financial regulator zeroing in on agentic commerce",
+    "url": "https://www.americanbanker.com/payments/news/new-york-financial-regulator-zeroing-in-on-agentic-commerce",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3911df558b17ad9e",
+    "title": "Newegg Launches a New Conversational AI Shopping Experience on Newegg.com",
+    "url": "https://www.businesswire.com/news/home/20260626403366/en/Newegg-Launches-a-New-Conversational-AI-Shopping-Experience-on-Newegg.com",
     "status": "evidence_question"
   },
   {
