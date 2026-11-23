@@ -1,5 +1,83 @@
 [
   {
+    "id": "radar-52366dc841c9aeaf",
+    "title": "Market share no longer guarantees retailers a place in AI shopping answers, Bain & Company research",
+    "url": "https://retailtechinnovationhub.com/home/2026/11/23/market-share-no-longer-guarantees-retailers-a-place-in-ai-shopping-answers-bain-company-research",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-0046c896dfc5145e",
+    "title": "Startup Pretxt secures seed funding to supervise AI agents and stop AI going rogue for retail",
+    "url": "https://retailtechinnovationhub.com/home/2026/11/23/startup-pretxt-secures-seed-funding-to-supervise-ai-agents-and-stop-ai-going-rogue-for-retail",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-6bcaf338ac357308",
+    "title": "Former Alibaba exec's AI powered startup Everful bags funding to connect retailers with Chinese factories",
+    "url": "https://retailtechinnovationhub.com/home/2026/11/23/former-alibaba-execs-ai-powered-startup-everful-bags-funding-to-connect-retailers-with-chinese-factories",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-db0e8785823656fa",
+    "title": "Hotel Chocolat taps conversational AI ahead of Christmas rush: last week’s biggest retail technology plays",
+    "url": "https://retailtechinnovationhub.com/home/2026/11/23/hotel-chocolat-taps-conversational-ai-ahead-of-christmas-rush-last-weeks-biggest-retail-technology-plays",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-169b0d274e1648ed",
+    "title": "UK retailers lag on AI shopping readiness, study finds",
+    "url": "https://itbrief.co.uk/story/uk-retailers-lag-on-ai-shopping-readiness-study-finds",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-12ea09dc05c42d24",
+    "title": "New Agentic Commerce Guide Launches as 22% Report Blocked Purchases",
+    "url": "https://www.martechcube.com/new-agentic-commerce-guide-launches-as-22-report-blocked-purchases/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-cf979a6d66babd6b",
+    "title": "Australia weighs consumer protections for AI shopping agents and personalized pricing",
+    "url": "https://pressinsider.com/policy/australia-consumer-protection-laws-ai-shopping-agents-surveillance-pricing/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-48e5d60888bedfcc",
+    "title": "Agentic Commerce is Coming for Your Bank's Balance Sheet. Is Your Fraud Strategy Ready?",
+    "url": "https://thefinancialbrand.com/news/payments-trends/agentic-commerce-is-coming-for-your-banks-balance-sheet-is-your-fraud-strategy-ready-200831",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-a8b1e060b6f90738",
+    "title": "Adyen adds Klarna to AI agent checkout",
+    "url": "https://thepaypers.com/payments/news/adyen-adds-klarna-as-a-non-card-method-for-ai-agent-checkout",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ea43b0fbbe5bce4e",
+    "title": "SK 集团会长崔泰源决定支付全部 9440 亿韩元财产分割款，以终结离婚纠纷",
+    "url": "https://www.ithome.com/1/030/933.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-589ee7474e924d69",
+    "title": "Adyen and Klarna Expand Agentic Commerce Beyond Traditional Card Payments",
+    "url": "https://paymentsindustryintelligence.com/adyen-and-klarna-expand-agentic-commerce/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-73de122602a55c7c",
+    "title": "Brands Lose AI Shopping Visibility Despite Market Share",
+    "url": "https://wisevoter.com/world/2026/11/23/market-share-no-guarantee-ai-shopping-visibility",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-599ec3a9c12f02c6",
+    "title": "Meta Muse can now do your Black Friday shopping at Walmart",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-0056552be3132638",
     "title": "三个月做出20万条广告，这家华人 AI 公司开始替商家管广告投放了",
     "url": "https://www.woshipm.com/chuangye/6497546.html",
@@ -57,6 +135,12 @@
     "id": "radar-a36e17d48c85df3b",
     "title": "Closing the trust gap: How to properly implement AI shopping agents",
     "url": "https://www.scworld.com/resource/closing-the-trust-gap-how-to-properly-implement-ai-shopping-agents",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3a49a17eeb1d0e3b",
+    "title": "Adyen Ties Klarna Into AI Checkout While Visa Vets the Agents Behind It",
+    "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/adyen-ties-klarna-into-ai-checkout-while-visa-vets-the-agents-behind-it/70542864",
     "status": "evidence_question"
   },
   {
@@ -144,12 +228,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-42a90f07f5eee963",
-    "title": "速卖通双11中国商家狂揽全球订单：品牌成交大涨近50%，美巴创历史新高",
-    "url": "https://www.leiphone.com/category/industrynews/PyCDSvzY37FZLkZA.html",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-b8f8745f9c2fc063",
     "title": "京东AI Agent与华为打通AI生态，用星芒新机AI助手可直接下单京东商品_产经_资讯频道",
     "url": "https://www.xyxww.com.cn/jhtml/chanj/103923.html",
@@ -201,6 +279,12 @@
     "id": "radar-81d228000fd09428",
     "title": "How Is Shopify Inc. (TSX:SHOP) Positioning Its Merchants for AI Agent Shopping?",
     "url": "https://kalkinemedia.com/ca/stocks/bluechip/how-is-shopify-inc-tsxshop-positioning-its-merchants-for-ai-agent-shopping",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-15df07bec9fa48ab",
+    "title": "Google AI Overviews Dominate U.S. Shopping Searches",
+    "url": "https://wisevoter.com/world/us/2026/11/19/google-ai-overviews-us-shopping-searches-holiday",
     "status": "evidence_question"
   },
   {
@@ -315,6 +399,12 @@
     "id": "radar-fefbeae8a268839b",
     "title": "Adobe数据：AI导流购物者转化率高出90% 一年内逆转- AI",
     "url": "https://www.ebrun.com/20261118/721405.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e8cefc54b2e4e4aa",
+    "title": "Supercite Study: 84% of AI Shopping Answers Change in One Day",
+    "url": "https://explainx.ai/blog/supercite-ai-shopping-answers-change-84-percent-study-november-2026",
     "status": "evidence_question"
   },
   {
@@ -444,6 +534,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-7542154742b37522",
+    "title": "Artificial Intelligence in Retail and Small Business CRM Data Architecture",
+    "url": "https://northpennnow.com/news-from-our-partners/artificial-intelligence-in-retail-and-small-business-crm-data-architecture/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-1d879eba4ed4a20a",
     "title": "OpenAI ChatGPT Wallet: AI Agent Payments and Features",
     "url": "https://thedigitalbriefnews.com/openai-chatgpt-wallet-ai-agent-payments/",
@@ -549,6 +645,12 @@
     "id": "radar-9a680618eb5a1a73",
     "title": "Amazon Eyes Products It Doesn't Sell in AI Shopping Tussle",
     "url": "https://www.tradingview.com/news/gurufocus:efb0039fa094b:0-amazon-eyes-products-it-doesn-t-sell-in-ai-shopping-tussle/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-b1acf24762778445",
+    "title": "Amazon launches Alexa for Shopping in India with personalised AI shopping assistance",
+    "url": "https://www.mobigyaan.com/amazon-alexa-for-shopping-india",
     "status": "evidence_question"
   },
   {
@@ -801,6 +903,12 @@
     "id": "radar-4d6475a863e4c601",
     "title": "Qoo10 Japan shoppers able to try on colour contact lenses and scan their skin with Perfect Corp. technology",
     "url": "https://retailtechinnovationhub.com/home/2026/11/10/qoo10-japan-shoppers-able-to-try-on-colour-contact-lenses-and-scan-their-skin-with-perfect-corp-technology",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-eec8455d1c77038c",
+    "title": "eBay Blocks Muse Agents — Agentic Shopping Hits a Wall",
+    "url": "https://explainx.ai/blog/ebay-blocks-third-party-ai-agents-browsing-shopping-2026",
     "status": "evidence_question"
   },
   {
@@ -1152,6 +1260,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-1ad1c11c5718d66f",
+    "title": "Walmart ramps up Sparky features in time for the holidays",
+    "url": "https://finance.yahoo.com/technology/ai/articles/walmart-ramps-sparky-features-time-180100512.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-4ff48e337b428c51",
     "title": "国行苹果AI首批接入得物，手机拍摄可直接搜索商品",
     "url": "https://www.bjnews.com.cn/detail/1793797653129303.html",
@@ -1221,6 +1335,12 @@
     "id": "radar-a7b067ca27322d1c",
     "title": "How to optimize for ChatGPT shopping",
     "url": "https://www.semrush.com/blog/optimize-for-chatgpt-shopping/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-12970870e56e12a8",
+    "title": "PayPal's AI Checkout Bet Shows Up In Its Earnings For The First Time",
+    "url": "https://startupfortune.com/paypals-ai-checkout-bet-shows-up-in-its-earnings-for-the-first-time/",
     "status": "evidence_question"
   },
   {
@@ -1518,6 +1638,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-967c55ea5cf0c805",
+    "title": "Nestlé Purina, Haleon Execs Discuss Consumer Control in AI-Guided Commerce Landscape",
+    "url": "https://consumergoods.com/nestle-purina-haleon-execs-discuss-consumer-control-ai-guided-commerce-landscape",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-d3a110fd55ca3ccf",
     "title": "一双鞋被买走背后，AI如何量化重构零售经营？",
     "url": "https://www.21jingji.com/article/20261102/herald/0dbdc4c892d3aaabcd71830925b9d49c.html",
@@ -1527,6 +1653,12 @@
     "id": "radar-8f71808473972b74",
     "title": "Who will be the AI winners this holiday season?: last week's most read retail technology articles",
     "url": "https://retailtechinnovationhub.com/home/2026/11/1/who-will-be-the-ai-winners-this-holiday-season-last-weeks-most-read-retail-technology-articles",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-c1af8da48a10493c",
+    "title": "拼多多财报电话会不提AI布局，内部招聘大模型人才并押注低成本电商",
+    "url": "https://www.huxiu.com/article/4902183.html",
     "status": "evidence_question"
   },
   {
@@ -1635,6 +1767,12 @@
     "id": "radar-c77df846444c4bfa",
     "title": "Shopify Connects AI Shopping Agents to Merchant Checkout",
     "url": "https://www.pymnts.com/news/payment-methods/2026/shopify-embraces-visa-and-mastercard-agentic-payment-tech/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-dcc16f1b505de892",
+    "title": "Secret SantAI? Visa Survey Finds Americans Quietly Turning to AI for Holiday Shopping Help",
+    "url": "https://www.crypto-reporter.com/newsfeed/secret-santai-visa-survey-finds-americans-quietly-turning-to-ai-for-holiday-shopping-help-132907/",
     "status": "evidence_question"
   },
   {
@@ -2061,6 +2199,12 @@
     "id": "radar-a3ff0fcd1749d0f4",
     "title": "宝妈把购物车交给AI，母婴品牌该慌吗？|二问CBIS · 行业大辩论（第二期）",
     "url": "https://timeline.sohu.com/news/3poyDcNSLT",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8ad0bb72d6fa4310",
+    "title": "Vizby 收购案让 Swap Commerce 布局 AI 购物发现",
+    "url": "https://www.remio.ai/zh/post/vizby-acquisition-gives-swap-commerce-a-stake-in-ai-shopping-discovery-zh",
     "status": "evidence_question"
   },
   {
@@ -4563,6 +4707,18 @@
     "id": "2026-09-01-pymnts-com-global-digital-shopp-ed73b3bba4",
     "title": "Global Digital Shopping Index: The Agentic Commerce Deep Dive",
     "url": "https://www.pymnts.com/report/study/global-digital-shopping-index-agentic-commerce-deep-dive/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-eddb31ed79f4b237",
+    "title": "AI试衣间，如何成为拯救女装的超高退货率的救世主？",
+    "url": "https://36kr.com/p/3896745373484163",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-869d7e26263f138e",
+    "title": "大规模自动化恶意利用：智能体 AI 重塑电商安全",
+    "url": "https://www.akamai.com/zh/blog/security/smash-grab-scale-agentic-ai-reshaping-threat-commerce",
     "status": "evidence_question"
   },
   {

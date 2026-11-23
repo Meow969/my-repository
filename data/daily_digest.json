@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-22",
-  "generatedAt": "2026-11-22T18:36:52+08:00",
-  "newCount": 19,
+  "date": "2026-11-23",
+  "generatedAt": "2026-11-23T19:38:25+08:00",
+  "newCount": 25,
   "title": "先读这几条，再形成判断",
   "articleIds": [
+    "radar-52366dc841c9aeaf",
     "radar-e388667fa0e4c6de",
-    "radar-5b1f9ee169bac14b",
     "radar-0056552be3132638",
-    "radar-10d91ff94bd0a293",
-    "radar-86c56b786e3e51f6"
+    "radar-119a2fa76fc1edc7",
+    "radar-eec11720fb40c2d1"
   ],
   "insightIds": [
     "echo-survey-to-behavior",
