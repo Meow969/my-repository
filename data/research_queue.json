@@ -1,5 +1,71 @@
 [
   {
+    "id": "radar-0f4404318fe69793",
+    "title": "Kohl’s Deploys AI Assistant, On-Demand Delivery, Flexible Payments for Holidays",
+    "url": "https://www.pymnts.com/earnings/2026/kohls-deploys-ai-assistant-on-demand-delivery-flexible-payments-for-holidays/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-40a77ad90a76b4a8",
+    "title": "Asos steps into the future of shopping as fast fashion giant taps Meta Muse AI tool",
+    "url": "https://retailtechinnovationhub.com/home/2026/11/25/asos-steps-into-the-future-of-shopping-as-fast-fashion-giant-taps-meta-muse-ai-tool",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-c4459b07a7970020",
+    "title": "Ocado Retail lines up alongside UK launch partners like Sainsbury's as Meta Muse AI product goes live",
+    "url": "https://retailtechinnovationhub.com/home/2026/11/25/ocado-retail-lines-up-alongside-uk-launch-partners-like-sainsburys-as-meta-muse-ai-product-goes-live",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-bdba89122e2daa15",
+    "title": "Authentic Brands Group taps Genesys AI powered tools in bid to simplify global commerce",
+    "url": "https://retailtechinnovationhub.com/home/2026/11/25/authentic-brands-group-taps-genesys-ai-powered-tools-in-bid-to-simplify-global-commerce",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-dd4666eac3c319f0",
+    "title": "When Every Payments Company Has AI, What Separates the Winners?",
+    "url": "https://www.pymnts.com/news/payments-innovation/2026/when-every-payments-company-has-ai-what-separates-the-winners/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-24512561a74987ae",
+    "title": "Beyond Browsing: How AI Agents Are Rewriting the Rules of Cyber Week Shopping in ANZ",
+    "url": "https://www.salesforce.com/au/news/stories/cyber-week-ai-sales-australia-newzealand-2026/?bc=OTH",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3d37596b9eea9e8b",
+    "title": "AI陪练法则：拿电商场景，跑出一篇有密度的文章",
+    "url": "https://www.woshipm.com/ai/6500252.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ffacba9dbae00aef",
+    "title": "豆包购物，要来了",
+    "url": "https://m.sohu.com/a/1106285552_163278?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1522dca02613489e",
+    "title": "A股热点前瞻丨6G部省协同试点启动；豆包灰度测试AI购物；英伟达联手脑机接口公司",
+    "url": "https://www.21jingji.com/article/20261125/herald/dd3e1eef809d7586874f2954d3502bf3.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-7b6be001d49c465e",
+    "title": "Australian retailers adopt AI ahead of Black Friday",
+    "url": "https://ecommercenews.com.au/story/australian-retailers-adopt-ai-ahead-of-black-friday",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8245f30d6003dbbf",
+    "title": "豆包商品卡怎么出？我们把出卡逻辑扒了一遍",
+    "url": "https://newrank.cn/article/detail/34866",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-764d1c9ebf68261b",
     "title": "E-commerce outsourcing Philippines: how agentic AI changes staffing, pricing, and operations in 2027",
     "url": "https://retailtechinnovationhub.com/home/2026/11/24/e-commerce-outsourcing-philippines-how-agentic-ai-changes-staffing-pricing-and-operations-in-2027",
@@ -24,9 +90,81 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-7a78b23ea7620b2a",
-    "title": "公积金智能化应用创新案例发布，支付宝参与共建",
-    "url": "https://www.leiphone.com/category/industrynews/ICe6gznRO80vcMxl.html",
+    "id": "radar-df66cbc98c6fcff2",
+    "title": "卫哲：AI将重构电商入口，快则两年慢则三年出现综合性C端AI电商格局",
+    "url": "https://www.huxiu.com/article/4908173.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-18c7f83085125929",
+    "title": "AI shopping needs a correction process",
+    "url": "https://www.smartbrief.com/original/ai-shopping-needs-a-correction-process",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1bf2b87911a1adca",
+    "title": "Most Gen Z Open to AI for Holiday Shopping",
+    "url": "https://wisevoter.com/world/us/2026/11/23/gen-z-open-to-ai-holiday-shopping",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5a5764a6c65becfb",
+    "title": "拼多多Q3营收1083亿豆包电商抽佣10% | 邦小白日报- 栏目",
+    "url": "https://m.ebrun.com/722971.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-c85b0ae81d27c80a",
+    "title": "豆包App灰测“豆包购物”：配有一级入口，与抖音商城直连",
+    "url": "https://www.jiemian.com/article/15366926.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f5368d0b7e25b9ee",
+    "title": "抽佣10% 7折补贴券…豆包电商的第一笔账怎么算？",
+    "url": "https://www.ebrun.com/20261124/722962.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ced0d01689c14f78",
+    "title": "AI对话购物新体验来了，豆包灰度测试“豆包购物”！网友：AI 的尽头是购物……",
+    "url": "https://www.sohu.com/a/1105891802_121448078",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-11b6c456fa3abca2",
+    "title": "豆包App灰测“豆包购物”功能 配有一级入口并整合抖音电商实现AI对话购物闭环",
+    "url": "https://news.pconline.com.cn/2186/21861415.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-4df558a474736706",
+    "title": "Agentic Commerce Raises New Fraud Risks for Banks and Credit Unions",
+    "url": "https://evotek.vn/en/agentic-commerce-raises-new-fraud-risks-for-banks-and-credit-unions/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-7968286fd8192716",
+    "title": "Stitch Fix Broadens AI's Role in Its Personalized Shopping Strategy",
+    "url": "https://finance.yahoo.com/technology/ai/articles/stitch-fix-broadens-ais-role-140200731.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-54c6154587c78ef4",
+    "title": "豆包App灰测豆包购物 一级入口直连抖音商城",
+    "url": "https://www.itsdw.cn/news/51916.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-841fe6b2628103c4",
+    "title": "All eyes on AI: What’s at stake for brands, retailers and clinical trials?",
+    "url": "https://www.nutraingredients.com/Article/2026/11/24/the-ai-race-intensifies-whats-in-for-personalized-nutrition-and-clinical-trials/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-836c9f7de1f216bd",
+    "title": "豆包灰测购物一级入口，抖音电商拓展AI获客渠道",
+    "url": "https://wallstreetcn.com/articles/3786600",
     "status": "evidence_question"
   },
   {
@@ -51,6 +189,12 @@
     "id": "radar-db0e8785823656fa",
     "title": "Hotel Chocolat taps conversational AI ahead of Christmas rush: last week’s biggest retail technology plays",
     "url": "https://retailtechinnovationhub.com/home/2026/11/23/hotel-chocolat-taps-conversational-ai-ahead-of-christmas-rush-last-weeks-biggest-retail-technology-plays",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-7b9f005f0cf62f16",
+    "title": "Test Your Ecommerce Site for AI Access",
+    "url": "https://www.practicalecommerce.com/test-your-ecommerce-site-for-ai-access",
     "status": "evidence_question"
   },
   {
@@ -81,6 +225,12 @@
     "id": "radar-a8b1e060b6f90738",
     "title": "Adyen adds Klarna to AI agent checkout",
     "url": "https://thepaypers.com/payments/news/adyen-adds-klarna-as-a-non-card-method-for-ai-agent-checkout",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-725e3d86d45a24a2",
+    "title": "Agentic checkout: ChatGPT and Gemini agents can now pay",
+    "url": "https://homeofdirectcommerce.com/news/ai-round-up-agentic-checkout/",
     "status": "evidence_question"
   },
   {
@@ -249,6 +399,12 @@
     "id": "radar-cd7e0de0fa3d32e6",
     "title": "Market share no longer guarantees a place in AI shopping answers, the new retail battleground--Bain & Company",
     "url": "https://www.prnewswire.com/news-releases/market-share-no-longer-guarantees-a-place-in-ai-shopping-answers-the-new-retail-battlegroundbain--company-302946221.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-54c6f6be0683c575",
+    "title": "Visa Expands Agentic Ready Programme to Accelerate AI Commerce Adoption",
+    "url": "https://paymentsindustryintelligence.com/visa-expands-agentic-ready-programme-for-ai-commerce/",
     "status": "evidence_question"
   },
   {
@@ -552,6 +708,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-276ffbb8ab668e96",
+    "title": "突发，ChatGPT开始搞电商",
+    "url": "https://news.qq.com/rain/a/20261116A09MG000",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-aea083c047e1d315",
     "title": "Target's AI Commerce Partnerships Open New Customer Opportunities",
     "url": "https://fr.tradingview.com/news/zacks:5763e5f88094b:0-target-s-ai-commerce-partnerships-open-new-customer-opportunities/",
@@ -561,6 +723,12 @@
     "id": "radar-7542154742b37522",
     "title": "Artificial Intelligence in Retail and Small Business CRM Data Architecture",
     "url": "https://northpennnow.com/news-from-our-partners/artificial-intelligence-in-retail-and-small-business-crm-data-architecture/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8624b495c3e77bf6",
+    "title": "OpenAI: ChatGPT Wallet Introduces Secure AI Agent Payments With American Express, Mastercard And Visa",
+    "url": "https://pulse2.com/openai-chatgpt-wallet-introduces-secure-ai-agent-payments-with-american-express-mastercard-and-visa/",
     "status": "evidence_question"
   },
   {
@@ -1470,6 +1638,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-cecfd77983b431e8",
+    "title": "CrediMax and Mastercard Partner to Bring AI-Powered Agentic Commerce to Bahrain Merchants",
+    "url": "https://fintechgate.net/256434",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-232e5fdf255b76ae",
     "title": "AI Agents Could Control 5% of Cross-Border Payments. Who Controls Them?",
     "url": "https://www.pymnts.com/news/payments-innovation/2026/ai-agents-could-control-5percent-of-cross-border-payments-who-controls-them/",
@@ -2160,6 +2334,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-a644952f3eefd4a5",
+    "title": "沃尔玛是如何做电商AI的",
+    "url": "https://www.36kr.com/p/4042824895616648",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-750eabe358901eb4",
     "title": "When AI Changes Product Discovery, Measurement Has to Catch Up",
     "url": "https://itbrief.asia/story/when-ai-changes-product-discovery-measurement-has-to-catch-up",
@@ -2169,12 +2349,6 @@
     "id": "radar-6e8e52836180ee4d",
     "title": "AI的双11迷局：商家忙买单，用户只薅羊毛",
     "url": "https://k.sina.com.cn/article_5953190046_162d6789e06703ve0i.html?from=tech",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-ca6a6a7458bef219",
-    "title": "沃尔玛电商AI布局全解析：零售巨头如何用AI技术重塑线上购物体验",
-    "url": "https://eu.36kr.com/zh/p/4042824895616648",
     "status": "evidence_question"
   },
   {
@@ -4719,6 +4893,12 @@
     "id": "daily-2026-08-22-d0935ce5172bc8",
     "title": "PointAI, AI Partner to Aditya Birla Fashion, Eyes Rollout of One-Second Virtual Try-On Technology Across ABFRL Stores",
     "url": "https://www.bignewsnetwork.com/news/279257884/pointai-ai-partner-to-aditya-birla-fashion-eyes-rollout-of-one-second-virtual-try-on-technology-across-abfrl-stores",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-73de5010b2a44e70",
+    "title": "【数智周报】阿里再调业务架构：电商合并、云芯片整合、千问分拆为独立子公司；宇树科技登陆科创板；传Anthropic年化营收突破650亿美元……",
+    "url": "https://news.futunn.com/post/78079082",
     "status": "evidence_question"
   },
   {
