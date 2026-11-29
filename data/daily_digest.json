@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T19:15:15+08:00",
-  "newCount": 31,
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T19:21:33+08:00",
+  "newCount": 26,
   "title": "先读这几条，再形成判断",
   "articleIds": [
     "radar-6476e02d1e11df97",
@@ -18,7 +18,6 @@
     "echo-authorization-scope",
     "echo-upstream-fraud",
     "echo-agent-vs-merchant-permission",
-    "echo-after-payment-outcome",
     "echo-offsite-attribution",
     "echo-feed-visibility",
     "echo-adopt-vs-build",
