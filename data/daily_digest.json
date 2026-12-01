@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T20:48:15+08:00",
-  "newCount": 29,
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T04:16:17+08:00",
+  "newCount": 31,
   "title": "先读这几条，再形成判断",
   "articleIds": [
-    "radar-6239dec6668dd022",
-    "radar-527f2955d01f2e54",
-    "radar-6476e02d1e11df97",
+    "radar-019909c25d9f3fc7",
+    "radar-18e422e8e3da6355",
+    "radar-f3c961e06a5a0978",
     "radar-e2a24e7068b3cb0a",
-    "radar-0f4404318fe69793"
+    "radar-6476e02d1e11df97"
   ],
   "insightIds": [
     "echo-survey-to-behavior",
@@ -23,7 +23,6 @@
     "echo-adopt-vs-build",
     "echo-source-trust",
     "echo-voice-to-action",
-    "echo-adoption-vs-delivery",
     "echo-returns-recommendation",
     "echo-deep-research-handoff",
     "echo-constraint-evaluation",
@@ -66,8 +65,8 @@
     "spark-radar-3feae84bb92744a4",
     "spark-radar-e5635317a44de143",
     "spark-radar-4fbea4d5142dcda7",
-    "spark-radar-9e5048023e6ff3d9",
-    "spark-radar-d9ad558e0da2efc7"
+    "spark-radar-d9ad558e0da2efc7",
+    "spark-radar-9e5048023e6ff3d9"
   ],
   "note": "近14天已提取原文的多来源精选；零新增时保留阅读入口，不制造“今日新趋势”。",
   "analysisMode": "逐条原文短摘录驱动的产品推演；回声为多材料研究；未配置模型时显示待验证产品问题"

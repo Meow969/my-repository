@@ -751,78 +751,6 @@
     "takeaways": []
   },
   {
-    "id": "echo-adoption-vs-delivery",
-    "category": "用户与增长",
-    "question": "宣布AI覆盖数百万会员与真实可用、复用之间差什么？怎样判断发布规模而不是宣传规模？",
-    "title": "百万会员覆盖不等于有效使用，须看任务可用与复用",
-    "summary": "判断发布规模，应优先看实际可访问人数、任务完成率及同批用户复用率，而非会员总量。消费者使用意愿与零售商准备度存在落差，宣布覆盖只能作为待核实的入口口径。",
-    "counterpoint": "Sparky使用量环比翻倍，比覆盖声明更接近实际采用，但缺少基数和复用口径。用户消费高约35%，也可能源于高消费人群自选使用，不能直接解释为助手带来的增量。",
-    "experiment": "建议按地区和账号抽测入口，记录可访问、首次任务完成及30日复用漏斗；再随机开放助手比较消费变化，区分“助手提升消费”与“高消费用户更愿使用”两个假设。",
-    "limits": "百万可用摘录指Amazon Now，并非助手；Ask TRR标题对应医疗试验摘录，无法据此核实会员覆盖，更不能推出复用规模。",
-    "evidence": [
-      {
-        "articleId": "radar-3e7a6c62fe036525",
-        "title": "AI如何在2026年重塑假日购物:从发现到交付",
-        "date": "2026-10-12",
-        "source": "Capgemini",
-        "url": "https://www.capgemini.com/insights/expert-perspectives/how-ai-is-reshaping-holiday-shopping-in-2026/",
-        "quote": "New research reveals that 65% of consumers plan to use AI for at least one part of their holiday shopping in 2026, but only 8% of retailers say they’re ready to deliver.",
-        "role": "支持使用意愿不等于零售端交付准备度",
-        "sourceHash": "74b869c088af7474d7d091171449b380a5f7a5b961beddc9d1a8b7aaa5394d5a"
-      },
-      {
-        "articleId": "radar-76a04bbdc0eb5fab",
-        "title": "Walmart 在墨西哥推出 AI 购物助手 Sparky",
-        "date": "2026-09-29",
-        "source": "www.esmmagazine.com",
-        "url": "https://www.esmmagazine.com/technology/walmart-rolls-out-ai-powered-shopping-assistant-sparky-in-mexico-322477",
-        "quote": "In the US, where Walmart previously launched Sparky, its use has doubled quarter over quarter, and users spend approximately 35% more money than those who do not use it.",
-        "role": "提供采用增长信号，但未证明复用与消费因果",
-        "sourceHash": "1755c8336a21ff933040f53b3a5e3108be1ed8a3d8328d3314aa49e73de20a18"
-      },
-      {
-        "articleId": "daily-2026-05-13-3c134761dade73",
-        "title": "认识 Amazon 的 Alexa for Shopping：个性化智能体购物助手",
-        "date": "2026-05-13",
-        "source": "Amazon",
-        "url": "https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant",
-        "quote": "Amazon Now is available to millions of customers today, with plans to reach tens of millions globally this year.",
-        "role": "限定百万可用口径，不能移作助手覆盖证据",
-        "sourceHash": "088fdfa00b6f4d2db7b0d4a74c012356e4c344f494317fe01de21b0a70120656"
-      },
-      {
-        "articleId": "radar-d3f9cf29ab488998",
-        "title": "The RealReal 向全部 4500 万会员开放 Ask TRR，提供个性化二手奢侈品发现",
-        "date": "2026-10-08",
-        "source": "Pluang",
-        "url": "https://pluang.com/en/news-feed/therealreal-perluas-ask-trr-ai-shopping-agent-dengan-google-cloud-gemini",
-        "quote": "Aclarion, Inc. has updated the enrollment criteria for its CLARITY clinical trial to better reflect real-world chronic low back pain patients and accelerate patient recruitment.",
-        "role": "正文摘录与标题错配，不能支持会员覆盖",
-        "sourceHash": "58f4cbfeaecf74e86dce4d3283ee08de420b7595704a22fe3b22660dbf4c8742"
-      }
-    ],
-    "keywords": [
-      "覆盖口径",
-      "任务完成率",
-      "同批用户复用",
-      "选择偏差",
-      "随机开放测试"
-    ],
-    "relatedArticleIds": [
-      "radar-3e7a6c62fe036525",
-      "radar-76a04bbdc0eb5fab",
-      "daily-2026-05-13-3c134761dade73",
-      "radar-d3f9cf29ab488998"
-    ],
-    "sourceCount": 4,
-    "fingerprint": "5977a61074c70353e2c5cf64c43a2964076e451df82abceeab9e43091d97429f",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "多材料对照的产品研究推演",
-    "kind": "synthesis",
-    "takeaways": []
-  },
-  {
     "id": "echo-returns-recommendation",
     "category": "商品与数据",
     "question": "把退货原因反哺推荐如何区别购买阻力与真实匹配改善？",
@@ -2473,42 +2401,6 @@
     "takeaways": []
   },
   {
-    "id": "spark-radar-9e5048023e6ff3d9",
-    "kind": "spark",
-    "category": "入口与交互",
-    "title": "体验零售预测只支持有条件的导购到店交接",
-    "summary": "研究预测零售将转向体验空间，而非证明消费者已减少线上决策。若据此设计导购，应仅在门店能提供可核对的体验项目与承接方式时增加到店建议；代价是维护门店服务信息，且用户决策会跨越线上线下。",
-    "counterpoint": "体验空间可能主要承担品牌展示，并不一定需要导购送客。交易规模预测也无法证明到店交接比直接线上选购更有效。",
-    "experiment": "在明确需要试用的选购任务中提供可核实的到店选项，观察用户选择及门店能否承接。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "Mars",
-      "用户研究",
-      "AI购物"
-    ],
-    "relatedArticleIds": [
-      "radar-9e5048023e6ff3d9"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-9e5048023e6ff3d9",
-        "title": "Mars 研究预测：AI 驱动的零售交易到 2035 年将达 7880 亿美元",
-        "source": "Retail News Asia",
-        "date": "2026-10-08",
-        "url": "https://retailnews.asia/mars-study-projects-ai-driven-retail-to-reach-788-billion-dollars-by-2035",
-        "quote": "At the same time, global retail will shift toward experiential spaces, according to research from Mars, Kantar and Synthesis.",
-        "role": "该材料的直接依据",
-        "sourceHash": "d003fea1893aaa7b25c042ab7ecc1dc3d9e45c32a7181ee20476d6ff216c98dd"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "20e2ce00e20557e2f50d927f82566b73e1ce31cc7f7e93761cf7a2ca473fcc45",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
     "id": "spark-radar-d9ad558e0da2efc7",
     "kind": "spark",
     "category": "商品与数据",
@@ -2540,6 +2432,42 @@
     ],
     "sourceCount": 1,
     "fingerprint": "0012e7b4e17f303cad58c6121d9d9016bef3487e96ef30ba884d04f83e31c4c8",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-9e5048023e6ff3d9",
+    "kind": "spark",
+    "category": "入口与交互",
+    "title": "体验零售预测只支持有条件的导购到店交接",
+    "summary": "研究预测零售将转向体验空间，而非证明消费者已减少线上决策。若据此设计导购，应仅在门店能提供可核对的体验项目与承接方式时增加到店建议；代价是维护门店服务信息，且用户决策会跨越线上线下。",
+    "counterpoint": "体验空间可能主要承担品牌展示，并不一定需要导购送客。交易规模预测也无法证明到店交接比直接线上选购更有效。",
+    "experiment": "在明确需要试用的选购任务中提供可核实的到店选项，观察用户选择及门店能否承接。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "Mars",
+      "用户研究",
+      "AI购物"
+    ],
+    "relatedArticleIds": [
+      "radar-9e5048023e6ff3d9"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-9e5048023e6ff3d9",
+        "title": "Mars 研究预测：AI 驱动的零售交易到 2035 年将达 7880 亿美元",
+        "source": "Retail News Asia",
+        "date": "2026-10-08",
+        "url": "https://retailnews.asia/mars-study-projects-ai-driven-retail-to-reach-788-billion-dollars-by-2035",
+        "quote": "At the same time, global retail will shift toward experiential spaces, according to research from Mars, Kantar and Synthesis.",
+        "role": "该材料的直接依据",
+        "sourceHash": "d003fea1893aaa7b25c042ab7ecc1dc3d9e45c32a7181ee20476d6ff216c98dd"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "20e2ce00e20557e2f50d927f82566b73e1ce31cc7f7e93761cf7a2ca473fcc45",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
