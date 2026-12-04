@@ -1,14 +1,116 @@
 [
   {
+    "id": "radar-19152df147086148",
+    "title": "Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic",
+    "url": "https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-97173cdb2f6d3955",
+    "title": "Ulta Beauty Taps ChatGPT and TikTok Shop to Fuel eCommerce Growth",
+    "url": "https://www.pymnts.com/earnings/2026/ulta-beauty-taps-chatgpt-and-tiktok-shop-to-fuel-ecommerce-growth/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-9735ce8b06f962a3",
+    "title": "‘I didn’t Google anything’: Muse leads way in agentic shopping breakout",
+    "url": "https://mumbrella.com.au/i-didnt-google-anything-muse-leads-way-in-agentic-shopping-breakout-947242",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d9812b280b8e98ad",
+    "title": "AI Shopping Agents Flop on Black Friday Despite Hype",
+    "url": "https://www.techbuzz.ai/articles/ai-shopping-agents-flop-on-black-friday-despite-hype",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-a79dd3764f0620da",
+    "title": "第三方数据：今年黑五AI购物代理请求激增507% 商家放行率98%",
+    "url": "https://www.ebrun.com/20261204/727647.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-588689bd96cbc9c6",
+    "title": "Naver AI shopping ads drive 125% increase in conversion revenue : Business/Industry : JKN",
+    "url": "https://news.jkn.co.kr/editions/english/post/1144403",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d714947f6fab3bad",
+    "title": "做了6年小红书，我总结了一套商品笔记带货和AI提效的实战方法",
+    "url": "https://www.woshipm.com/share/6505174.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-b97c4d7616a15fb9",
+    "title": "Walmart AI in Grocery: Sparky, Agents and Retail Media",
+    "url": "https://fooddigital.com/food/articles/walmart-ai-grocery-sparky-agents-retail-media",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ab83620ed84dedb5",
+    "title": "Google’s Black Friday Data Shows Shopping Search Becoming AI-Assisted",
+    "url": "https://wersm.com/google-black-friday-data-ai-assisted-shopping-search/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8b02721426e90f8d",
+    "title": "豆包灰度测试内置商城，实测AI导购仍难胜任跨页陪逛",
+    "url": "https://dosyahaber.com/post/zh-91502bd6-17537384591866",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d455c90cdd898c4d",
+    "title": "US retailer CITY HOME expands deployment of 3D Cloud AI design system following two-store pilot",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/3/us-retailer-city-home-expands-deployment-of-3d-cloud-ai-design-system-following-two-store-pilot",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-e648d65461561c0d",
     "title": "No, Agentic Commerce Did Not Dominate Black Friday Weekend",
     "url": "https://www.forrester.com/blogs/no-agentic-commerce-did-not-dominate-black-friday-weekend/",
     "status": "evidence_question"
   },
   {
-    "id": "radar-ac052b9b6bbcb432",
-    "title": "微软 Xbox 推出多项开发者重磅更新，零售主机可直接转为开发机",
-    "url": "https://www.ithome.com/1/036/069.htm",
+    "id": "radar-0f33985226898dbf",
+    "title": "实测豆包购物：会推荐商品，但还不太会陪人逛街-36氪",
+    "url": "https://www.36kr.com/p/4096118265288328",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e9ac88450283b23d",
+    "title": "Seufert estimates Link’s Black Friday–Cyber Monday AI checkout haul at $20.5M",
+    "url": "https://digg.com/tech/totmattk",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f14969eedbfbac56",
+    "title": "2026美国假日季电商趋势：66%美国消费者因配送弃购，AI比价成常态",
+    "url": "https://www.cifnews.com/article/190474",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f2e9d349b3894607",
+    "title": "EU FinTech Policy & Open-Source Agentic AI: Deploying and Hardening Block’s Goose in Regulated Commerce + Video",
+    "url": "https://undercodetesting.com/eu-fintech-policy-open-source-agentic-ai-deploying-and-hardening-blocks-goose-in-regulated-commerce-video/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-62deffb7861153dd",
+    "title": "AWS推出AgentCore支付API，Stripe、PayPal等可接入AI购物智能体",
+    "url": "https://www.mpaypass.com.cn/news/202612/03132848.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e5f4d05f8791db98",
+    "title": "AI-Powered Email Continues to Dominate the Holiday Season While Conversational Shopping Surges, Bloomreach Data Finds",
+    "url": "https://finance.yahoo.com/media-advertising/articles/ai-powered-email-continues-dominate-110000172.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-a6b02cfb7ea4d39c",
+    "title": "Agentic Commerce Explained: What Business Leaders Should Do Next",
+    "url": "https://cxtoday.com/agentic-commerce-explained-what-business-leaders-should-do-next",
     "status": "evidence_question"
   },
   {
@@ -21,6 +123,18 @@
     "id": "radar-18851ebfe71f7534",
     "title": "苹果在线商店或引入AI代理用于提供个性化购物推荐- Apple 苹果",
     "url": "https://www.cnbeta.com.tw/articles/tech/1589004.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-cd94355a132db986",
+    "title": "补贴从流量变成词元，中国互联网会上演AI版“外卖大战”吗？",
+    "url": "https://www.ichaoqi.com/zhuanlan/2026/1203/91315.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-688b48a6231d78dc",
+    "title": "AI power shoppers will remain scant in 2027, but that’s not stopping retailers",
+    "url": "https://www.retaildive.com/news/ai-power-shoppers-retail-strategy/876178/",
     "status": "evidence_question"
   },
   {
@@ -42,9 +156,21 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-6080674203e450e3",
+    "title": "Visa Agentic Commerce Benchmark",
+    "url": "https://arxiv.org/abs/2612.03215v1",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-5cd8eec84e28ae90",
     "title": "AWS Connects Merchants to Stripe and PayPal for AI Agent Checkouts",
     "url": "https://www.pymnts.com/commerce/ecommerce/2026/aws-connects-merchants-to-stripe-and-paypal-for-ai-agent-checkouts/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-58cc1691cd64a7a4",
+    "title": "买家受够了AI商品图，卖家却用它提效95%-36氪",
+    "url": "https://www.36kr.com/p/4094958697677576",
     "status": "evidence_question"
   },
   {
@@ -87,12 +213,6 @@
     "id": "radar-44d6850633d6f5d4",
     "title": "Walmart’s Core E-Commerce Breaks Even as CEO Bets on AI and Faster Delivery",
     "url": "https://www.tradingview.com/news/marketbeat:37e52885e094b:0-walmart-s-core-e-commerce-breaks-even-as-ceo-bets-on-ai-and-faster-delivery/",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-3bf66c2d0d8c61d6",
-    "title": "买家厌倦AI生成商品图 卖家AI作图提效95%引行业热议",
-    "url": "https://eu.36kr.com/zh/p/4094958697677576",
     "status": "evidence_question"
   },
   {
@@ -186,6 +306,18 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-a430cf0e3e2af86f",
+    "title": "阿里国际站旗下OKKI打通内贸能力并接入1688，以“企业客户记忆+AI专家”助力商家内外贸一体增长",
+    "url": "https://tech.ifeng.com/c/8yUvalv8UA8",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-eca66d72b3b44b7e",
+    "title": "Agentic Commerce Advances, but Shoppers Want Control",
+    "url": "https://www.ecommercetimes.com/story/agentic-commerce-advances-but-shoppers-want-control-178732.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-a69532d2d6b02a97",
     "title": "East-west traffic in retail: the hidden AI challenge",
     "url": "https://www.lumen.com/blog/en-us/east-west-traffic-retail-ai",
@@ -219,6 +351,12 @@
     "id": "radar-364d484c45f20ae3",
     "title": "现在做AI电商靠谱吗？",
     "url": "https://www.53ai.com/news/AIdianshang/2026120198714.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-232750aa0e37daa3",
+    "title": "What Premium Brands Need From E-Commerce: REF Digital on Brand, Conversion and AI",
+    "url": "https://retail-insider.com/retail-insider/2026/11/what-premium-brands-need-from-e-commerce-ref-digital-on-brand-conversion-and-ai/",
     "status": "evidence_question"
   },
   {
@@ -345,6 +483,12 @@
     "id": "radar-2e4206b5a52cd1ec",
     "title": "Blue Gold Partners With Current on AI Payments",
     "url": "https://wisevoter.com/world/ca/2026/11/30/blue-gold-current-ai-agent-payments",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-216ae324a025d556",
+    "title": "Amazon Muses On A New Agentic Shopping Policy; Google Offers Some Transparency (?!)",
+    "url": "https://www.adexchanger.com/daily-news-roundup/amazon-muses-a-new-agentic-shopping-policy-google-offers-some-transparency/",
     "status": "evidence_question"
   },
   {
@@ -1014,6 +1158,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-86f828ec47267831",
+    "title": "豆包正灰度测试“豆包购物” AI对话帮比价",
+    "url": "https://www.hkcna.hk/h5/cn/content/s6b058a51e4b0f1a1d8daf052.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-841fe6b2628103c4",
     "title": "All eyes on AI: What’s at stake for brands, retailers and clinical trials?",
     "url": "https://www.nutraingredients.com/Article/2026/11/24/the-ai-race-intensifies-whats-in-for-personalized-nutrition-and-clinical-trials/",
@@ -1584,6 +1734,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-beeff77a436f6d54",
+    "title": "深入理解电商需求，千问办公电商版上线“品牌知识库”",
+    "url": "https://m.sohu.com/a/1103266091_120109837?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-2f1679a4b851a577",
     "title": "千问办公电商版推出“品牌知识库”，让Agent先懂品牌，再干活",
     "url": "https://www.leiphone.com/category/industrynews/DEwlGyHOnFTL6jRy.html",
@@ -2136,6 +2292,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-634b0e517463d351",
+    "title": "OpenAI把商家资料搬进ChatGPT：能查曝光，还能开专属AI导购",
+    "url": "https://www.theblockbeats.info/flash/376773",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-d4e77881fc769c02",
     "title": "OpenAI challenges search giants with ChatGPT business hub and interactive AI shopping agents",
     "url": "https://www.cnbctv18.com/technology/openai-challenges-search-giants-google-chatgpt-business-hub-interactive-ai-shopping-agents-artificial-intelligence-20031474.htm",
@@ -2235,6 +2397,12 @@
     "id": "radar-d090d00ce651a6ee",
     "title": "Business Development Manager, Agentic Commerce",
     "url": "https://stripe.com/careers/listing/business-development-manager-agentic-commerce/7524334?__previewId=legalqa74924&__vid=ce21953c-8265-431a-ae77-d5afe13ac54d",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3d26a63bcc45a7c9",
+    "title": "Cloud (Gen AI) Developer - Marketing, Commerce & Product - PH PDC",
+    "url": "https://jobs.sea.deloitte.com/job/Manila-Cloud-%28Gen-AI%29-Developer-Marketing%2C-Commerce-&-Product-PH-PDC/1370105266/",
     "status": "evidence_question"
   },
   {
@@ -2493,6 +2661,12 @@
     "id": "radar-cb7f076d92f61b3d",
     "title": "Microsoft Clarity Helps Merchants Welcome AI Shopping Agents",
     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-clarity-helps-merchants-welcome-ai-shopping-agents/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-0d8f67bf1bcaa39b",
+    "title": "Firmly Lands $15 Million as Investors Back the Merchant Side of Agentic Commerce",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/firmly-lands-15-million-dollars-investors-back-merchant-side-agentic-commerce/",
     "status": "evidence_question"
   },
   {
@@ -6624,6 +6798,18 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-85b3d84f69bbd7ba",
+    "title": "天猫双11第十七年：电商大促与AI、大消费的交汇时刻",
+    "url": "https://36kr.com/p/3511670629292934",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3ddfa0f4b06d5097",
+    "title": "Agentic Commerce Is Redefining Retail—Here’s How to Respond",
+    "url": "https://www.bcg.com/publications/2025/agentic-commerce-redefining-retail-how-to-respond",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-f286c4673306de2c",
     "title": "OpenAI and Stripe Launch In-Chat Shopping Feature for U.S. ChatGPT Users",
     "url": "https://fintechnews.sg/119473/ai/checkout-in-chatgpt/",
@@ -6645,6 +6831,12 @@
     "id": "radar-8c8a2a36e1285afd",
     "title": "How AI is rewriting the rules of search and shopping – by the numbers",
     "url": "https://digiday.com/marketing/how-ai-is-rewriting-the-rules-of-search-and-shopping-by-the-numbers/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-cc0ba898838d9471",
+    "title": "AI Will Anchor Tomorrow’s Shopping Malls",
+    "url": "https://www.bcg.com/publications/2025/ai-will-anchor-tomorrows-shopping-malls",
     "status": "evidence_question"
   },
   {
