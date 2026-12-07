@@ -1,5 +1,47 @@
 [
   {
+    "id": "radar-d241c29b0f7cf5e9",
+    "title": "Comeback kid Bodycare lands in RTIH Retailers of the Year series for AI and experience led stores push",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/7/comeback-kid-bodycare-lands-in-rtih-retailers-of-the-year-series-for-ai-and-experience-led-stores-push",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-a4e129b26fbe7ba5",
+    "title": "Companies Find a Powerful Fraud Defense in Connected Payments",
+    "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/companies-find-a-powerful-fraud-defense-in-connected-payments/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-2f3f588a130b63ed",
+    "title": "AI购物转化率高出64% 商品信息却有一半不达标- 电商数据",
+    "url": "https://www.ebrun.com/20261207/727976.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-c721e92a3f62c587",
+    "title": "Agentic commerce is here, but are payments ready for AI to take the reins?",
+    "url": "https://itbrief.co.uk/story/agentic-commerce-is-here-but-are-payments-ready-for-ai-to-take-the-reins",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-aa691d41efc2df18",
+    "title": "Azoma launches AI sentiment tracker for shopping assistants",
+    "url": "https://itbrief.co.uk/story/azoma-launches-ai-sentiment-tracker-for-shopping-assistants",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-42e854702e6dbe43",
+    "title": "从“参数筛选”到“场景推荐”：EyeBuyDirect 与亚马逊云科技共创 AI 智能导购实践",
+    "url": "https://aws.amazon.com/cn/blogs/china/recommendation-eyebuydirect-ai-intelligent-practice/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1eacd55d6f121be7",
+    "title": "AI Agents Blur Ecommerce Authorization",
+    "url": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-a15ab90e0e53b6f9",
     "title": "AI Customer Experience for Retail: AI That Talks vs. AI That Sees",
     "url": "https://www.perfectcorp.com/business/blog/general/ai-customer-experience-for-retail",
@@ -21,12 +63,6 @@
     "id": "radar-d71e1538a35a9614",
     "title": "中美大促AI购物复盘：AI流量猛增，智能体下单成交仍是零头",
     "url": "https://tech.ifeng.com/c/8ydHyAmTvNN",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-330a7dff1dee0c81",
-    "title": "江苏泰州联合支付宝推出全国首张“城市生活卡”，汇集全城消费优惠",
-    "url": "https://www.ithome.com/1/037/660.htm",
     "status": "evidence_question"
   },
   {
@@ -54,9 +90,21 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-5b28de3a4ff59b87",
+    "title": "PYMNTS AI Shopping Survey Links AI to Bigger Budgets",
+    "url": "https://www.remio.ai/post/pymnts-ai-shopping-survey-links-ai-to-bigger-budgets",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-0948dcff59f28ab1",
     "title": "Shopify and OpenAI give retailers an hour to plan AI shopping for 2027",
     "url": "https://ppc.land/shopify-and-openai-give-retailers-an-hour-to-plan-ai-shopping-for-2027/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8d9c1fc011cf4436",
+    "title": "Agentic Commerce and Cart Construction | Stratechery by Ben Thompson",
+    "url": "https://finance.biggo.com/podcast/8f61b1d185119ead",
     "status": "evidence_question"
   },
   {
@@ -240,6 +288,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-f5c1ddfb5b0ac557",
+    "title": "美黑五超半数消费者用AI导购，电子产品热销",
+    "url": "https://www.sdenews.cn/html/2026/12/03/545534.shtml",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-e5f4d05f8791db98",
     "title": "AI-Powered Email Continues to Dominate the Holiday Season While Conversational Shopping Surges, Bloomreach Data Finds",
     "url": "https://finance.yahoo.com/media-advertising/articles/ai-powered-email-continues-dominate-110000172.html",
@@ -381,6 +435,12 @@
     "id": "radar-e18440240d8b6e53",
     "title": "臻小美化妆品美白祛斑代理拿货厂家供美容院/2026百度",
     "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405371472587129013?domain=local",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d367d7e51899ca08",
+    "title": "直播电商无法取代货架电商，AI电商也不能",
+    "url": "https://timeline.sohu.com/news/Q6ZpD0yBt2",
     "status": "evidence_question"
   },
   {
@@ -669,6 +729,12 @@
     "id": "radar-216ae324a025d556",
     "title": "Amazon Muses On A New Agentic Shopping Policy; Google Offers Some Transparency (?!)",
     "url": "https://www.adexchanger.com/daily-news-roundup/amazon-muses-a-new-agentic-shopping-policy-google-offers-some-transparency/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-b8f70d242f295dc1",
+    "title": "When AI Picks Up The Tab: ChatGPT Wallet And The Rise Of Agentic Payments",
+    "url": "https://www.legal500.com/intelligence/south-africa/finance-and-banking/when-ai-picks-up-the-tab-chatgpt-wallet-and-the-rise-of-agentic-payments",
     "status": "evidence_question"
   },
   {
@@ -1602,6 +1668,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-99ff0c4494619368",
+    "title": "Walmart Bundles Sam's Club Plus With Walmart+ for $120 as AI Assistant Sparky Lifts Basket Size 40%",
+    "url": "https://finance.biggo.com/news/06dc06ad-4d77-431f-a9d9-a3a8a9b070d0",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-3a49a17eeb1d0e3b",
     "title": "Adyen Ties Klarna Into AI Checkout While Visa Vets the Agents Behind It",
     "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/adyen-ties-klarna-into-ai-checkout-while-visa-vets-the-agents-behind-it/70542864",
@@ -2238,6 +2310,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-b768941e7df4a97c",
+    "title": "OpenAI introduces ChatGPT Wallet to enable secure agent-led payments",
+    "url": "https://indiantelevision.com/mam/openai-introduces-chatgpt-wallet-to-enable-secure-agent-led-payments/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-e85e09a6c9e664c6",
     "title": "Amazon plans World Product Graph to counter AI shopping agents",
     "url": "https://www.cryptopolitan.com/amazon-world-product-graph-ai-shopping-agent/",
@@ -2403,6 +2481,12 @@
     "id": "radar-22fc1786a0c76f3d",
     "title": "AI Chatbots Are Recommending Fake Shopping Websites to Users, New Study Finds",
     "url": "https://www.gadgetreview.com/ai-chatbots-are-recommending-fake-shopping-websites-to-users-new-study-finds",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-2eac0c9adf800201",
+    "title": "OpenAI推出ChatGPT钱包，AI智能体可代表用户购物付款",
+    "url": "https://wallstreetcn.com/articles/3785909",
     "status": "evidence_question"
   },
   {
@@ -3024,6 +3108,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-bcf8c9ffdaaf0b75",
+    "title": "Visa's Agentic Commerce Benchmark: AI Shopping Agents Pass 57.2% of Runs",
+    "url": "https://explainx.ai/blog/visa-agentic-commerce-benchmark-22-ai-shopping-agents-57-2-percent-pass-rate-82-gemini-4-argon-muse-wonder-what-is-confirmed-2026",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-db0f1dad6b50a62e",
     "title": "Merchant group joins agentic commerce effort",
     "url": "https://thepaypers.com/fraud-and-fincrime/news/secure-technology-alliance-and-mag-partner-on-agentic-commerce",
@@ -3333,6 +3423,12 @@
     "id": "radar-c3bd2c638343346f",
     "title": "UK shoppers and AI: the trust gap retailers must close",
     "url": "https://www.independent.co.uk/news/business/business-reporter/shopping-ai-retailers-b2978607.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-c89b7c6d0c3d4394",
+    "title": "Google Pay Gets AI Shopping Feature In India: Try Clothes, Find Similar Products With Images",
+    "url": "https://www.moneycontrol.com/technology/google-pay-tests-fashion-discovery-section-with-virtual-try-on-and-visual-search-in-india-article-14066340.html",
     "status": "evidence_question"
   },
   {
@@ -6882,6 +6978,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-7c25839eeba42df7",
+    "title": "The AI-First Payments Company",
+    "url": "https://www.bcg.com/publications/2026/transforming-into-an-ai-first-payments-company",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-0681c25dc819d239",
     "title": "Macy’s introduces AI-powered shopping assistant",
     "url": "https://www.retaildive.com/news/ask-macys-AI-conversational-shopping-assistant/815928/",
@@ -7017,6 +7119,12 @@
     "id": "radar-8f47aef6288e2be8",
     "title": "AI点外卖、订机票！阿里千问官宣，全面接入淘宝、支付宝、高德、飞猪",
     "url": "https://www.stcn.com/article/detail/3594486.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f8ec0cfe40172bb1",
+    "title": "AI traffic surges across industries, retail sees biggest gains",
+    "url": "https://business.adobe.com/blog/ai-driven-traffic-surges-across-industries",
     "status": "evidence_question"
   },
   {
