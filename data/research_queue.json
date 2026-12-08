@@ -1,20 +1,74 @@
 [
   {
+    "id": "radar-cda0c73f4adc9c91",
+    "title": "Retailhub pulls in $1.2 million to scale AI powered grocery retail technology across the GCC",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/8/retailhub-pulls-in-12-million-to-scale-ai-powered-grocery-retail-technology-across-the-gcc",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1a12dab59270989f",
+    "title": "Zebra Technologies discusses how QR codes and AI agents will reshape omnichannel retail in 2027",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/8/zebra-technologies-discusses-how-qr-codes-and-ai-agents-will-reshape-omnichannel-retail-in-2027",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-0150b0f42f428019",
+    "title": "AADC-Industry & Function-AI & Data-Retail-Manager",
+    "url": "https://www.accenture.com/in-en/careers/jobdetails?id=R00378070_en",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-7be2294c366485e9",
+    "title": "AADC-Industry & Function-AI & Data-Retail-Associate Manager 3",
+    "url": "https://www.accenture.com/in-en/careers/jobdetails?id=R00378062_en",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-4e0c61f5b493c2a8",
+    "title": "AADC-Industry & Function-AI & Data-Retail-Consultant 9",
+    "url": "https://www.accenture.com/in-en/careers/jobdetails?id=R00378024_en",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-810b0be3e03fc63f",
+    "title": "10 Retailers That Launched/Expanded AI Shopping Agents in 2026",
+    "url": "https://aimmediahouse.com/retail/10-retailers-that-launched-expanded-ai-shopping-agents-in-2026",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3166709534ca6549",
+    "title": "AI and the Future of Indian Retail | Retail Awards India",
+    "url": "https://retail.economictimes.indiatimes.com/amp/news/industry/ai-and-the-future-of-indian-retail-retail-awards-india/136552398",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-7bde16699645c14c",
+    "title": "Meta Takes Muse AI Agent Into Europe; Shopify Jumps 5% on Agentic Commerce Bet",
+    "url": "https://finance.biggo.com/news/48089711-876c-47d5-a4d9-ad2932b36267",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-38599cbdb6a0d430",
+    "title": "GoCardless, helloBill bring agentic payments to UK bills",
+    "url": "https://thepaypers.com/payments/news/gocardless-partners-with-hellobill-on-agentic-payments-for-uk-bills",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-d241c29b0f7cf5e9",
     "title": "Comeback kid Bodycare lands in RTIH Retailers of the Year series for AI and experience led stores push",
     "url": "https://retailtechinnovationhub.com/home/2026/12/7/comeback-kid-bodycare-lands-in-rtih-retailers-of-the-year-series-for-ai-and-experience-led-stores-push",
     "status": "evidence_question"
   },
   {
-    "id": "radar-a4e129b26fbe7ba5",
-    "title": "Companies Find a Powerful Fraud Defense in Connected Payments",
-    "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/companies-find-a-powerful-fraud-defense-in-connected-payments/",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-2f3f588a130b63ed",
     "title": "AI购物转化率高出64% 商品信息却有一半不达标- 电商数据",
     "url": "https://www.ebrun.com/20261207/727976.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-70701677983e3f2f",
+    "title": "Buy, Robot: Retailers race to roll out AI assistants to make shopping a 'zero-click' experience",
+    "url": "https://www.koreajoongangdaily.com/business/buy-robot-retailers-race-to-roll-out-ai-assistants-to-make-shopping-a-zeroclick-experience/13004833",
     "status": "evidence_question"
   },
   {
@@ -489,6 +543,12 @@
     "id": "radar-bc8d1003a2de74d0",
     "title": "Google adds an AI training opt-out that preserves Search, Maps and Shopping history",
     "url": "https://www.online-tech-tips.com/google-ai-training-opt-out-search-services-history/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-df06bdee5ea24675",
+    "title": "DeepLumen Reports Sales Amid Agentic Commerce Growth",
+    "url": "https://www.martechcube.com/deeplumen-reports-early-shopify-sales-as-business-to-agent-commerce-grows/",
     "status": "evidence_question"
   },
   {
@@ -1920,6 +1980,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-3e7988920501313b",
+    "title": "11月19日电商早报：京东Q3净利增44%；快手内测AI互动玩法平台Yoola",
+    "url": "https://www.ebrun.com/20261119/721553.shtml",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-4690a231c050e410",
     "title": "Shopify: Unrestrained Growth Opportunity As Agentic Commerce Rises (NASDAQ:SHOP)",
     "url": "https://seekingalpha.com/article/4970017-shopify-stock-unrestrained-growth-opportunity-as-agentic-commerce-rises?source=generic_rss",
@@ -2655,6 +2721,12 @@
     "id": "radar-634b0e517463d351",
     "title": "OpenAI把商家资料搬进ChatGPT：能查曝光，还能开专属AI导购",
     "url": "https://www.theblockbeats.info/flash/376773",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-64683b0666b36fbc",
+    "title": "ChatGPT开放商家代理AI带货成本降67% | 邦小白日报- 栏目",
+    "url": "https://www.ebrun.com/20261111/718894.shtml",
     "status": "evidence_question"
   },
   {
@@ -4092,15 +4164,15 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-6e8e52836180ee4d",
-    "title": "AI的双11迷局：商家忙买单，用户只薅羊毛",
-    "url": "https://k.sina.com.cn/article_5953190046_162d6789e06703ve0i.html?from=tech",
+    "id": "radar-1bbdb59b07cd978d",
+    "title": "AI-Powered Foldable iPhone Snatching Agent: Transforming the E-Commerce Landscape in the AI Era",
+    "url": "https://eu.36kr.com/en/p/4042561225757573",
     "status": "evidence_question"
   },
   {
-    "id": "radar-99ba207798734659",
-    "title": "抢iPhone折叠屏AI Agent登场 重塑AI时代电商新形态",
-    "url": "https://eu.36kr.com/zh/p/4042561225757573",
+    "id": "radar-6e8e52836180ee4d",
+    "title": "AI的双11迷局：商家忙买单，用户只薅羊毛",
+    "url": "https://k.sina.com.cn/article_5953190046_162d6789e06703ve0i.html?from=tech",
     "status": "evidence_question"
   },
   {
@@ -6882,6 +6954,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-3b70856a6f861f0f",
+    "title": "CPG and Retail Leaders Are Bullish on AI, yet Most Haven’t Scaled It Where It Matters Most",
+    "url": "https://www.bcg.com/press/24june2026-cpg-retail-leaders-ai",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-c6be9b5234b81604",
     "title": "第一批消费者，已经开始抵制AI购物",
     "url": "https://36kr.com/p/3863005381671810",
@@ -6897,6 +6975,12 @@
     "id": "radar-a4f4204cfde7bc70",
     "title": "Coinbase新工具让AI智能体“掌钱”! “AI+电商”从导购工具迈向智能体经济入口",
     "url": "https://news.futunn.com/post/74499294/coinbase-s-new-tool-empowers-ai-agents-to-manage-funds",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-9b24ee76035760dc",
+    "title": "NRF APAC 2026: Agentic Commerce Is Exciting. The Agentic Operating Model Is More Important",
+    "url": "https://www.bain.com/insights/nrf-apac-2026-agentic-commerce-is-exciting-the-agentic-operating-model-is-more-important/",
     "status": "evidence_question"
   },
   {
@@ -6981,6 +7065,12 @@
     "id": "radar-7c25839eeba42df7",
     "title": "The AI-First Payments Company",
     "url": "https://www.bcg.com/publications/2026/transforming-into-an-ai-first-payments-company",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-272ee18fa9a7bd1d",
+    "title": "Always-On Merchandising: How AI Agents Are Transforming Retail",
+    "url": "https://www.bcg.com/publications/2026/how-agentic-ai-is-transforming-retail-merchandising",
     "status": "evidence_question"
   },
   {
