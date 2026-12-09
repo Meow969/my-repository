@@ -1,5 +1,89 @@
 [
   {
+    "id": "radar-9bbe2034946b2c8a",
+    "title": "Thredd CEO Says Agentic Commerce Has a Demand Advantage and a Payments Problem",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/thredd-ceo-says-agentic-commerce-has-a-demand-advantage-and-a-payments-problem/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-fc5bb7943162f324",
+    "title": "What independent retailers should change as shoppers ask AI assistants for recommendations",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/9/what-independent-retailers-should-change-as-shoppers-ask-ai-assistants-for-recommendations",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-489431dec478279c",
+    "title": "Agentic Commerce Protocols: ACP, UCP, AP2, TAP Compared",
+    "url": "https://everything-pr.com/agentic-commerce-protocols",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-448614bb61c02c8a",
+    "title": "Google Wants To Reinvent The Search Ad Wheel; Amazon Is Losing The AI Shopping Race",
+    "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-09122026/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-df846e53696a6ab3",
+    "title": "Lithic Launches Strata for AI Agent Payments",
+    "url": "https://wisevoter.com/world/us/2026/12/08/lithic-strata-agentic-payments-launch",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-6e3a0b3dd0b2bd9f",
+    "title": "AI models fail 42.8% of runs in Visa’s first shopping benchmark",
+    "url": "https://www.cryptopolitan.com/ai-models-fail-42-8-visa-shopping-benchmark/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d142981a3687c266",
+    "title": "ACI Worldwide Introduces ACI Agentic Commerce for AI-Initiated Transactions",
+    "url": "https://wisevoter.com/world/us/2026/12/09/aci-worldwide-agentic-commerce-suite",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-bb52022d71d565dc",
+    "title": "Amazon shoppers pick ChatGPT and Gemini over Alexa for Shopping, survey finds",
+    "url": "https://startupfortune.com/amazon-shoppers-pick-chatgpt-and-gemini-over-alexa-for-shopping-survey-finds/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-836d27839d256584",
+    "title": "Starling Bank makes agentic payments live in app",
+    "url": "https://thepaypers.com/payments/news/starling-bank-makes-agentic-payments-available-in-its-app",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e1ebc31ad854ee95",
+    "title": "TrendForce：2025 年全球零售 SSD 出货量同比下降 19%",
+    "url": "https://www.ithome.com/1/039/543.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-01a9ff1feda7b7cb",
+    "title": "Agentic Commerce Fraud: ACI Worldwide Targets the Risk Behind AI Checkout",
+    "url": "https://www.financexmagazine.com/post/agentic-commerce-fraud-aci-worldwide-targets-the-risk-behind-ai-checkout",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-13990322c50fe6a9",
+    "title": "How AI Shopping Recommendations Work: The Technology Behind Product Discovery in ChatGPT and Google",
+    "url": "https://techbullion.com/how-ai-shopping-recommendations-work-the-technology-behind-product-discovery-in-chatgpt-and-google/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-fc3daed90113b29d",
+    "title": "Amazon shoppers are picking ChatGPT and Gemini over Alexa for Shopping",
+    "url": "https://qz.com/amazon-shoppers-chatgpt-gemini-alexa-shopping-ai-120826",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-2c6b1f8ecb7dc970",
+    "title": "Start with ChatGPT and Gemini for product selection! As AI shopping assistants compete for search entry points, is Amazon's $80 billion e-commerce advertising revenue model facing disruption?",
+    "url": "https://www.moomoo.com/news/post/1007039104/start-with-chatgpt-and-gemini-for-product-selection-as-ai",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-cda0c73f4adc9c91",
     "title": "Retailhub pulls in $1.2 million to scale AI powered grocery retail technology across the GCC",
     "url": "https://retailtechinnovationhub.com/home/2026/12/8/retailhub-pulls-in-12-million-to-scale-ai-powered-grocery-retail-technology-across-the-gcc",
@@ -42,15 +126,57 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-a3cce957f862b5ba",
+    "title": "JPMorgan Explores AI Shopping: Can it Fuel Growth in Card Revenues?",
+    "url": "https://www.tradingview.com/news/zacks:f9b6198d5094b:0-jpmorgan-explores-ai-shopping-can-it-fuel-growth-in-card-revenues/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e5e4b2ef96692ab4",
+    "title": "Agentic Payments: What a Company Needs Today (Dec 2026)",
+    "url": "https://www.onesafe.io/blog/agentic-payments-what-a-company-needs-today",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-24f21f8dcd9e31ad",
+    "title": "Shopify gains as Meta’s Muse expansion puts AI shopping in focus",
+    "url": "https://www.tradingview.com/news/seekingalpha:d45d1e84f094b:0-shopify-gains-as-meta-s-muse-expansion-puts-ai-shopping-in-focus/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-7bde16699645c14c",
     "title": "Meta Takes Muse AI Agent Into Europe; Shopify Jumps 5% on Agentic Commerce Bet",
     "url": "https://finance.biggo.com/news/48089711-876c-47d5-a4d9-ad2932b36267",
     "status": "evidence_question"
   },
   {
+    "id": "radar-e1c0ec85b737e50c",
+    "title": "谁在批量制造“AI卖家秀”？低质内容充斥电商平台 只生成、不标识乱象待解 | 调查",
+    "url": "https://m.cls.cn/detail/2556910",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-adc54dbfaad6acb8",
+    "title": "Lithic Enables AI Agent Payments Powered by Visa Intelligent Commerce",
+    "url": "https://finance.yahoo.com/technology/ai/articles/lithic-enables-ai-agent-payments-150000166.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-38599cbdb6a0d430",
     "title": "GoCardless, helloBill bring agentic payments to UK bills",
     "url": "https://thepaypers.com/payments/news/gocardless-partners-with-hellobill-on-agentic-payments-for-uk-bills",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-589ed76a45c870af",
+    "title": "摩根大通正与多家人工智能企业洽谈，接入个人智能代理，实现信用卡支付",
+    "url": "https://m.sohu.com/a/1111997727_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-676de771cde1c6ab",
+    "title": "AI购物吹了一整年，黑五交卷有点尬",
+    "url": "https://www.cifnews.com/article/190584",
     "status": "evidence_question"
   },
   {
@@ -69,6 +195,18 @@
     "id": "radar-70701677983e3f2f",
     "title": "Buy, Robot: Retailers race to roll out AI assistants to make shopping a 'zero-click' experience",
     "url": "https://www.koreajoongangdaily.com/business/buy-robot-retailers-race-to-roll-out-ai-assistants-to-make-shopping-a-zeroclick-experience/13004833",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ccc0a6c72105a3d8",
+    "title": "Shopify开放10亿商品亚马逊拉黑47个AI | 邦小白跨境周报- 跨境电商",
+    "url": "https://www.ebrun.com/20261207/727915.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-4970b40199d595ac",
+    "title": "Ben Thompson says the $13 billion agentic shopping number everyone cites misses most of the spending",
+    "url": "https://finance.biggo.com/news/8f61b1d185119ead",
     "status": "evidence_question"
   },
   {
@@ -120,6 +258,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-de1e53c0a191b2a8",
+    "title": "中美购物季AI大促复盘： 把人送到了结账口钱包还没能接过去",
+    "url": "https://m.cnbeta.com.tw/wap/view/1589552.htm",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-0e1ce0f57e271d02",
     "title": "Sweetgreen Lets AI Take the Order but Keeps the Checkout",
     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/sweetgreen-lets-ai-take-the-order-but-keeps-the-checkout/",
@@ -159,6 +303,12 @@
     "id": "radar-8d9c1fc011cf4436",
     "title": "Agentic Commerce and Cart Construction | Stratechery by Ben Thompson",
     "url": "https://finance.biggo.com/podcast/8f61b1d185119ead",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-355020c111b5e152",
+    "title": "AI购物助手爆火！帮你挑商品、比价格，但买错了算谁的？",
+    "url": "https://www.cyzone.cn/article/856253.html",
     "status": "evidence_question"
   },
   {
@@ -1470,6 +1620,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-dec7b05781a4a4a5",
+    "title": "Insurtech Cover Genius launches Agentic Embedded Protection for AI commerce",
+    "url": "https://beinsure.com/news/cover-genius-launches-agentic-embedded-protection/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-4df558a474736706",
     "title": "Agentic Commerce Raises New Fraud Risks for Banks and Credit Unions",
     "url": "https://evotek.vn/en/agentic-commerce-raises-new-fraud-risks-for-banks-and-credit-unions/",
@@ -2244,6 +2400,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-5b73cac62753a296",
+    "title": "亚马逊阻止Meta购物助手Muse接入，沃尔玛推出Agent Gateway开放AI代理购物",
+    "url": "https://www.huxiu.com/article/4906024.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-780b5bfc9ce3244f",
     "title": "ChatGPT Shopping Risks: Study Flags Fake Retail Sites",
     "url": "https://www.remio.ai/post/chatgpt-shopping-risks-study-flags-fake-retail-sites",
@@ -2448,12 +2610,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-db6a710b83962beb",
-    "title": "Amazon launches AI shopping assistant in Canada, linking Alexa conversations with purchase history",
-    "url": "https://retail-insider.com/retail-insider/2026/11/amazon-launches-ai-shopping-assistant-in-canada-linking-alexa-conversations-with-purchase-history/",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-1d37f87ce7542781",
     "title": "OpenAI 推出 ChatGPT Wallet，让 AI Agent 完成支付而无需成为银行",
     "url": "https://www.cryptopolitan.com/zh-cn/openais-chatgpt-wallet-lets-ai-agents-check-out-without-it-becoming-a-bank/",
@@ -2655,6 +2811,12 @@
     "id": "radar-e66007ba9126ccf2",
     "title": "AI Agent Ordering Sparks Debate: Taiwan's Non-Store Retailers Association Calls for Three Rules, Ministry of Digital Affairs Agrees to Study Risk Framework",
     "url": "https://finance.biggo.com/news/da8d3150-af6d-4632-b29f-2cfeaa3d371a",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-bc424718a61434c3",
+    "title": "中国“双十一”购物节成为人工智能能力测试场",
+    "url": "https://www.idnfinancials.com/cn/news/71594/%E4%B8%AD%E5%9B%BD%E5%8F%8C%E5%8D%81%E4%B8%80%E8%B4%AD%E7%89%A9%E8%8A%82%E6%88%90%E4%B8%BA%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%83%BD%E5%8A%9B%E6%B5%8B%E8%AF%95%E5%9C%BA",
     "status": "evidence_question"
   },
   {
@@ -6168,6 +6330,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-f36a50f1d7bb28cd",
+    "title": "AI智能体会颠覆电商平台？大摩力挺Shopify：交易模式构筑护城河，维持“增持”评级目标价192美元",
+    "url": "https://news.futunn.com/post/1000386060/will-ai-agents-disrupt-e-commerce-platforms-morgan-stanley-backs",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-c3ea4e0859037994",
     "title": "Google tests one-click Flipkart shopping inside Gemini and AI Mode in India",
     "url": "https://www.storyboard18.com/brand-marketing/google-tests-one-click-flipkart-shopping-inside-gemini-and-ai-mode-in-india-ws-lo-111515.htm",
@@ -6882,6 +7050,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-eabfdfcdd0916358",
+    "title": "Breaking Friction Silos: Agentic AI Can Step-Change CPG–Retail Collaboration",
+    "url": "https://www.bcg.com/x/the-multiplier/how-agentic-ai-improves-cpg-retailer-collaboration",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-68fc165e5aecf7e7",
     "title": "How Mastercard plans to compete in agentic commerce",
     "url": "https://www.americanbanker.com/payments/news/mastercard-touts-agentic-ai-tools-during-earnings-call",
@@ -6966,6 +7140,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-87e497c22a37e039",
+    "title": "AI in CPG and Retail: How Winners Are Pulling Ahead",
+    "url": "https://www.bcg.com/publications/2026/how-cpg-retail-leaders-maximize-ai-roi",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-3cd3576e6ac48596",
     "title": "2026“生意管家杯”电商AI挑战赛收官，杭州麦苗斩获银奖",
     "url": "https://m.jiemian.com/article/14571999.html",
@@ -6981,6 +7161,12 @@
     "id": "radar-9b24ee76035760dc",
     "title": "NRF APAC 2026: Agentic Commerce Is Exciting. The Agentic Operating Model Is More Important",
     "url": "https://www.bain.com/insights/nrf-apac-2026-agentic-commerce-is-exciting-the-agentic-operating-model-is-more-important/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-0dd37cc5c8783e0e",
+    "title": "Will grocers rely on Instacart for AI shopping?",
+    "url": "https://www.grocerydive.com/news/ai-grocery-shopping-ranking-instacart-amazon-walmart/822297/",
     "status": "evidence_question"
   },
   {
