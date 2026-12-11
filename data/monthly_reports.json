@@ -3,15 +3,24 @@
     "month": "2026-12",
     "title": "交易授权 · 导购入口 · 推荐信任",
     "summary": "TikTok、OpenAI 等相关资料聚焦智能体结账、支付接入与用户授权；Instacart、豆包 等相关资料聚焦对话搜索、商品发现与候选推荐；Visa 等相关资料聚焦推荐证据、消费者信任与风险。重点追踪从推荐到成交时的授权和责任边界。",
-    "articleCount": 153,
+    "articleCount": 177,
     "topArticleIds": [
-      "radar-cda0c73f4adc9c91",
-      "radar-9bbe2034946b2c8a",
-      "radar-9d3f3fdf059f8935",
-      "radar-5144697548ea4547",
-      "radar-19152df147086148"
+      "radar-284b33cbac36d041",
+      "radar-8bdc7813d103ef8e",
+      "radar-dd2c5f57e17864e1",
+      "radar-dc0a3a6c0f6a53a0",
+      "radar-583d0c78555bf162"
     ],
     "summaryArticleIds": [
+      "radar-284b33cbac36d041",
+      "radar-dd2c5f57e17864e1",
+      "radar-10d788692ddfa0dd",
+      "radar-583d0c78555bf162",
+      "radar-1677ef040881cff9",
+      "radar-dc0a3a6c0f6a53a0",
+      "radar-bec3882de514d8b3",
+      "radar-b5768e9af1cac150",
+      "radar-8bdc7813d103ef8e",
       "radar-5144697548ea4547",
       "radar-9d3f3fdf059f8935",
       "radar-9bbe2034946b2c8a",
@@ -51,19 +60,19 @@
       "radar-fcd26d7d4fe01ab6"
     ],
     "insight": "从推荐到成交时的授权和责任边界",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2026-11",
     "title": "交易授权 · 导购入口 · 商家接入",
     "summary": "Visa、OpenAI 等相关资料聚焦智能体结账、支付接入与用户授权；Visa、Stripe 等相关资料聚焦对话搜索、商品发现与候选推荐；美团、Shopify 等相关资料聚焦商品数据、商家工具与协议接入。重点追踪从推荐到成交时的授权和责任边界。",
-    "articleCount": 511,
+    "articleCount": 517,
     "topArticleIds": [
       "radar-019909c25d9f3fc7",
       "radar-10d91ff94bd0a293",
+      "radar-ae388c23db57023e",
       "radar-a736197244786114",
-      "radar-e2a24e7068b3cb0a",
-      "radar-f3c961e06a5a0978"
+      "radar-42694170425c31c9"
     ],
     "summaryArticleIds": [
       "radar-019909c25d9f3fc7",
@@ -126,6 +135,7 @@
       "radar-5b1f9ee169bac14b",
       "radar-3b41aaf28895a7fb",
       "radar-2d8c705aeb08c2e9",
+      "radar-ae388c23db57023e",
       "radar-119a2fa76fc1edc7",
       "radar-47fdfb5a25b69ffa",
       "radar-3e9680680071700c",
@@ -213,7 +223,7 @@
       "radar-c1af8da48a10493c"
     ],
     "insight": "从推荐到成交时的授权和责任边界",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2026-10",
@@ -349,7 +359,7 @@
       "radar-bc70948c064d091d"
     ],
     "insight": "从推荐到成交时的授权和责任边界",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2026-09",
@@ -412,7 +422,7 @@
       "daily-2026-09-01-1531069370f45e"
     ],
     "insight": "入口变化能否缩短真实购物决策",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2026-08",
@@ -435,7 +445,7 @@
       "radar-7206f355706e5624"
     ],
     "insight": "从推荐到成交时的授权和责任边界",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2026-07",
@@ -451,7 +461,7 @@
       "2026-09-01-pymnts-com-global-digital-shopp-ed73b3bba4"
     ],
     "insight": "从推荐到成交时的授权和责任边界",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2026-06",
@@ -475,7 +485,7 @@
       "radar-71d1ca9ce3a38ac8"
     ],
     "insight": "入口变化能否缩短真实购物决策",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2026-05",
@@ -506,7 +516,7 @@
       "daily-2026-05-13-3c134761dade73"
     ],
     "insight": "入口变化能否缩短真实购物决策",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2026-04",
@@ -535,7 +545,7 @@
       "daily-2026-04-03-d41339b299519c"
     ],
     "insight": "入口变化能否缩短真实购物决策",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2026-03",
@@ -564,7 +574,7 @@
       "radar-9d5e71366512a21f"
     ],
     "insight": "入口变化能否缩短真实购物决策",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2026-02",
@@ -588,7 +598,7 @@
       "radar-6f47d795de17e22c"
     ],
     "insight": "从推荐到成交时的授权和责任边界",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2026-01",
@@ -611,7 +621,7 @@
       "radar-a0b9f4d585610e20"
     ],
     "insight": "入口变化能否缩短真实购物决策",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2025-12",
@@ -637,7 +647,7 @@
       "radar-c912f7493061d7e8"
     ],
     "insight": "入口变化能否缩短真实购物决策",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2025-11",
@@ -660,7 +670,7 @@
       "radar-bdf7bfe3c9d89bd9"
     ],
     "insight": "入口变化能否缩短真实购物决策",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2025-10",
@@ -690,7 +700,7 @@
       "radar-7467d618567918b2"
     ],
     "insight": "入口变化能否缩短真实购物决策",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "month": "2025-09",
@@ -716,6 +726,6 @@
       "radar-50d25f2229364ddd"
     ],
     "insight": "从推荐到成交时的授权和责任边界",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   }
 ]

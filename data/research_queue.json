@@ -1,5 +1,125 @@
 [
   {
+    "id": "radar-284b33cbac36d041",
+    "title": "ING Plans Q1 Launch for AI Assistant That Executes Customer Payments",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ing-plans-q1-launch-for-ai-assistant-that-executes-customer-payments/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8dc15850972f074d",
+    "title": "Alexa for Shopping India: Amazon AI Assistant, Price History and Features",
+    "url": "https://www.gogi.in/alexa-for-shopping-india.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-0ef13918e7248f47",
+    "title": "Stripe Introduces Vault for Agents, Letting AI Agent Developers Build Their Own Payment Experiences",
+    "url": "https://wisevoter.com/world/us/2026/12/11/stripe-vault-for-agents-ai-payments",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-dd2c5f57e17864e1",
+    "title": "Focus on AI technology and self-scanning solutions sees Lidl GB added to RTIH's Retailers of the Year series",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/11/focus-on-ai-technology-and-self-scanning-solutions-sees-lidl-gb-added-to-rtihs-retailers-of-the-year-series",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-10d788692ddfa0dd",
+    "title": "When every shopper has an advocate: The overlooked opportunity in agentic commerce",
+    "url": "https://www.capgemini.com/insights/expert-perspectives/the-overlooked-opportunity-in-agentic-commerce/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-583d0c78555bf162",
+    "title": "As Shopping Goes AI, Brand Agents Step up as Stores’ Star Associates",
+    "url": "https://www.salesforce.com/news/stories/ai-shopping-brand-agents/?bc=OTH",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1677ef040881cff9",
+    "title": "U.S. Bank Finds AI Agents Shopping but Not Moving Deposits",
+    "url": "https://www.pymnts.com/news/banking/2026/u-s-bank-finds-ai-agents-shopping-but-not-moving-deposits/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-dc0a3a6c0f6a53a0",
+    "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
+    "url": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-bec3882de514d8b3",
+    "title": "Retail technology innovation of the week: Morrisons expands use of Nash AI for rapid grocery delivery push",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/11/retail-technology-innovation-of-the-week-morrisons-expands-use-of-nash-ai-for-rapid-grocery-delivery-push",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3c401317a9ebb5fe",
+    "title": "Commerce Enables BigCommerce Merchants to Integrate UCP Across Google Search, Including AI Mode and the Gemini App",
+    "url": "https://finance.yahoo.com/technology/ai/articles/commerce-enables-bigcommerce-merchants-integrate-210500437.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-00c911fdc032bbd2",
+    "title": "Bundeskartellamt warns AI shopping agents may shop for their owners",
+    "url": "https://ppc.land/bundeskartellamt-warns-ai-shopping-agents-may-shop-for-their-owners/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-b5768e9af1cac150",
+    "title": "出口大涨！阿里国际站面向中小商家推出海三重利好",
+    "url": "https://www.leiphone.com/category/industrynews/JaGWXr3JJSXiC0rM.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-44781cadb819bf5b",
+    "title": "AWS AgentCore Payments支持智能体商务，Stripe、PayPal与Amazon Pay首批接入",
+    "url": "https://www.mpaypass.com.cn/news/202612/11163045.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-4dc4ddd919337107",
+    "title": "Commerce Enables Google AI Checkout for Eligible BigCommerce Merchants",
+    "url": "https://www.tradingview.com/news/tradingview:2beadedd6b63d:0-commerce-enables-google-ai-checkout-for-eligible-bigcommerce-merchants/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-fcbbaa04623d0aeb",
+    "title": "Google expands AI-powered shopping checkout to YouTube ads on mobile and TV",
+    "url": "https://www.storyboard18.com/digital/google-expands-ai-powered-shopping-checkout-to-youtube-ads-on-mobile-and-tv-ws-kl-116567.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-942f55f28496bad9",
+    "title": "How to Split AI Shopping Into Product Research and Checkout Math",
+    "url": "https://techbullion.com/how-to-split-ai-shopping-into-product-research-and-checkout-math/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f890fb5643b06a3e",
+    "title": "Amazon launches AI shopping and seller tools, plans to train 3 lakh Indians",
+    "url": "https://www.varindia.com/news/amazon-launches-ai-shopping-and-seller-tools-plans-to-train-3-lakh-indians",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f4f8ac3079701dd7",
+    "title": "Stripe introduces Vault for agents for agentic payment builders",
+    "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/stripe-introduces-vault-for-agents-for-ai-agent-developers",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1b5f0d4ba9d1db83",
+    "title": "AI shopping assistants could reshape product discovery and retail competition in 2027: Rithum",
+    "url": "https://retail-insider.com/retail-insider/2026/12/ai-shopping-assistants-could-reshape-product-discovery-and-retail-competition-in-2027-rithum/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8bdc7813d103ef8e",
+    "title": "Navigating China’s New Retail and AI Realities",
+    "url": "https://www.bain.com/insights/china-shopper-report-2026-volume-2/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-5144697548ea4547",
     "title": "蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”",
     "url": "https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html",
@@ -33,6 +153,12 @@
     "id": "radar-0f200a1c22daade2",
     "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
     "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ffeefe6122ca45cf",
+    "title": "What It Will Take for AI Shopping Agents to Go From Search to Checkout",
+    "url": "https://fintechnews.sg/141381/ai/agentic-commerce-asia-pacific/",
     "status": "evidence_question"
   },
   {
@@ -111,6 +237,12 @@
     "id": "radar-3910eca073126d3b",
     "title": "欧盟AI标识过渡期结束，跨境零售直面合规大考",
     "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405374121701146713?domain=local",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e8bc929d2b954f15",
+    "title": "Google Shopping Ads With AI Label",
+    "url": "https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html",
     "status": "evidence_question"
   },
   {
@@ -297,6 +429,12 @@
     "id": "radar-4970b40199d595ac",
     "title": "Ben Thompson says the $13 billion agentic shopping number everyone cites misses most of the spending",
     "url": "https://finance.biggo.com/news/8f61b1d185119ead",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1838776d17cbd741",
+    "title": "Google Ads Could Lead You to Fake Shopping Websites as AI Makes Christmas Scams Harder to Spot",
+    "url": "https://www.ibtimes.co.uk/ai-fake-shopping-websites-google-ads-christmas-scams-1837183",
     "status": "evidence_question"
   },
   {
@@ -912,6 +1050,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-356833da69f04fb8",
+    "title": "Shopify: Poised to Remain an E-Commerce Leader in the Agentic World; Upgrading Moat Rating to Wide",
+    "url": "https://www.morningstar.com/company-reports/1512536-shopify-poised-to-remain-an-e-commerce-leader-in-the-agentic-world-upgrading-moat-rating-to-wide?listing=0P00015ZGZ",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-68acdce119589ce2",
     "title": "Meta Muse黑五实测：AI购物代理找得到货，成交仍须零售商放行",
     "url": "https://www.baijing.cn/article/57558",
@@ -1185,6 +1329,12 @@
     "id": "radar-4878fe74b3703ce7",
     "title": "Meta’s Muse hits a wall as retailers push back on AI shopping agents",
     "url": "https://cryptobriefing.com/meta-muse-ai-shopping-agents-struggle/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-6f70e3bb06af4772",
+    "title": "Shopify Says AI Shopping Agents Are Selling 3.3x More Than Last Black Friday",
+    "url": "https://247wallst.com/investing/2026/11/28/shopify-says-ai-shopping-agents-are-selling-3-3x-more-than-last-black-friday/",
     "status": "evidence_question"
   },
   {
@@ -1608,6 +1758,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-dedcbc78e1526dcb",
+    "title": "11月25日电商早报：淘宝天猫双12定档12月6日；豆包APP灰测购物功能- 栏目",
+    "url": "https://www.ebrun.com/20261125/722997.shtml",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-9e5311ac1d4bf173",
     "title": "Amazon and Meta are negotiating the future of AI shopping. Consumers aren't quite there yet.",
     "url": "https://finance.yahoo.com/technology/article/amazon-and-meta-are-negotiating-the-future-of-ai-shopping-consumers-arent-quite-there-yet-144215428.html",
@@ -1785,6 +1941,18 @@
     "id": "radar-ccc06b83e7d7adb8",
     "title": "对话式AI购物起量，电商入口争夺战开打",
     "url": "https://rceo.cn/inews/7878",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5d536c1ff75277b6",
+    "title": "豆包购物，要来了：目前已进入灰度测试，用户可直接在对话框说出需求，让豆包帮忙比价、找商品，再跳转到购物页面完成下单",
+    "url": "https://feng.ifeng.com/c/8yJv0HUU1bg",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-01e49ede32eed694",
+    "title": "PayPal Excludes AI Agent Virtual Card Payments From Seller Protection Before Black Friday",
+    "url": "https://www.techtimes.com/articles/331383/20261123/paypal-excludes-ai-agent-virtual-card-payments-seller-protection-before-black-friday.htm",
     "status": "evidence_question"
   },
   {
@@ -2151,6 +2319,12 @@
     "id": "radar-b362466d2aba29a2",
     "title": "Visa发布首个AI购物行业基准测试，近半数测试失败",
     "url": "https://www.mpaypass.com.cn/news/202611/20151206.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ae388c23db57023e",
+    "title": "AI云持续加速阿里云外部收入升64% 电商稳健增长-阿里巴巴集团",
+    "url": "https://www.alibabagroup.com/zh-CN/document-2060213191907999744",
     "status": "evidence_question"
   },
   {
@@ -2919,6 +3093,12 @@
     "id": "radar-4a05aed015534350",
     "title": "消费者用AI算账，商家用AI挖掘爆款，今年“双11”上演“AI对决”",
     "url": "https://feng.ifeng.com/c/8xzDp4DOjC6",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5cbe011016d079fc",
+    "title": "零售日报：京东双11售出5000万件AI产品 服务订单超3亿",
+    "url": "https://www.ebrun.com/20261112/720004.shtml",
     "status": "evidence_question"
   },
   {
@@ -6936,6 +7116,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-6def5ba2cc83b731",
+    "title": "Shopify Merchants Could Get AI Orders Without Shoppers Visiting Their Websites",
+    "url": "https://247wallst.com/investing/2026/09/16/shopify-merchants-could-get-ai-orders-without-shoppers-visiting-their-websites/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-cfe72831e744a26e",
     "title": "豆包AI手机正式发售，优先调用字节系产品，暂不支持淘宝闪购、京东等外部电商",
     "url": "https://news.qq.com/rain/a/20260916A09DQ700",
@@ -6945,6 +7131,12 @@
     "id": "radar-502b5292406199d3",
     "title": "一手实测努比亚“豆包AI手机”，支付环节交还用户执行",
     "url": "https://finance.sina.cn/2026-09-16/detail-inirzfsy2922991.d.html?vt=4",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-7c3adfff8f5b49e3",
+    "title": "How ChatGPT Shopping Works for Ecommerce Stores (2026)",
+    "url": "https://www.shopify.com/id/blog/chatgpt-shopping",
     "status": "evidence_question"
   },
   {
