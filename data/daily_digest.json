@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T02:56:03+08:00",
-  "newCount": 30,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T01:37:39+08:00",
+  "newCount": 25,
   "title": "先读这几条，再形成判断",
   "articleIds": [
     "radar-284b33cbac36d041",
@@ -51,22 +51,22 @@
     "spark-radar-70c568aec5d46b06",
     "spark-radar-e325876670d82402",
     "spark-radar-7edd7e26871e4183",
-    "spark-radar-a7d361858fd5ee9f",
     "spark-radar-aee907604250b3cc",
-    "spark-radar-4159367a59df4c96",
-    "spark-radar-a64a4654487cfdb3",
+    "spark-radar-a7d361858fd5ee9f",
     "spark-radar-afb18ab9afb669c6",
     "spark-radar-2f2d584c9b2fa417",
     "spark-radar-b24c4bd106633ad7",
     "spark-radar-cc4fff395fe705d7",
+    "spark-radar-4159367a59df4c96",
+    "spark-radar-a64a4654487cfdb3",
     "spark-radar-2387a4780279f204",
     "spark-radar-47a2914f9b3b5c69",
     "spark-radar-7f99543b6cbdb838",
     "spark-radar-3feae84bb92744a4",
     "spark-radar-e5635317a44de143",
     "spark-radar-4fbea4d5142dcda7",
-    "spark-radar-d9ad558e0da2efc7",
-    "spark-radar-9e5048023e6ff3d9"
+    "spark-radar-9e5048023e6ff3d9",
+    "spark-radar-d9ad558e0da2efc7"
   ],
   "note": "近14天已提取原文的多来源精选；零新增时保留阅读入口，不制造“今日新趋势”。",
   "analysisMode": "逐条原文短摘录驱动的产品推演；回声为多材料研究；未配置模型时显示待验证产品问题"

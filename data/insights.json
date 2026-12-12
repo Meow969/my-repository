@@ -1908,41 +1908,6 @@
     "takeaways": []
   },
   {
-    "id": "spark-radar-a7d361858fd5ee9f",
-    "kind": "spark",
-    "category": "交易与信任",
-    "title": "支付检查站进入导购，必须保留独立授权边界",
-    "summary": "Authvia自述将身份、上下文和支付授权汇于检查站。迁移到导购的必要条件，是系统能区分选中商品与批准付款；产品应在执行前核对授权覆盖的订单，代价是增加确认摩擦，削弱全程代办的流畅感。",
-    "counterpoint": "厂商描述和专利获授不等于这些环节已可靠协同；若授权与订单变更脱节，检查站仍可能只是记录了一次不适用的同意。",
-    "experiment": "让订单在用户同意后发生金额或商品变化，检查系统是否阻止沿用旧授权，并能追溯依据。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "Authvia",
-      "支付授权"
-    ],
-    "relatedArticleIds": [
-      "radar-a7d361858fd5ee9f"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-a7d361858fd5ee9f",
-        "title": "Authvia 第六项专利聚焦 AI 意图与支付授权之间的缺口",
-        "source": "Startup Fortune",
-        "date": "2026-10-09",
-        "url": "https://startupfortune.com/authvias-sixth-patent-targets-the-gap-between-ai-intent-and-authorized-payment/",
-        "quote": "Authvia describes its role as the checkpoint between intent and execution, bringing together identity, conversational context, tokenized payment credentials, authorization, policy controls, payment orchestration and auditable transaction records.",
-        "role": "该材料的直接依据",
-        "sourceHash": "bed82f427c407580ac76ff157f96f4a4502968331b83989051f43a50be659447"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "3c9941d7304d8ba15f959f45fd3b9342c1ca92aafe30fbe944c5a715e1768710",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
     "id": "spark-radar-aee907604250b3cc",
     "kind": "spark",
     "category": "交易与信任",
@@ -1977,71 +1942,35 @@
     "takeaways": []
   },
   {
-    "id": "spark-radar-4159367a59df4c96",
+    "id": "spark-radar-a7d361858fd5ee9f",
     "kind": "spark",
     "category": "交易与信任",
-    "title": "协议交易量不足以支撑导购支付路线押注",
-    "summary": "Coinbase所称的超过2.3亿笔交易是协议处理量，不是消费者购物证据。导购选择x402前，应要求目标商家订单能与支付结果对应，再考虑扩大接入；代价是放慢协议采用，无法直接借规模叙事推动上线。",
-    "counterpoint": "高交易量可能说明协议已有使用，但摘录未给出交易类型、金额分布或购物占比，既不能推出导购成熟，也不能据此否定协议价值。",
-    "experiment": "要求拆分所述交易的业务类型，并用目标商家订单核对支付成功是否对应实际订单成立。",
+    "title": "支付检查站进入导购，必须保留独立授权边界",
+    "summary": "Authvia自述将身份、上下文和支付授权汇于检查站。迁移到导购的必要条件，是系统能区分选中商品与批准付款；产品应在执行前核对授权覆盖的订单，代价是增加确认摩擦，削弱全程代办的流畅感。",
+    "counterpoint": "厂商描述和专利获授不等于这些环节已可靠协同；若授权与订单变更脱节，检查站仍可能只是记录了一次不适用的同意。",
+    "experiment": "让订单在用户同意后发生金额或商品变化，检查系统是否阻止沿用旧授权，并能追溯依据。",
     "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
     "keywords": [
-      "交易协议"
+      "Authvia",
+      "支付授权"
     ],
     "relatedArticleIds": [
-      "radar-4159367a59df4c96"
+      "radar-a7d361858fd5ee9f"
     ],
     "evidence": [
       {
-        "articleId": "radar-4159367a59df4c96",
-        "title": "深度解析 AI 代理支付：x402、AP2 与稳定币如何打开自主商业新通路",
-        "source": "Yellow.com",
+        "articleId": "radar-a7d361858fd5ee9f",
+        "title": "Authvia 第六项专利聚焦 AI 意图与支付授权之间的缺口",
+        "source": "Startup Fortune",
         "date": "2026-10-09",
-        "url": "https://yellow.com/zh/learn/%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90-ai-%E4%BB%A3%E7%90%86%E6%94%AF%E4%BB%98%EF%BC%9Ax402%E3%80%81ap2-%E4%B8%8E%E7%A8%B3%E5%AE%9A%E5%B8%81%E5%A6%82%E4%BD%95%E6%89%93%E5%BC%80%E8%87%AA%E4%B8%BB%E5%95%86%E4%B8%9A%E6%96%B0%E9%80%9A%E8%B7%AF",
-        "quote": "Coinbase 称，支撑这笔支付的协议 x402 上线一年多，已处理超过 2.3 亿笔交易。",
+        "url": "https://startupfortune.com/authvias-sixth-patent-targets-the-gap-between-ai-intent-and-authorized-payment/",
+        "quote": "Authvia describes its role as the checkpoint between intent and execution, bringing together identity, conversational context, tokenized payment credentials, authorization, policy controls, payment orchestration and auditable transaction records.",
         "role": "该材料的直接依据",
-        "sourceHash": "980bc855a38e1f3ee534f67f4ebd9e919277d808cada737b50d8567d0bcc1212"
+        "sourceHash": "bed82f427c407580ac76ff157f96f4a4502968331b83989051f43a50be659447"
       }
     ],
     "sourceCount": 1,
-    "fingerprint": "4dd5988838f7d13deebf10096aef4f5b24a3334598b49d0e9756f4426ebf59f9",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
-    "id": "spark-radar-a64a4654487cfdb3",
-    "kind": "spark",
-    "category": "入口与交互",
-    "title": "平台禁入时应交还购买权，而非静默换店",
-    "summary": "如果Muse用户确实会看到不被允许的提示，导购就应把推荐适配度与代购可达性分开：遇到禁入时交还用户自行购买，而非静默换店；代价是流程中断，但可避免平台准入限制暗中改变商品排序。",
-    "counterpoint": "摘录只说明Muse在Amazon的购买受阻，不能外推为所有代理、所有访问行为均被禁止；交还用户也不代表原商品仍可顺利买到。",
-    "experiment": "复现被拒场景，检查系统是否明确说明购买限制，并保持原推荐而非自动改推可代购商家。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "Amazon",
-      "Meta",
-      "平台开放",
-      "AI购物"
-    ],
-    "relatedArticleIds": [
-      "radar-a64a4654487cfdb3"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-a64a4654487cfdb3",
-        "title": "Amazon 禁止 Meta 的 Muse AI 智能体在其网站购物",
-        "source": "PPC Land",
-        "date": "2026-10-09",
-        "url": "https://ppc.land/amazon-blocks-metas-muse-ai-agent-from-shopping-on-its-site/",
-        "quote": "For now, people who try shopping on Amazon through Muse see a message saying the agent is not allowed, and Amazon says …",
-        "role": "该材料的直接依据",
-        "sourceHash": "ea62d7287d490ec593c2e9ba6c5359fd6b6e5a0a8c1e9862afef6cf1f63c884d"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "be415138b0678f0c11ab55e6e007a8a917e9caca65b2c8b3e67cf720a5b8ed18",
+    "fingerprint": "3c9941d7304d8ba15f959f45fd3b9342c1ca92aafe30fbe944c5a715e1768710",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
@@ -2181,6 +2110,77 @@
     ],
     "sourceCount": 1,
     "fingerprint": "42a632820a56128089bf2481317b543da3763cbf654c776a177cac0718c73bed",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-4159367a59df4c96",
+    "kind": "spark",
+    "category": "交易与信任",
+    "title": "协议交易量不足以支撑导购支付路线押注",
+    "summary": "Coinbase所称的超过2.3亿笔交易是协议处理量，不是消费者购物证据。导购选择x402前，应要求目标商家订单能与支付结果对应，再考虑扩大接入；代价是放慢协议采用，无法直接借规模叙事推动上线。",
+    "counterpoint": "高交易量可能说明协议已有使用，但摘录未给出交易类型、金额分布或购物占比，既不能推出导购成熟，也不能据此否定协议价值。",
+    "experiment": "要求拆分所述交易的业务类型，并用目标商家订单核对支付成功是否对应实际订单成立。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "交易协议"
+    ],
+    "relatedArticleIds": [
+      "radar-4159367a59df4c96"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-4159367a59df4c96",
+        "title": "深度解析 AI 代理支付：x402、AP2 与稳定币如何打开自主商业新通路",
+        "source": "Yellow.com",
+        "date": "2026-10-09",
+        "url": "https://yellow.com/zh/learn/%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90-ai-%E4%BB%A3%E7%90%86%E6%94%AF%E4%BB%98%EF%BC%9Ax402%E3%80%81ap2-%E4%B8%8E%E7%A8%B3%E5%AE%9A%E5%B8%81%E5%A6%82%E4%BD%95%E6%89%93%E5%BC%80%E8%87%AA%E4%B8%BB%E5%95%86%E4%B8%9A%E6%96%B0%E9%80%9A%E8%B7%AF",
+        "quote": "Coinbase 称，支撑这笔支付的协议 x402 上线一年多，已处理超过 2.3 亿笔交易。",
+        "role": "该材料的直接依据",
+        "sourceHash": "980bc855a38e1f3ee534f67f4ebd9e919277d808cada737b50d8567d0bcc1212"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "4dd5988838f7d13deebf10096aef4f5b24a3334598b49d0e9756f4426ebf59f9",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-a64a4654487cfdb3",
+    "kind": "spark",
+    "category": "入口与交互",
+    "title": "平台禁入时应交还购买权，而非静默换店",
+    "summary": "如果Muse用户确实会看到不被允许的提示，导购就应把推荐适配度与代购可达性分开：遇到禁入时交还用户自行购买，而非静默换店；代价是流程中断，但可避免平台准入限制暗中改变商品排序。",
+    "counterpoint": "摘录只说明Muse在Amazon的购买受阻，不能外推为所有代理、所有访问行为均被禁止；交还用户也不代表原商品仍可顺利买到。",
+    "experiment": "复现被拒场景，检查系统是否明确说明购买限制，并保持原推荐而非自动改推可代购商家。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "Amazon",
+      "Meta",
+      "平台开放",
+      "AI购物"
+    ],
+    "relatedArticleIds": [
+      "radar-a64a4654487cfdb3"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-a64a4654487cfdb3",
+        "title": "Amazon 禁止 Meta 的 Muse AI 智能体在其网站购物",
+        "source": "PPC Land",
+        "date": "2026-10-09",
+        "url": "https://ppc.land/amazon-blocks-metas-muse-ai-agent-from-shopping-on-its-site/",
+        "quote": "For now, people who try shopping on Amazon through Muse see a message saying the agent is not allowed, and Amazon says …",
+        "role": "该材料的直接依据",
+        "sourceHash": "ea62d7287d490ec593c2e9ba6c5359fd6b6e5a0a8c1e9862afef6cf1f63c884d"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "be415138b0678f0c11ab55e6e007a8a917e9caca65b2c8b3e67cf720a5b8ed18",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
@@ -2401,6 +2401,42 @@
     "takeaways": []
   },
   {
+    "id": "spark-radar-9e5048023e6ff3d9",
+    "kind": "spark",
+    "category": "入口与交互",
+    "title": "体验零售预测只支持有条件的导购到店交接",
+    "summary": "研究预测零售将转向体验空间，而非证明消费者已减少线上决策。若据此设计导购，应仅在门店能提供可核对的体验项目与承接方式时增加到店建议；代价是维护门店服务信息，且用户决策会跨越线上线下。",
+    "counterpoint": "体验空间可能主要承担品牌展示，并不一定需要导购送客。交易规模预测也无法证明到店交接比直接线上选购更有效。",
+    "experiment": "在明确需要试用的选购任务中提供可核实的到店选项，观察用户选择及门店能否承接。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "Mars",
+      "用户研究",
+      "AI购物"
+    ],
+    "relatedArticleIds": [
+      "radar-9e5048023e6ff3d9"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-9e5048023e6ff3d9",
+        "title": "Mars 研究预测：AI 驱动的零售交易到 2035 年将达 7880 亿美元",
+        "source": "Retail News Asia",
+        "date": "2026-10-08",
+        "url": "https://retailnews.asia/mars-study-projects-ai-driven-retail-to-reach-788-billion-dollars-by-2035",
+        "quote": "At the same time, global retail will shift toward experiential spaces, according to research from Mars, Kantar and Synthesis.",
+        "role": "该材料的直接依据",
+        "sourceHash": "d003fea1893aaa7b25c042ab7ecc1dc3d9e45c32a7181ee20476d6ff216c98dd"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "20e2ce00e20557e2f50d927f82566b73e1ce31cc7f7e93761cf7a2ca473fcc45",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
     "id": "spark-radar-d9ad558e0da2efc7",
     "kind": "spark",
     "category": "商品与数据",
@@ -2432,42 +2468,6 @@
     ],
     "sourceCount": 1,
     "fingerprint": "0012e7b4e17f303cad58c6121d9d9016bef3487e96ef30ba884d04f83e31c4c8",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
-    "id": "spark-radar-9e5048023e6ff3d9",
-    "kind": "spark",
-    "category": "入口与交互",
-    "title": "体验零售预测只支持有条件的导购到店交接",
-    "summary": "研究预测零售将转向体验空间，而非证明消费者已减少线上决策。若据此设计导购，应仅在门店能提供可核对的体验项目与承接方式时增加到店建议；代价是维护门店服务信息，且用户决策会跨越线上线下。",
-    "counterpoint": "体验空间可能主要承担品牌展示，并不一定需要导购送客。交易规模预测也无法证明到店交接比直接线上选购更有效。",
-    "experiment": "在明确需要试用的选购任务中提供可核实的到店选项，观察用户选择及门店能否承接。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "Mars",
-      "用户研究",
-      "AI购物"
-    ],
-    "relatedArticleIds": [
-      "radar-9e5048023e6ff3d9"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-9e5048023e6ff3d9",
-        "title": "Mars 研究预测：AI 驱动的零售交易到 2035 年将达 7880 亿美元",
-        "source": "Retail News Asia",
-        "date": "2026-10-08",
-        "url": "https://retailnews.asia/mars-study-projects-ai-driven-retail-to-reach-788-billion-dollars-by-2035",
-        "quote": "At the same time, global retail will shift toward experiential spaces, according to research from Mars, Kantar and Synthesis.",
-        "role": "该材料的直接依据",
-        "sourceHash": "d003fea1893aaa7b25c042ab7ecc1dc3d9e45c32a7181ee20476d6ff216c98dd"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "20e2ce00e20557e2f50d927f82566b73e1ce31cc7f7e93761cf7a2ca473fcc45",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
