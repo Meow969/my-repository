@@ -1872,36 +1872,35 @@
     "takeaways": []
   },
   {
-    "id": "spark-radar-7edd7e26871e4183",
+    "id": "spark-radar-a7d361858fd5ee9f",
     "kind": "spark",
-    "category": "入口与交互",
-    "title": "婚纱轮廓筛选值得先做，试穿上线仍须核实",
-    "summary": "如果按婚纱轮廓浏览商品的描述成立，导购可先承接轮廓偏好并展示对应款式，而不把试穿列为默认能力；代价是视觉判断仍需其他依据，也不能用历史女装试穿记录替当前入口背书。",
-    "counterpoint": "摘录停在轮廓筛选处，没有说明后续交互；历史试穿工具的主体也不清楚，标题不足以证明婚纱试穿已在聊天入口开放。",
-    "experiment": "检查所述店铺入口能否按轮廓返回商品，并单独核实是否存在可实际操作的试穿步骤。",
+    "category": "交易与信任",
+    "title": "支付检查站进入导购，必须保留独立授权边界",
+    "summary": "Authvia自述将身份、上下文和支付授权汇于检查站。迁移到导购的必要条件，是系统能区分选中商品与批准付款；产品应在执行前核对授权覆盖的订单，代价是增加确认摩擦，削弱全程代办的流畅感。",
+    "counterpoint": "厂商描述和专利获授不等于这些环节已可靠协同；若授权与订单变更脱节，检查站仍可能只是记录了一次不适用的同意。",
+    "experiment": "让订单在用户同意后发生金额或商品变化，检查系统是否阻止沿用旧授权，并能追溯依据。",
     "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
     "keywords": [
-      "ChatGPT",
-      "虚拟试穿",
-      "AI购物"
+      "Authvia",
+      "支付授权"
     ],
     "relatedArticleIds": [
-      "radar-7edd7e26871e4183"
+      "radar-a7d361858fd5ee9f"
     ],
     "evidence": [
       {
-        "articleId": "radar-7edd7e26871e4183",
-        "title": "在 ChatGPT 上发射的虚拟尝试",
-        "source": "Retail Dive",
+        "articleId": "radar-a7d361858fd5ee9f",
+        "title": "Authvia 第六项专利聚焦 AI 意图与支付授权之间的缺口",
+        "source": "Startup Fortune",
         "date": "2026-10-09",
-        "url": "https://www.retaildive.com/news/virtual-try-on-launch-chatgpt/832244/",
-        "quote": "In April, David’s Bridal set up shop on Shopify’s Agentic Storefronts for ChatGPT and Microsoft Copilot, enabling shoppers to sift through the retailer’s assortment by silhouette on …",
+        "url": "https://startupfortune.com/authvias-sixth-patent-targets-the-gap-between-ai-intent-and-authorized-payment/",
+        "quote": "Authvia describes its role as the checkpoint between intent and execution, bringing together identity, conversational context, tokenized payment credentials, authorization, policy controls, payment orchestration and auditable transaction records.",
         "role": "该材料的直接依据",
-        "sourceHash": "9842c6a35240a7d8c72b744521ccfc02784c7f929fc63d0b3f6d44e1c58de7a8"
+        "sourceHash": "bed82f427c407580ac76ff157f96f4a4502968331b83989051f43a50be659447"
       }
     ],
     "sourceCount": 1,
-    "fingerprint": "0d9b5c7aaa916d7b4a23ae0511928c30647f2635477abbda41ece475a6bf78ae",
+    "fingerprint": "3c9941d7304d8ba15f959f45fd3b9342c1ca92aafe30fbe944c5a715e1768710",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
@@ -1936,41 +1935,6 @@
     ],
     "sourceCount": 1,
     "fingerprint": "31cf6d5bc547870fdb63619422db2649bb02f8e30de617bc63a69418793c6e45",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
-    "id": "spark-radar-a7d361858fd5ee9f",
-    "kind": "spark",
-    "category": "交易与信任",
-    "title": "支付检查站进入导购，必须保留独立授权边界",
-    "summary": "Authvia自述将身份、上下文和支付授权汇于检查站。迁移到导购的必要条件，是系统能区分选中商品与批准付款；产品应在执行前核对授权覆盖的订单，代价是增加确认摩擦，削弱全程代办的流畅感。",
-    "counterpoint": "厂商描述和专利获授不等于这些环节已可靠协同；若授权与订单变更脱节，检查站仍可能只是记录了一次不适用的同意。",
-    "experiment": "让订单在用户同意后发生金额或商品变化，检查系统是否阻止沿用旧授权，并能追溯依据。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "Authvia",
-      "支付授权"
-    ],
-    "relatedArticleIds": [
-      "radar-a7d361858fd5ee9f"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-a7d361858fd5ee9f",
-        "title": "Authvia 第六项专利聚焦 AI 意图与支付授权之间的缺口",
-        "source": "Startup Fortune",
-        "date": "2026-10-09",
-        "url": "https://startupfortune.com/authvias-sixth-patent-targets-the-gap-between-ai-intent-and-authorized-payment/",
-        "quote": "Authvia describes its role as the checkpoint between intent and execution, bringing together identity, conversational context, tokenized payment credentials, authorization, policy controls, payment orchestration and auditable transaction records.",
-        "role": "该材料的直接依据",
-        "sourceHash": "bed82f427c407580ac76ff157f96f4a4502968331b83989051f43a50be659447"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "3c9941d7304d8ba15f959f45fd3b9342c1ca92aafe30fbe944c5a715e1768710",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
@@ -2468,6 +2432,40 @@
     ],
     "sourceCount": 1,
     "fingerprint": "0012e7b4e17f303cad58c6121d9d9016bef3487e96ef30ba884d04f83e31c4c8",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-43500a560c99587f",
+    "kind": "spark",
+    "category": "交易与信任",
+    "title": "支付接口合并不能替代导购侧的授权边界",
+    "summary": "厂商称单一接口合并卡存储、支付凭证与商家结账。迁移到导购的前提是用户授权能约束实际购买内容；可选择复用支付基础设施，但仍在导购侧核对商品、金额与执行状态，代价是不能把交易责任全部外包。",
+    "counterpoint": "集成供应商减少不等于失败环节减少，故障还可能集中在同一接口。摘录也不足以确认标题所称任意卡片的适用范围。",
+    "experiment": "在测试环境变更商品或金额并模拟结账失败，检查是否重新授权及能否定位执行状态。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "Crossmint"
+    ],
+    "relatedArticleIds": [
+      "radar-43500a560c99587f"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-43500a560c99587f",
+        "title": "Crossmint 推出智能体电商工具包，一次接入即可支持银行卡支付与在线结账",
+        "source": "PR Newswire",
+        "date": "2026-10-08",
+        "url": "https://www.prnewswire.com/news-releases/crossmint-launches-agent-commerce-toolkit-enabling-ai-agents-to-pay-with-any-card-and-check-out-online-through-one-integration-302901649.html",
+        "quote": "The live developer toolkit replaces the four or more vendors agent payments require today with a single API, combining card storage, Visa Intelligent Commerce and Mastercard Agent Pay credentials, and merchant checkout.",
+        "role": "该材料的直接依据",
+        "sourceHash": "e403ffb75eae731a5384290e6bdbcd4832e66224cdcb6bf9491a8292136edc33"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "384d710836b73b7f9c8c18ca1ee02b022ca73546323580dc32eb90c567c3c07d",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
