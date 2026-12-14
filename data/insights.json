@@ -1941,77 +1941,6 @@
     "takeaways": []
   },
   {
-    "id": "spark-radar-afb18ab9afb669c6",
-    "kind": "spark",
-    "category": "交易与信任",
-    "title": "代理付费买研究，迁移导购须先验证信息增益",
-    "summary": "如果交易代理能自行购买研究的描述成立，迁移到导购需有可合法购买、且能补足商品判断的信息源。产品可按信息缺口决定是否付费，而非默认采购；代价是检索变慢，也可能付钱后仍无法区分候选商品。",
-    "counterpoint": "金融研究采购并非消费品导购案例；摘录未展示研究质量或决策收益，支付能力本身无法证明付费资料优于公开信息。",
-    "experiment": "针对公开资料无法区分的候选商品，对比付费资料是否补足可核实的关键差异，并记录成本。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "交易协议",
-      "用户研究"
-    ],
-    "relatedArticleIds": [
-      "radar-afb18ab9afb669c6"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-afb18ab9afb669c6",
-        "title": "AI Agent Affairs 解释: X402, AP2和稳定币如何启用自主商务",
-        "source": "Yellow.com",
-        "date": "2026-10-09",
-        "url": "https://yellow.com/learn/ai-agent-payments-explained-x402-ap2-stablecoins",
-        "quote": "22, Coinbase gave AI trading agents a new skill : buying their own research.",
-        "role": "该材料的直接依据",
-        "sourceHash": "0d870ec5b4063312de45e30cba17044a9def8e0d57e3332ff2330e76ced6a9ee"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "32744d4d74e9cbadaeead13976e34a710f8c504f8fd90308948dac5e5d92ed0b",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
-    "id": "spark-radar-2f2d584c9b2fa417",
-    "kind": "spark",
-    "category": "入口与交互",
-    "title": "城市用户购前研究线索更支持咨询而非代购",
-    "summary": "Q&Me调查所述行为是购买前研究产品与服务，因此导购可优先投入可追溯的比较依据和待核实项，而不是据此优先开发自动下单；代价是把成交留在其他渠道，咨询价值较难直接归因到销售。",
-    "counterpoint": "58%对应调查中的城市用户，摘录没有抽样方法、使用频率或成交数据；偶尔问过AI与持续依赖AI购买，可能落在同一口径内。",
-    "experiment": "在目标城市用户中回溯最近的购前AI会话，区分资料查询、候选比较与实际购买委托。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "平台开放",
-      "用户研究",
-      "AI购物"
-    ],
-    "relatedArticleIds": [
-      "radar-2f2d584c9b2fa417"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-2f2d584c9b2fa417",
-        "title": "基因人工智能成为58%越南城市消费者的购物顾问",
-        "source": "Theinvestor",
-        "date": "2026-10-09",
-        "url": "https://theinvestor.vn/generative-ai-becomes-shopping-adviser-for-58-of-urban-vietnamese-consumers-d20187.html",
-        "quote": "Generative artificial intelligence is rapidly becoming part of the shopping journey in Vietnam, with 58% of urban users turning to tools such as ChatGPT and Gemini to research products and services before buying, according to a survey by market research firm Q&Me.",
-        "role": "该材料的直接依据",
-        "sourceHash": "adbf6ffce80b7452baa29e1e6102fd5de7d1ba2f7047f9be42f3bbf2611bf1ee"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "bd410388cc82dd9ed30ebd2f9326b13ced79ec47ca99968ecacdeaddc1a1b564",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
     "id": "spark-radar-b24c4bd106633ad7",
     "kind": "spark",
     "category": "交易与信任",
@@ -2145,6 +2074,77 @@
     ],
     "sourceCount": 1,
     "fingerprint": "be415138b0678f0c11ab55e6e007a8a917e9caca65b2c8b3e67cf720a5b8ed18",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-afb18ab9afb669c6",
+    "kind": "spark",
+    "category": "交易与信任",
+    "title": "代理付费买研究，迁移导购须先验证信息增益",
+    "summary": "如果交易代理能自行购买研究的描述成立，迁移到导购需有可合法购买、且能补足商品判断的信息源。产品可按信息缺口决定是否付费，而非默认采购；代价是检索变慢，也可能付钱后仍无法区分候选商品。",
+    "counterpoint": "金融研究采购并非消费品导购案例；摘录未展示研究质量或决策收益，支付能力本身无法证明付费资料优于公开信息。",
+    "experiment": "针对公开资料无法区分的候选商品，对比付费资料是否补足可核实的关键差异，并记录成本。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "交易协议",
+      "用户研究"
+    ],
+    "relatedArticleIds": [
+      "radar-afb18ab9afb669c6"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-afb18ab9afb669c6",
+        "title": "AI Agent Affairs 解释: X402, AP2和稳定币如何启用自主商务",
+        "source": "Yellow.com",
+        "date": "2026-10-09",
+        "url": "https://yellow.com/learn/ai-agent-payments-explained-x402-ap2-stablecoins",
+        "quote": "22, Coinbase gave AI trading agents a new skill : buying their own research.",
+        "role": "该材料的直接依据",
+        "sourceHash": "0d870ec5b4063312de45e30cba17044a9def8e0d57e3332ff2330e76ced6a9ee"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "32744d4d74e9cbadaeead13976e34a710f8c504f8fd90308948dac5e5d92ed0b",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-2f2d584c9b2fa417",
+    "kind": "spark",
+    "category": "入口与交互",
+    "title": "城市用户购前研究线索更支持咨询而非代购",
+    "summary": "Q&Me调查所述行为是购买前研究产品与服务，因此导购可优先投入可追溯的比较依据和待核实项，而不是据此优先开发自动下单；代价是把成交留在其他渠道，咨询价值较难直接归因到销售。",
+    "counterpoint": "58%对应调查中的城市用户，摘录没有抽样方法、使用频率或成交数据；偶尔问过AI与持续依赖AI购买，可能落在同一口径内。",
+    "experiment": "在目标城市用户中回溯最近的购前AI会话，区分资料查询、候选比较与实际购买委托。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "平台开放",
+      "用户研究",
+      "AI购物"
+    ],
+    "relatedArticleIds": [
+      "radar-2f2d584c9b2fa417"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-2f2d584c9b2fa417",
+        "title": "基因人工智能成为58%越南城市消费者的购物顾问",
+        "source": "Theinvestor",
+        "date": "2026-10-09",
+        "url": "https://theinvestor.vn/generative-ai-becomes-shopping-adviser-for-58-of-urban-vietnamese-consumers-d20187.html",
+        "quote": "Generative artificial intelligence is rapidly becoming part of the shopping journey in Vietnam, with 58% of urban users turning to tools such as ChatGPT and Gemini to research products and services before buying, according to a survey by market research firm Q&Me.",
+        "role": "该材料的直接依据",
+        "sourceHash": "adbf6ffce80b7452baa29e1e6102fd5de7d1ba2f7047f9be42f3bbf2611bf1ee"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "bd410388cc82dd9ed30ebd2f9326b13ced79ec47ca99968ecacdeaddc1a1b564",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",

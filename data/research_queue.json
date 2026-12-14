@@ -1,20 +1,68 @@
 [
   {
+    "id": "radar-3e32edcb94df34e0",
+    "title": "How AI Is Changing Holiday Shopping—and What to Know",
+    "url": "https://time.com/article/2026/12/14/ai-shopping-holidays-2026/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-fc470c60c79b2caf",
+    "title": "Google Gives Gemini AI Agent Autonomous Shopping and Calling",
+    "url": "https://www.techbuzz.ai/articles/google-gives-gemini-ai-agent-autonomous-shopping-and-calling",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-4cdc7b73da898e0e",
+    "title": "How much ad budget should move to AI shopping in 2027?",
+    "url": "https://martech.org/how-much-ad-budget-should-move-to-ai-shopping-in-2027/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-21eb39b91048fd19",
+    "title": "Focus on stores, AI and automation sees Ikea land in RTIH and 3D Cloud's Retailers of the Year series",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/14/focus-on-stores-ai-and-automation-sees-ikea-land-in-rtih-and-3d-clouds-retailers-of-the-year-series",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-586f3e2ab84de3b6",
+    "title": "Holiday Shopping Surge Puts AI on Hardware Retailers’ Radar",
+    "url": "https://hardwareretailing.com/holiday-shopping-surge-puts-ai-on-hardware-retailers-radar/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-125081be6a76a2d1",
+    "title": "Amazon launches Alexa for Shopping in India with AI product comparisons, price tracking and personalised...",
+    "url": "https://www.moneycontrol.com/technology/amazon-launches-alexa-for-shopping-in-india-with-ai-product-comparisons-price-tracking-and-personalised-recommendations-article-14103187.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3ebcd979daa346c4",
+    "title": "美团：已处置 3500 多家给同行刷差评的商家，大众点评对异常评价前置主动拦截率达 92%",
+    "url": "https://www.ithome.com/1/041/799.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-29e07b23e5e0a192",
+    "title": "中国大厂折腾AI购物一年，让行业认清了一个现实",
+    "url": "https://news.pedaily.cn/202612/573194.shtml",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-7de098f996a51daf",
     "title": "Amex Offers in ChatGPT: a new commerce media channel",
     "url": "https://www.contentgrip.com/amex-offers-chatgpt-plugin/",
     "status": "evidence_question"
   },
   {
-    "id": "radar-5b347c79224c2946",
-    "title": "Ecommerce’s Bot Traffic Dilemma",
-    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-c1fc94dd31eaf6c9",
     "title": "American Express plugs its offers into ChatGPT's shopping conversations",
     "url": "https://ppc.land/american-express-plugs-its-offers-into-chatgpts-shopping-conversations/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ab919b46be922032",
+    "title": "AI Reshapes Holiday Shopping and Product Discovery",
+    "url": "https://cwibc.co.id/en/ai-holiday-shopping-retail",
     "status": "evidence_question"
   },
   {
@@ -255,6 +303,12 @@
     "id": "radar-577b480af67ac0e4",
     "title": "电商差等生沃尔玛逆袭成AI购物先锋的底层逻辑",
     "url": "https://eu.36kr.com/zh/p/4106272419530496",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d891b43c6d8a5a7e",
+    "title": "Eagle Eye Uses AI To Rank Weekly Retail Promotions For Each Shopper",
+    "url": "https://smbtech.au/news/eagle-eye-uses-ai-to-rank-weekly-retail-promotions-for-each-shopper/",
     "status": "evidence_question"
   },
   {
@@ -1317,6 +1371,12 @@
     "id": "radar-c21c83938c9d0d9b",
     "title": "11月30日电商早报：TEMU对欧承诺保护消费者；豆包大模型电视双11卖破亿- 栏目",
     "url": "https://www.ebrun.com/20261130/727304.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-421b29eb38ab50c8",
+    "title": "美团2026年Q3财报：主业回血食杂零售与AI成长期引擎- 零售",
+    "url": "https://www.ebrun.com/20261130/727343.shtml",
     "status": "evidence_question"
   },
   {
@@ -2469,6 +2529,12 @@
     "id": "radar-e817bf32e624e49b",
     "title": "同程旅行接入支付宝AI支付：考前抢好价房，让智能体来办",
     "url": "https://www.pingwest.com/a/319736",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-baf3380962434d1b",
+    "title": "Walmart Is Rethinking Advertising for Agentic Shopping",
+    "url": "https://www.markhub24.com/post/walmart-is-rethinking-advertising-for-agentic-shopping",
     "status": "evidence_question"
   },
   {
@@ -4143,6 +4209,12 @@
     "id": "radar-c89b7c6d0c3d4394",
     "title": "Google Pay Gets AI Shopping Feature In India: Try Clothes, Find Similar Products With Images",
     "url": "https://www.moneycontrol.com/technology/google-pay-tests-fashion-discovery-section-with-virtual-try-on-and-visual-search-in-india-article-14066340.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-114ce42ed34c97b8",
+    "title": "Walmart Builds Infrastructure for Agentic Commerce, With Implications for Brands",
+    "url": "https://consumergoods.com/walmart-builds-infrastructure-agentic-commerce-implications-brands",
     "status": "evidence_question"
   },
   {
@@ -6531,6 +6603,12 @@
     "id": "radar-4c6573f3974d89c7",
     "title": "Meta discusses protocols for agentic commerce",
     "url": "https://www.socialmediatoday.com/news/meta-discusses-protocols-for-agentic-commerce/832446/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-c0f7f7a85a0905e3",
+    "title": "Google tweaks its AI shopping experience ahead of the holidays",
+    "url": "https://www.retailbrew.com/stories/google-tweaks-its-ai-shopping-experience-ahead-of-the-holidays",
     "status": "evidence_question"
   },
   {
