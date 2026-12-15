@@ -1941,40 +1941,6 @@
     "takeaways": []
   },
   {
-    "id": "spark-radar-b24c4bd106633ad7",
-    "kind": "spark",
-    "category": "交易与信任",
-    "title": "商户准备率不能替代自动成交的立项依据",
-    "summary": "报告将商户积极准备与涉及自主代理的交易分别计量，不能把前者当作可用供给。导购应按商户可实际跑通的交易环节分阶段接入，而非按准备意愿批量上线；代价是招商进展不能立即转化为覆盖规模。",
-    "counterpoint": "89%的商户与3%的交易分母不同，差距不等于准备失败；交易占比也可能受需求、统计定义或接入时点影响，不能直接归因于基础设施分裂。",
-    "experiment": "对拟合作且声称已准备的商户试跑代理订单，记录实际可完成环节，再与其准备声明逐项对照。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "电商观察"
-    ],
-    "relatedArticleIds": [
-      "radar-b24c4bd106633ad7"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-b24c4bd106633ad7",
-        "title": "分崩离析的大门:谁控制代理商业分道扬镳",
-        "source": "Forkast News",
-        "date": "2026-10-09",
-        "url": "https://forkast.news/the-fragmenting-gate-who-controls-agentic-commerce-is-splitting-across-every-layer/",
-        "quote": "While 89% of merchants are actively preparing for agentic commerce , only 3% of transactions currently involve autonomous agents, according to the Checkout.com 2026 report .",
-        "role": "该材料的直接依据",
-        "sourceHash": "3412919cdbc41cc70b10b493fe64e76f0d78ac0e0e0e334a7f3d1971b56c52ae"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "5489414a2f75e8449d214cc2d644f0fc15bdbbec3d6915edd190f840a212c9ae",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
     "id": "spark-radar-cc4fff395fe705d7",
     "kind": "spark",
     "category": "交易与信任",
@@ -2151,6 +2117,40 @@
     "takeaways": []
   },
   {
+    "id": "spark-radar-b24c4bd106633ad7",
+    "kind": "spark",
+    "category": "交易与信任",
+    "title": "商户准备率不能替代自动成交的立项依据",
+    "summary": "报告将商户积极准备与涉及自主代理的交易分别计量，不能把前者当作可用供给。导购应按商户可实际跑通的交易环节分阶段接入，而非按准备意愿批量上线；代价是招商进展不能立即转化为覆盖规模。",
+    "counterpoint": "89%的商户与3%的交易分母不同，差距不等于准备失败；交易占比也可能受需求、统计定义或接入时点影响，不能直接归因于基础设施分裂。",
+    "experiment": "对拟合作且声称已准备的商户试跑代理订单，记录实际可完成环节，再与其准备声明逐项对照。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "电商观察"
+    ],
+    "relatedArticleIds": [
+      "radar-b24c4bd106633ad7"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-b24c4bd106633ad7",
+        "title": "分崩离析的大门:谁控制代理商业分道扬镳",
+        "source": "Forkast News",
+        "date": "2026-10-09",
+        "url": "https://forkast.news/the-fragmenting-gate-who-controls-agentic-commerce-is-splitting-across-every-layer/",
+        "quote": "While 89% of merchants are actively preparing for agentic commerce , only 3% of transactions currently involve autonomous agents, according to the Checkout.com 2026 report .",
+        "role": "该材料的直接依据",
+        "sourceHash": "3412919cdbc41cc70b10b493fe64e76f0d78ac0e0e0e334a7f3d1971b56c52ae"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "5489414a2f75e8449d214cc2d644f0fc15bdbbec3d6915edd190f840a212c9ae",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
     "id": "spark-radar-2387a4780279f204",
     "kind": "spark",
     "category": "入口与交互",
@@ -2288,40 +2288,6 @@
     ],
     "sourceCount": 1,
     "fingerprint": "f42c933a0c654fbcff5d1e5c720fc2fa920a932cc9f0129a2ce952202d478dbc",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
-    "id": "spark-radar-e5635317a44de143",
-    "kind": "spark",
-    "category": "交易与信任",
-    "title": "自主商品运营与个性化导购应分开设定目标",
-    "summary": "招聘描述把实时个性化与自主商品运营放在同一商业体系中。若迁移到导购，需先区分商家的商品运营目标与用户的选购目标，避免共用排序目标；代价是增加目标冲突的处理与配置工作，而非直接复用运营策略。",
-    "counterpoint": "岗位介绍表达的是服务方向，并不证明这些能力已规模化落地；共同建设商业基础设施，也不意味着运营目标已经进入导购排序。",
-    "experiment": "要求提供导购与商品运营的目标定义，检查两者冲突时由谁决定推荐顺序。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "电商观察"
-    ],
-    "relatedArticleIds": [
-      "radar-e5635317a44de143"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-e5635317a44de143",
-        "title": "代理商务经理",
-        "source": "Accenture",
-        "date": "2026-10-08",
-        "url": "https://www.accenture.com/gb-en/careers/jobdetails?id=R00361839_en",
-        "quote": "Within Song, our Commerce & AI practice helps organisations design, build, and scale modern digital commerce ecosystems, embedding Generative AI and Agentic AI into commerce to enable real-time personalisation, autonomous merchandising and intelligent customer engagement at scale.",
-        "role": "该材料的直接依据",
-        "sourceHash": "0ae09bf20dacc6dacb185ef1e581220193380722e3096b6857396f224915a20a"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "49b3fc72cf9c25b4e41969e4d1c4049c49fee613844ee4e76b4bf9dc5292f2f9",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
@@ -2466,6 +2432,41 @@
     ],
     "sourceCount": 1,
     "fingerprint": "384d710836b73b7f9c8c18ca1ee02b022ca73546323580dc32eb90c567c3c07d",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-4dac54b635137e65",
+    "kind": "spark",
+    "category": "用户与增长",
+    "title": "零售代理决定下一步不等于适合主动导购",
+    "summary": "如果代理分析客户数据并决定下一步行动的描述成立，迁移到导购仍需确认行动服务于当前选购任务，而非营销触达。可先让代理提出下一步建议、由用户触发；代价是减少自动执行机会，并增加一次确认。",
+    "counterpoint": "材料是未来分享会预告，机制定义也被截断，没有展示实际决策记录。所谓下一步可能是营销动作，不能据此认定已有选购代理。",
+    "experiment": "索取真实决策记录，核对输入数据、行动类型与用户选购目标，确认是否只是自动营销。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "个性化",
+      "AI购物"
+    ],
+    "relatedArticleIds": [
+      "radar-4dac54b635137e65"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-4dac54b635137e65",
+        "title": "零售中人工智能:增强个性化和营销有效性",
+        "source": "Vietnam.vn",
+        "date": "2026-10-08",
+        "url": "https://www.vietnam.vn/en/agentic-ai-trong-ban-le-nang-cao-ca-nhan-hoa-va-hieu-qua-tiep-thi",
+        "quote": "Agentic AI in retail is a model where AI agents analyze customer data, decide on the next course of …",
+        "role": "该材料的直接依据",
+        "sourceHash": "196ff8fc06e8b0ff405a6db4ac0adcc5886606d1030821aed96958c702562921"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "2a95c1116847cac1ee063bc4ce715190fe5fc893b3cf42c4ebec1c6ccc108bd2",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",

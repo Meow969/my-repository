@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T02:19:30+08:00",
-  "newCount": 13,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T06:30:34+08:00",
+  "newCount": 27,
   "title": "先读这几条，再形成判断",
   "articleIds": [
+    "radar-c88313be8c158929",
+    "radar-01f32770fd31ec50",
     "radar-4cdc7b73da898e0e",
-    "radar-21eb39b91048fd19",
-    "radar-284b33cbac36d041",
     "radar-dc0a3a6c0f6a53a0",
-    "radar-8bdc7813d103ef8e"
+    "radar-10d788692ddfa0dd"
   ],
   "insightIds": [
     "echo-survey-to-behavior",
@@ -52,21 +52,21 @@
     "spark-radar-e325876670d82402",
     "spark-radar-a7d361858fd5ee9f",
     "spark-radar-aee907604250b3cc",
-    "spark-radar-b24c4bd106633ad7",
     "spark-radar-cc4fff395fe705d7",
     "spark-radar-4159367a59df4c96",
     "spark-radar-a64a4654487cfdb3",
     "spark-radar-afb18ab9afb669c6",
     "spark-radar-2f2d584c9b2fa417",
+    "spark-radar-b24c4bd106633ad7",
     "spark-radar-2387a4780279f204",
     "spark-radar-47a2914f9b3b5c69",
     "spark-radar-7f99543b6cbdb838",
     "spark-radar-3feae84bb92744a4",
-    "spark-radar-e5635317a44de143",
     "spark-radar-4fbea4d5142dcda7",
     "spark-radar-9e5048023e6ff3d9",
     "spark-radar-d9ad558e0da2efc7",
-    "spark-radar-43500a560c99587f"
+    "spark-radar-43500a560c99587f",
+    "spark-radar-4dac54b635137e65"
   ],
   "note": "近14天已提取原文的多来源精选；零新增时保留阅读入口，不制造“今日新趋势”。",
   "analysisMode": "逐条原文短摘录驱动的产品推演；回声为多材料研究；未配置模型时显示待验证产品问题"

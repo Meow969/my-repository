@@ -1,14 +1,134 @@
 [
   {
+    "id": "radar-da6fddb36a51a5cd",
+    "title": "Bridgeline Digital Debuts App Store for AI-Powered eCommerce",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/bridgeline-digital-debuts-app-store-for-ai-powered-ecommerce/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-b6274acd7bd38df3",
+    "title": "Google adds new Gemini options for price monitoring and calls to merchants",
+    "url": "https://www.digitalcommerce360.com/2026/12/15/google-adds-new-gemini-options-for-price-monitoring-and-calls-to-merchants/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d53bd1a299d3824b",
+    "title": "AI购物代理开放协议启动 商品数据可读性成新门槛",
+    "url": "https://www.globalpod.cn/content/14713",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-c88313be8c158929",
+    "title": "AI Shopping Hosts Are Coming for the Influencer Economy",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-shopping-hosts-are-coming-for-the-influencer-economy/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-01f32770fd31ec50",
+    "title": "Kingfisher Group doubles down on data and AI to earn a spot in RTIH's Retailers of the Year series",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/15/kingfisher-group-doubles-down-on-data-and-ai-to-earn-a-spot-in-rtihs-retailers-of-the-year-series",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8723a4fdbe11dfab",
+    "title": "2026 RTIH Retail Technology Hot 100 List star Everseen launches Unified Vision AI Platform",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/15/2026-rtih-retail-technology-hot-100-list-star-everseen-launches-unified-vision-ai-platform",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-dfe25dd175603ccc",
+    "title": "Agentic Commerce Market to Reach USD 3.87 Billion by 2036,",
+    "url": "https://www.openpr.com/news/4716020/agentic-commerce-market-to-reach-usd-3-87-billion-by-2036",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1cf0649b7c856055",
+    "title": "ESW's Frank Kouretas: brands need to stop researching agentic commerce and start testing it",
+    "url": "https://www.thecheckout.eu/article/esw-frank-kouretas-agentic-commerce",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-36d3e8755e2a7147",
+    "title": "Gen Z And Millennials Drive Hong Kong To The Top Of The AI Shopping Surge But Nearly Half Have Ditched A Brand Because Of It",
+    "url": "https://menafn.com/1112116930/Gen-Z-And-Millennials-Drive-Hong-Kong-To-The-Top-Of-The-AI-Shopping-Surge-But-Nearly-Half-Have-Ditched-A-Brand-Because-Of-It",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-9d9e9046e4b03d93",
+    "title": "101 Bikes Sues Amazon Over Its Shopping AI Responses",
+    "url": "https://www.briefia.fr/en/article/101-bikes-sues-amazon-over-its-shopping-ai-responses",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-aa2e22750312f688",
+    "title": "12 Days of Agentic Shopping: How Global Retailers Use Google Cloud's Gemini for Customer Experience to Reinvent the Holiday Customer Journey",
+    "url": "https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-3e32edcb94df34e0",
     "title": "How AI Is Changing Holiday Shopping—and What to Know",
     "url": "https://time.com/article/2026/12/14/ai-shopping-holidays-2026/",
     "status": "evidence_question"
   },
   {
+    "id": "radar-03766a7f87e25c54",
+    "title": "Google进军消费级AI智能体市场可代用户购物及致电商家- Google 谷歌",
+    "url": "https://www.cnbeta.com.tw/articles/tech/1590774.htm",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-fc470c60c79b2caf",
     "title": "Google Gives Gemini AI Agent Autonomous Shopping and Calling",
     "url": "https://www.techbuzz.ai/articles/google-gives-gemini-ai-agent-autonomous-shopping-and-calling",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1e7a928bae7f55fd",
+    "title": "AI支付爆火 稳定币龙头Circle仅分得一杯羹？行业格局与发展前景深度解析",
+    "url": "https://eu.36kr.com/zh/p/4113383269549832",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-63b32abb063a370c",
+    "title": "Explained: How Google's New Gemini AI Agent Can Manage Your Emails, Shopping And Daily Tasks",
+    "url": "https://www.timesnownews.com/technology-science/explained-how-googles-new-gemini-ai-agent-can-manage-your-emails-shopping-and-daily-tasks-article-156676341",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-bc46cdb08ca836c5",
+    "title": "Google Gemini AI agent can manage emails, shopping and daily tasks: All details",
+    "url": "https://www.thehansindia.com/tech/google-gemini-ai-agent-can-manage-emails-shopping-and-daily-tasks-all-details-1151841",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-125b8c92eb796c3a",
+    "title": "Agentic Commerce. Trust Starts with Testing.",
+    "url": "https://www.atmmarketplace.com/blogs/agentic-commerce-trust-starts-with-testing/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-30afca82dd75e021",
+    "title": "Would You Give AI Your Wallet? Pizza Ordering Is Testing the Future of Payments",
+    "url": "https://www.insighttrendsworld.com/post/would-you-give-ai-your-wallet-pizza-ordering-is-testing-the-future-of-payments",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ca83668709f5c8fb",
+    "title": "Google Launches Free Gemini AI Agent for Calls and Shopping",
+    "url": "https://newskarnataka.com/technology/google-launches-free-gemini-ai-agent-for-calls-and-shopping/15122026/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-260ed500bb83f6f2",
+    "title": "AI Agents Can Now Do Our Christmas Shopping. But Can We Trust Them?",
+    "url": "https://menafn.com/1112120585/AI-Agents-Can-Now-Do-Our-Christmas-Shopping-But-Can-We-Trust-Them",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ba58674f71cfb514",
+    "title": "金融出海｜Global Payments中国区总经理施南飞：中企出海需要本地化支付，AI助力跨境支付风控",
+    "url": "https://www.jiemian.com/article/15446499.html",
     "status": "evidence_question"
   },
   {
@@ -36,12 +156,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-3ebcd979daa346c4",
-    "title": "美团：已处置 3500 多家给同行刷差评的商家，大众点评对异常评价前置主动拦截率达 92%",
-    "url": "https://www.ithome.com/1/041/799.htm",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-29e07b23e5e0a192",
     "title": "中国大厂折腾AI购物一年，让行业认清了一个现实",
     "url": "https://news.pedaily.cn/202612/573194.shtml",
@@ -51,6 +165,12 @@
     "id": "radar-7de098f996a51daf",
     "title": "Amex Offers in ChatGPT: a new commerce media channel",
     "url": "https://www.contentgrip.com/amex-offers-chatgpt-plugin/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5b347c79224c2946",
+    "title": "Ecommerce’s Bot Traffic Dilemma",
+    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
     "status": "evidence_question"
   },
   {
@@ -2028,6 +2148,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-154e72f7bbafaa99",
+    "title": "AI辅助购物渗透加深，白酒消费形成委托型决策与四种模式并存",
+    "url": "https://www.huxiu.com/article/4908096.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-18c7f83085125929",
     "title": "AI shopping needs a correction process",
     "url": "https://www.smartbrief.com/original/ai-shopping-needs-a-correction-process",
@@ -2181,6 +2307,12 @@
     "id": "radar-ee8f3551305f6bb4",
     "title": "豆包App灰测豆包购物功能 配一级入口可AI对话下单",
     "url": "https://www.guandian.cn/m/show/632275",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5d238eba99ed1150",
+    "title": "How AI shopping agents could boost small merchants",
+    "url": "https://www.mastercard.com/us/en/news-and-trends/stories/2026/shopify-holiday-shopping-small-business.html",
     "status": "evidence_question"
   },
   {
@@ -2496,6 +2628,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-65590bbe84e9a784",
+    "title": "More than half of Canadians use AI during shopping journey: Ad Hoc Research",
+    "url": "https://retail-insider.com/bulletin/2026/11/more-than-half-of-canadians-use-ai-during-shopping-journey-ad-hoc-research/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-2d8c705aeb08c2e9",
     "title": "CoCreate伦敦峰会揭开跨境B2B电商新机遇：阿里国际站欧洲订单三年增长70%",
     "url": "https://www.leiphone.com/category/industrynews/eqi19Azefys58IT4.html",
@@ -2676,6 +2814,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-4491877eefe5f8cb",
+    "title": "UQPAY Takes Visa Payment Passkey Live, Lays Agentic Groundwork",
+    "url": "https://www.financexmagazine.com/post/uqpay-takes-visa-payment-passkey-live-lays-agentic-groundwork",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-10d91ff94bd0a293",
     "title": "The agentic era brings new challenges for commerce. Here’s how to solve them.",
     "url": "https://www.salesforce.com/blog/agentic-commerce-challenges-solutions/?bc=OTH",
@@ -2853,6 +2997,12 @@
     "id": "radar-687a0f51fcc79677",
     "title": "AI Shopping Agents Fail 43% of the Time. Most Failures Still End in a Purchase.",
     "url": "https://aimmediahouse.com/retail/ai-shopping-agents-fail-43-of-the-time-most-failures-still-end-in-a-purchase",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-45162745eb0eb340",
+    "title": "Daydream Launches AI Fashion Agent With Shopper-Approved Checkout",
+    "url": "https://www.unite.ai/daydream-launches-ai-fashion-agent-with-shopper-approved-checkout/",
     "status": "evidence_question"
   },
   {
@@ -3843,6 +3993,12 @@
     "id": "radar-bf288ce81c7f01ad",
     "title": "AI shopping agents put Amazon and Walmart's $74 billion retail media business at a crossroads",
     "url": "https://www.storyboard18.com/brand-marketing/ai-shopping-agents-put-amazon-and-walmarts-74-billion-retail-media-business-at-a-crossroads-ws-l-114099.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5c33531445700d12",
+    "title": "firmly Raises $15 Million Series A and Launches Ask Agent to Help Merchants More Easily Adopt Agentic Commerce",
+    "url": "https://finance.yahoo.com/technology/ai/articles/firmly-raises-15-million-series-140000826.html",
     "status": "evidence_question"
   },
   {
@@ -7173,6 +7329,12 @@
     "id": "radar-e777d9ea1fb753f8",
     "title": "﻿支付宝餐饮行业总经理武永生：AI时代，餐饮行业将被进一步重塑",
     "url": "https://news.qq.com/rain/a/20260923A0A5NF00",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-917fe8c8c9be8907",
+    "title": "Beyond the Checkout: How PayU Is Building for the Agentic Commerce Era",
+    "url": "https://www.moneycontrol.com/mc-buzz/beyond-the-checkout-how-payu-is-building-for-the-agentic-commerce-era-article-14036298.html",
     "status": "evidence_question"
   },
   {
