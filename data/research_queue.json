@@ -1,5 +1,65 @@
 [
   {
+    "id": "radar-6344f565e88f461e",
+    "title": "How Walmart, Newegg and Gap are adapting ecommerce for AI shopping agents",
+    "url": "https://www.digitalcommerce360.com/2026/12/16/how-walmart-newegg-and-gap-are-adapting-ecommerce-for-ai-shopping-agents/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d026096568eba2ac",
+    "title": "电商千万级卖家：AI带货从 0 到 1 保姆级教程。",
+    "url": "https://www.woshipm.com/share/6511993.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d36f19fe23775409",
+    "title": "AI Grocery Shopping Wins on Price, Not Checkout",
+    "url": "https://abasto.com/en/news/ai-grocery-shopping-wins-on-price-not-checkout/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-79ac187d1afdd592",
+    "title": "OpenAI Cuts AI Agent Blocking by Half as ChatGPT Pushes Into Retail Checkout",
+    "url": "https://finance.biggo.com/news/71395d93-134e-486d-ba0b-a93a56a0a849",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1bde1df4396293c0",
+    "title": "Research shows AI usage highest for comparison shopping",
+    "url": "https://www.bluebookservices.com/research-shows-ai-usage-highest-for-comparison-shopping/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-650685a7a2dc809b",
+    "title": "AI代理购物落地 自主成交不到总额1%",
+    "url": "https://www.ebrun.com/20261217/728774.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-854dfb653f235326",
+    "title": "AI购物代理仍在早期：推荐见效，下单结算未成熟",
+    "url": "https://www.digitaltoday.co.kr/cn/view/140854/ai-shopping-agents-recommendations-grow-autonomous-checkout-still-in-its-infancy",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3e05f76aa60e375f",
+    "title": "Walmart taps AI, delivery to make last-minute holiday shopping easier",
+    "url": "https://massmarketretailers.com/walmart-taps-ai-delivery-to-make-last-minute-holiday-shopping-easier/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-afc085170b4834a4",
+    "title": "Bunnings AI assistant lifts online sales as retailers push",
+    "url": "https://cfotech.com.au/story/bunnings-ai-assistant-lifts-online-sales-as-retailers-push",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-fd33b7ef0d5fa307",
+    "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
+    "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-b091ddcc9fa5c504",
     "title": "Tesco added to RTIH's Retailers of the Year series for focus on ESLs, AI, automation and crime reporting",
     "url": "https://retailtechinnovationhub.com/home/2026/12/16/tesco-added-to-rtihs-retailers-of-the-year-series-for-focus-on-esls-ai-automation-and-crime-reporting",
@@ -48,9 +108,27 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-6ce3093f705221a7",
+    "title": "Meta Muse Lands in India: The Agentic Commerce Land-Grab Begins",
+    "url": "https://futurumgroup.com/insights/meta-muse-lands-in-india-the-agentic-commerce-land-grab-begins/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-b6274acd7bd38df3",
     "title": "Google adds new Gemini options for price monitoring and calls to merchants",
     "url": "https://www.digitalcommerce360.com/2026/12/15/google-adds-new-gemini-options-for-price-monitoring-and-calls-to-merchants/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-13013b82c2c7a260",
+    "title": "Kakao推出AI智能体集成平台，支持Kakao Pay支付",
+    "url": "https://www.mpaypass.com.cn/news/202612/16140433.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-dfa23deaa7de0a68",
+    "title": "BrightEdge: Amazon's ChatGPT Shopping Citations Fall 96% as It Restricts AI Shopping Agents",
+    "url": "https://finance.yahoo.com/technology/ai/articles/brightedge-amazons-chatgpt-shopping-citations-140000783.html",
     "status": "evidence_question"
   },
   {
@@ -72,6 +150,24 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-adfe8b53b40021b7",
+    "title": "赛富时：网络购物者通过AI开启购物旅程的比例达20% AI导流量增长93%",
+    "url": "https://emwap.eastmoney.com/a/202612163957097917.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8ebb4041b3894d05",
+    "title": "Adobe推出面向AI购物代理的 Commerce Business Agent",
+    "url": "https://www.unite.ai/zh-cn/adobe-unveils-commerce-business-agent-for-ai-shopping-agents/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-16c95f539c9d6203",
+    "title": "Nubank for Agents发布：可让外部AI智能体查账、通过Pix支付",
+    "url": "https://www.mpaypass.com.cn/news/202612/16130730.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-d53bd1a299d3824b",
     "title": "AI购物代理开放协议启动 商品数据可读性成新门槛",
     "url": "https://www.globalpod.cn/content/14713",
@@ -81,6 +177,12 @@
     "id": "radar-0eec299e78910d60",
     "title": "Google Launches Gemini AI Agent to Handle Calls, Bookings and Shopping",
     "url": "https://en.politis.com.cy/life/tech/1084118/google-launches-gemini-ai-agent-to-handle-calls-bookings-and-shopping",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-78807687f3dcc9d2",
+    "title": "Agentic Commerce Puts AI Shopping Agents at the Online Checkout",
+    "url": "https://www.openpr.com/news/4717114/agentic-commerce-puts-ai-shopping-agents-at-the-online-checkout",
     "status": "evidence_question"
   },
   {
@@ -204,6 +306,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-1895c95effe119f8",
+    "title": "E-bike lawsuit could test whether Amazon is liable for what its AI shopping assistant says",
+    "url": "https://www.geekwire.com/2026/e-bike-lawsuit-could-test-whether-amazon-is-liable-for-what-its-ai-shopping-assistant-says/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-125b8c92eb796c3a",
     "title": "Agentic Commerce. Trust Starts with Testing.",
     "url": "https://www.atmmarketplace.com/blogs/agentic-commerce-trust-starts-with-testing/",
@@ -273,6 +381,12 @@
     "id": "radar-7de098f996a51daf",
     "title": "Amex Offers in ChatGPT: a new commerce media channel",
     "url": "https://www.contentgrip.com/amex-offers-chatgpt-plugin/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5b347c79224c2946",
+    "title": "Ecommerce’s Bot Traffic Dilemma",
+    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
     "status": "evidence_question"
   },
   {
@@ -633,6 +747,18 @@
     "id": "radar-e8bc929d2b954f15",
     "title": "Google Shopping Ads With AI Label",
     "url": "https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-369c60055f711b90",
+    "title": "零售日报：苏宁易购押注AI求变零售老将的双线突围- 栏目",
+    "url": "https://m.ebrun.com/728180.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-b4091ea9ea5683fb",
+    "title": "Five Ways AI Is Transforming Apparel and Footwear Retailing in 2026—and What’s Next",
+    "url": "https://coresight.com/research/five-ways-ai-is-transforming-apparel-and-footwear-retailing-in-2026-and-whats-next/",
     "status": "evidence_question"
   },
   {
@@ -3492,6 +3618,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-23739f44cc5a8c3d",
+    "title": "Amazon plans a 'World Product Graph' to own the world's product data and fend off AI shopping agents",
+    "url": "https://mlq.ai/news/amazon-plans-a-world-product-graph-to-own-the-worlds-product-data-and-fend-off-ai-shopping-agents-reuters-reports/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-d71e6c910709ac6f",
     "title": "Agentic commerce",
     "url": "https://ppc.land/agentic-commerce/",
@@ -3609,6 +3741,12 @@
     "id": "radar-5cbe011016d079fc",
     "title": "零售日报：京东双11售出5000万件AI产品 服务订单超3亿",
     "url": "https://www.ebrun.com/20261112/720004.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-437ff9c3db9dce55",
+    "title": "Agentic Commerce: Are AI Agents Actually Buying?",
+    "url": "https://insights4vc.substack.com/p/agentic-commerce-are-ai-agents-actually",
     "status": "evidence_question"
   },
   {
@@ -6777,6 +6915,12 @@
     "id": "radar-907b8962018b7cd5",
     "title": "2026中国出口跨境电商发展趋势白皮书：AI与新兴市场双引擎",
     "url": "https://caifuhao.eastmoney.com/news/20261012001000812666440",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-11cc8c14dfdb6d30",
+    "title": "The next era of retail tech — with AI at the core",
+    "url": "https://www.retaildive.com/spons/the-next-era-of-retail-tech-with-ai-at-the-core/832339/",
     "status": "evidence_question"
   },
   {

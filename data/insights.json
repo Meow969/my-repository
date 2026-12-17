@@ -1458,69 +1458,34 @@
     "takeaways": []
   },
   {
-    "id": "spark-radar-11cc8c14dfdb6d30",
+    "id": "spark-radar-9843a07076d0e18a",
     "kind": "spark",
     "category": "交易与信任",
-    "title": "前线减员压力下，导购应减少店员操作负担",
-    "summary": "资料将前线提速与人员减少并列，迁移到导购的前提是助手能接入店员实际使用的商品信息。产品宜优先提供接待中可直接引用的短答案，而非要求完整录入顾客画像；代价是减少个性化依据。",
-    "counterpoint": "这是零售执行压力的描述，不是导购成效证据。短答案若省略库存或适用条件，可能把操作负担转成店员核验负担。",
-    "experiment": "在同类接待任务中比较短答案与画像录入方案，记录操作步骤、核验次数及关键信息遗漏。",
+    "title": "零售更新惯性不应成为导购频繁改版的依据",
+    "summary": "摘录指出零售技术形成持续更新惯性，却未展示AI实际减速的动作。若将这一反思用于导购，可让模型更新先通过固定购物问题的回归检查，再更改面客答案；代价是新能力上线更慢。",
+    "counterpoint": "标题的减速判断不等于行业已经减少发布。问题也可能来自缺少后果审查而非发布频率，单纯延后上线未必降低错误。",
+    "experiment": "回放新旧版本对相同购物问题的答案，区分新增能力与新增错误，检查延后发布能否暴露后者。",
     "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
     "keywords": [
       "AI购物"
     ],
     "relatedArticleIds": [
-      "radar-11cc8c14dfdb6d30"
+      "radar-9843a07076d0e18a"
     ],
     "evidence": [
       {
-        "articleId": "radar-11cc8c14dfdb6d30",
-        "title": "下一个以AI为核心的零售技术时代",
-        "source": "Retail Dive",
-        "date": "2026-10-12",
-        "url": "https://www.retaildive.com/spons/the-next-era-of-retail-tech-with-ai-at-the-core/832339/",
-        "quote": "The frontline is being asked to move faster with fewer people and the systems supporting them have to evolve just as quickly.",
-        "role": "该材料的直接依据",
-        "sourceHash": "709dfbe295744f4294beb1a6316ab5809437de141017bc625f94f812642b659a"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "6f5e9d7fc62bc9d7c8cd58475bd9e58d350e48844d9c0be37d19aca3fe9cecdf",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
-    "id": "spark-radar-44b1c270d7734a65",
-    "kind": "spark",
-    "category": "入口与交互",
-    "title": "赞助商品进入对话搜索，应保留非广告替代项",
-    "summary": "THG将赞助商品接入AI购物助手，使商业投放进入对话候选。产品应让广告身份随推荐理由一起呈现，并保留非广告替代项，避免付费曝光被读成唯一最优解；代价是压缩赞助商品的独占展示空间。",
-    "counterpoint": "接入事实不说明广告是否改变排序，也不证明现有界面缺少标识。欧洲首家的说法来自厂商，不能据此推定商业效果或覆盖范围。",
-    "experiment": "用相同购物问题检查赞助与非赞助候选的展示、理由和标识，并测试用户能否识别付费曝光。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "广告推荐",
-      "AI购物"
-    ],
-    "relatedArticleIds": [
-      "radar-44b1c270d7734a65"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-44b1c270d7734a65",
-        "title": "THG 商务的首选,因为它将 Criteo 赞助产品带到 AI 购物助理解决方案中",
+        "articleId": "radar-9843a07076d0e18a",
+        "title": "违反零售技术公约,AI似乎会暂时延缓更新和新发布",
         "source": "Retail Technology Innovation Hub",
         "date": "2026-10-12",
-        "url": "https://retailtechinnovationhub.com/home/2026/10/11/first-for-thg-commerce-as-it-brings-criteo-sponsored-products-to-ai-shopping-assistant-solution",
-        "quote": "THG Commerce, part of THG Ingenuity, has integrated Criteo Sponsored Products into its AI Shopping Assistant, built using Google Cloud’s Gemini Enterprise.",
+        "url": "https://retailtechinnovationhub.com/home/2026/9/22/defying-retail-tech-convention-ai-looks-to-slow-down-the-updates-and-new-releases-for-a-while",
+        "quote": "The ethos has helped establish a continual cycle of tech updates and upgrades that has become the tech sector's common state of play in retail.",
         "role": "该材料的直接依据",
-        "sourceHash": "54263b09d564c875dbe89d9d2b85f82fa816c9e9506101edf6870f0b9ccaf651"
+        "sourceHash": "8ec74847e7a576f3ef6d1685974dc6b1e24b96f5fce988d219e3771a741d5d3a"
       }
     ],
     "sourceCount": 1,
-    "fingerprint": "6f2775024be98dcb71be4e77dd36a4f96b43170c9cbbc21e43848c05266cbddc",
+    "fingerprint": "f5ccb8229c99786a3b380280f82fc57a89ac6ea045824ec643cb91ccdcf292ef",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
@@ -1595,40 +1560,6 @@
     "takeaways": []
   },
   {
-    "id": "spark-radar-787be0533f6b6192",
-    "kind": "spark",
-    "category": "交易与信任",
-    "title": "办事能力迁移导购，须区分执行与选择授权",
-    "summary": "如果接近豆包人士的描述成立，出行与缴费被纳入同一办事布局，但缴费不等于选商品。迁移到导购须能区分用户已选定对象与委托挑选；产品可分别设置执行确认和选项确认，代价是跨任务多一步交互。",
-    "counterpoint": "搭建能力不等于任务已可完整执行，机票摘录也已截断。支付渠道仍可能承担收款，不能据此判断豆包正在替代支付宝或微信。",
-    "experiment": "分别检查指定账单缴费与未选航班出行的公开流程，确认是否存在不同的选择授权与执行确认。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "豆包"
-    ],
-    "relatedArticleIds": [
-      "radar-787be0533f6b6192"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-787be0533f6b6192",
-        "title": "豆包开始“抢活”，支付宝和微信慌不慌？",
-        "source": "野马财经",
-        "date": "2026-10-12",
-        "url": "https://www.yemacaijing.com/Index/view/id/97009.html",
-        "quote": "10月9日，《每日经济新闻》从接近豆包的人士处确认：豆包正在搭“办事”能力，出行、生活缴费都在这张网里。",
-        "role": "该材料的直接依据",
-        "sourceHash": "a8c3e18da27b6158daf1f7647b99ddb0accad1585148f3eb3970965b3b558c3d"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "1280db2f5cb0ed94a418fdbb32c76511dfaa9725309881c719e7e60a9bac77e8",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
     "id": "spark-radar-8d3d887daddec643",
     "kind": "spark",
     "category": "交易与信任",
@@ -1658,6 +1589,40 @@
     ],
     "sourceCount": 1,
     "fingerprint": "673d3c1e780569fd534207567a1706354c8336dde55d942c31b2d92f68248000",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-787be0533f6b6192",
+    "kind": "spark",
+    "category": "交易与信任",
+    "title": "办事能力迁移导购，须区分执行与选择授权",
+    "summary": "如果接近豆包人士的描述成立，出行与缴费被纳入同一办事布局，但缴费不等于选商品。迁移到导购须能区分用户已选定对象与委托挑选；产品可分别设置执行确认和选项确认，代价是跨任务多一步交互。",
+    "counterpoint": "搭建能力不等于任务已可完整执行，机票摘录也已截断。支付渠道仍可能承担收款，不能据此判断豆包正在替代支付宝或微信。",
+    "experiment": "分别检查指定账单缴费与未选航班出行的公开流程，确认是否存在不同的选择授权与执行确认。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "豆包"
+    ],
+    "relatedArticleIds": [
+      "radar-787be0533f6b6192"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-787be0533f6b6192",
+        "title": "豆包开始“抢活”，支付宝和微信慌不慌？",
+        "source": "野马财经",
+        "date": "2026-10-12",
+        "url": "https://www.yemacaijing.com/Index/view/id/97009.html",
+        "quote": "10月9日，《每日经济新闻》从接近豆包的人士处确认：豆包正在搭“办事”能力，出行、生活缴费都在这张网里。",
+        "role": "该材料的直接依据",
+        "sourceHash": "a8c3e18da27b6158daf1f7647b99ddb0accad1585148f3eb3970965b3b558c3d"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "1280db2f5cb0ed94a418fdbb32c76511dfaa9725309881c719e7e60a9bac77e8",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
@@ -1941,40 +1906,6 @@
     "takeaways": []
   },
   {
-    "id": "spark-radar-cc4fff395fe705d7",
-    "kind": "spark",
-    "category": "交易与信任",
-    "title": "自主支付的终局叙事不宜直接决定导购授权",
-    "summary": "摘录把智能体自主支付称为终极形态，却未提供可核对的交易过程。如果该描述成立，迁移到导购仍需明确用户授权范围；产品宜将推荐与扣款权限分开，代价是无法兑现完全无打扰的购买承诺。",
-    "counterpoint": "终极形态属于方向判断，并非已实现能力；另一段支付规模摘录也不能证明智能体交易已具备可靠的授权或纠错机制。",
-    "experiment": "要求展示一次从选品到扣款的完整流程，核查授权发生在哪里、商品或价格变化后是否重新确认。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "电商观察"
-    ],
-    "relatedArticleIds": [
-      "radar-cc4fff395fe705d7"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-cc4fff395fe705d7",
-        "title": "巨头博弈升级，AI自主支付还有多远？",
-        "source": "搜狐网",
-        "date": "2026-10-09",
-        "url": "https://m.sohu.com/a/1085705162_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-        "quote": "上述场景不仅展示了AI带来的商业新可能，更揭示了AI支付的终极形态——智能体自主支付。",
-        "role": "该材料的直接依据",
-        "sourceHash": "c71b1ddb58105e70397a271d7ac4ae2ef359261b70db73df620cde9d02b18473"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "42a632820a56128089bf2481317b543da3763cbf654c776a177cac0718c73bed",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
     "id": "spark-radar-4159367a59df4c96",
     "kind": "spark",
     "category": "交易与信任",
@@ -2145,6 +2076,40 @@
     ],
     "sourceCount": 1,
     "fingerprint": "5489414a2f75e8449d214cc2d644f0fc15bdbbec3d6915edd190f840a212c9ae",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-cc4fff395fe705d7",
+    "kind": "spark",
+    "category": "交易与信任",
+    "title": "自主支付的终局叙事不宜直接决定导购授权",
+    "summary": "摘录把智能体自主支付称为终极形态，却未提供可核对的交易过程。如果该描述成立，迁移到导购仍需明确用户授权范围；产品宜将推荐与扣款权限分开，代价是无法兑现完全无打扰的购买承诺。",
+    "counterpoint": "终极形态属于方向判断，并非已实现能力；另一段支付规模摘录也不能证明智能体交易已具备可靠的授权或纠错机制。",
+    "experiment": "要求展示一次从选品到扣款的完整流程，核查授权发生在哪里、商品或价格变化后是否重新确认。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "电商观察"
+    ],
+    "relatedArticleIds": [
+      "radar-cc4fff395fe705d7"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-cc4fff395fe705d7",
+        "title": "巨头博弈升级，AI自主支付还有多远？",
+        "source": "搜狐网",
+        "date": "2026-10-09",
+        "url": "https://m.sohu.com/a/1085705162_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+        "quote": "上述场景不仅展示了AI带来的商业新可能，更揭示了AI支付的终极形态——智能体自主支付。",
+        "role": "该材料的直接依据",
+        "sourceHash": "c71b1ddb58105e70397a271d7ac4ae2ef359261b70db73df620cde9d02b18473"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "42a632820a56128089bf2481317b543da3763cbf654c776a177cac0718c73bed",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
@@ -2467,6 +2432,40 @@
     ],
     "sourceCount": 1,
     "fingerprint": "2a95c1116847cac1ee063bc4ce715190fe5fc893b3cf42c4ebec1c6ccc108bd2",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-a5ab5718550405ee",
+    "kind": "spark",
+    "category": "入口与交互",
+    "title": "黑五使用意向更适合支持辅助入口而非强制代理",
+    "summary": "如果超过七成消费者计划用AI辅助选购的描述成立，它支持提供辅助能力，却不支持让代理成为必经结账入口。独立站可先提供可带走的商品比较摘要，保留原购买路径；代价是站内较难追踪后续跨工具决策。",
+    "counterpoint": "计划使用不等于实际使用，AI工具也可能只用于找优惠或站外研究。标题把意向写成使用事实，还省略了调查人群与题目口径。",
+    "experiment": "将报告中的计划用途与旺季实际入口选择对照，区分站外研究、站内比较和委托购买需求。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "AI购物"
+    ],
+    "relatedArticleIds": [
+      "radar-a5ab5718550405ee"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-a5ab5718550405ee",
+        "title": "2026 黑五超七成消费者用 AI 购物！预算遇冷独立站 BFCM 旺季运营策略",
+        "source": "全球定制网",
+        "date": "2026-10-08",
+        "url": "https://www.globalpod.cn/article/4987",
+        "quote": "Shopify 近期发布的 2026 全球假日零售报告，刚好抛出一组很矛盾的数据： 超过七成海外消费者计划在本次黑五购物当中使用 AI 工具辅助选购，但 …",
+        "role": "该材料的直接依据",
+        "sourceHash": "49a10049627f75b56299c53b7b908b6a4bee4180770cb7134ca9fae85d87452c"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "5442eeae396c912bdab061d83db3762c4e9f20a521dfac458bcddec3075b6d6a",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
