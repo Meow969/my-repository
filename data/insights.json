@@ -1560,6 +1560,40 @@
     "takeaways": []
   },
   {
+    "id": "spark-radar-787be0533f6b6192",
+    "kind": "spark",
+    "category": "交易与信任",
+    "title": "办事能力迁移导购，须区分执行与选择授权",
+    "summary": "如果接近豆包人士的描述成立，出行与缴费被纳入同一办事布局，但缴费不等于选商品。迁移到导购须能区分用户已选定对象与委托挑选；产品可分别设置执行确认和选项确认，代价是跨任务多一步交互。",
+    "counterpoint": "搭建能力不等于任务已可完整执行，机票摘录也已截断。支付渠道仍可能承担收款，不能据此判断豆包正在替代支付宝或微信。",
+    "experiment": "分别检查指定账单缴费与未选航班出行的公开流程，确认是否存在不同的选择授权与执行确认。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "豆包"
+    ],
+    "relatedArticleIds": [
+      "radar-787be0533f6b6192"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-787be0533f6b6192",
+        "title": "豆包开始“抢活”，支付宝和微信慌不慌？",
+        "source": "野马财经",
+        "date": "2026-10-12",
+        "url": "https://www.yemacaijing.com/Index/view/id/97009.html",
+        "quote": "10月9日，《每日经济新闻》从接近豆包的人士处确认：豆包正在搭“办事”能力，出行、生活缴费都在这张网里。",
+        "role": "该材料的直接依据",
+        "sourceHash": "a8c3e18da27b6158daf1f7647b99ddb0accad1585148f3eb3970965b3b558c3d"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "1280db2f5cb0ed94a418fdbb32c76511dfaa9725309881c719e7e60a9bac77e8",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
     "id": "spark-radar-8d3d887daddec643",
     "kind": "spark",
     "category": "交易与信任",
@@ -1589,40 +1623,6 @@
     ],
     "sourceCount": 1,
     "fingerprint": "673d3c1e780569fd534207567a1706354c8336dde55d942c31b2d92f68248000",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
-    "id": "spark-radar-787be0533f6b6192",
-    "kind": "spark",
-    "category": "交易与信任",
-    "title": "办事能力迁移导购，须区分执行与选择授权",
-    "summary": "如果接近豆包人士的描述成立，出行与缴费被纳入同一办事布局，但缴费不等于选商品。迁移到导购须能区分用户已选定对象与委托挑选；产品可分别设置执行确认和选项确认，代价是跨任务多一步交互。",
-    "counterpoint": "搭建能力不等于任务已可完整执行，机票摘录也已截断。支付渠道仍可能承担收款，不能据此判断豆包正在替代支付宝或微信。",
-    "experiment": "分别检查指定账单缴费与未选航班出行的公开流程，确认是否存在不同的选择授权与执行确认。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "豆包"
-    ],
-    "relatedArticleIds": [
-      "radar-787be0533f6b6192"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-787be0533f6b6192",
-        "title": "豆包开始“抢活”，支付宝和微信慌不慌？",
-        "source": "野马财经",
-        "date": "2026-10-12",
-        "url": "https://www.yemacaijing.com/Index/view/id/97009.html",
-        "quote": "10月9日，《每日经济新闻》从接近豆包的人士处确认：豆包正在搭“办事”能力，出行、生活缴费都在这张网里。",
-        "role": "该材料的直接依据",
-        "sourceHash": "a8c3e18da27b6158daf1f7647b99ddb0accad1585148f3eb3970965b3b558c3d"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "1280db2f5cb0ed94a418fdbb32c76511dfaa9725309881c719e7e60a9bac77e8",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
@@ -1699,40 +1699,6 @@
     "takeaways": []
   },
   {
-    "id": "spark-radar-a7dfff3278bb4650",
-    "kind": "spark",
-    "category": "交易与信任",
-    "title": "按成果付费的导购必须先界定成果归谁判断",
-    "summary": "材料预测数字交易可能从争夺注意力转向有用成果。迁移到导购的必要条件是成果能由用户确认；若探索按成果收费，可将有依据的排除建议纳入服务，而非仅以成交计费，代价是价值认定更难、收费争议更多。",
-    "counterpoint": "这是经济模式预测，不是微支付改善推荐中立性的实证；若成果仍由卖方按成交定义，自动交易也可能延续促销激励。",
-    "experiment": "用同一选购任务比较成交计费与用户确认成果计费，观察不购买建议是否仍会被保留。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "广告推荐"
-    ],
-    "relatedArticleIds": [
-      "radar-a7dfff3278bb4650"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-a7dfff3278bb4650",
-        "title": "AI 代理和微额支付如何改变数字经济",
-        "source": "Tekedia",
-        "date": "2026-10-11",
-        "url": "https://www.tekedia.com/how-ai-agents-and-micropayments-could-transform-the-digital-economy/",
-        "quote": "The next internet economy could prioritize useful outcomes over human attention, transforming digital commerce from an advertising-centered model into one increasingly driven by automated, intentional exchange.",
-        "role": "该材料的直接依据",
-        "sourceHash": "37900ab23054401dbf50be122a9ce10c070f4a8eb7bd8734b3c52249e9e1e3de"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "9754c4c07cb62af80e1de82f4cfa95b8119c13d5e601f858ac8c59514a741b6f",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
     "id": "spark-radar-08fc0081b32026cc",
     "kind": "spark",
     "category": "交易与信任",
@@ -1763,6 +1729,40 @@
     ],
     "sourceCount": 1,
     "fingerprint": "6e18dfa659797bb31cc80e081d17e76bad0d310cae1cd95fd92063eee4ff450f",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-a7dfff3278bb4650",
+    "kind": "spark",
+    "category": "交易与信任",
+    "title": "按成果付费的导购必须先界定成果归谁判断",
+    "summary": "材料预测数字交易可能从争夺注意力转向有用成果。迁移到导购的必要条件是成果能由用户确认；若探索按成果收费，可将有依据的排除建议纳入服务，而非仅以成交计费，代价是价值认定更难、收费争议更多。",
+    "counterpoint": "这是经济模式预测，不是微支付改善推荐中立性的实证；若成果仍由卖方按成交定义，自动交易也可能延续促销激励。",
+    "experiment": "用同一选购任务比较成交计费与用户确认成果计费，观察不购买建议是否仍会被保留。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "广告推荐"
+    ],
+    "relatedArticleIds": [
+      "radar-a7dfff3278bb4650"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-a7dfff3278bb4650",
+        "title": "AI 代理和微额支付如何改变数字经济",
+        "source": "Tekedia",
+        "date": "2026-10-11",
+        "url": "https://www.tekedia.com/how-ai-agents-and-micropayments-could-transform-the-digital-economy/",
+        "quote": "The next internet economy could prioritize useful outcomes over human attention, transforming digital commerce from an advertising-centered model into one increasingly driven by automated, intentional exchange.",
+        "role": "该材料的直接依据",
+        "sourceHash": "37900ab23054401dbf50be122a9ce10c070f4a8eb7bd8734b3c52249e9e1e3de"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "9754c4c07cb62af80e1de82f4cfa95b8119c13d5e601f858ac8c59514a741b6f",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",

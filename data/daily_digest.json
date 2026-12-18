@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T17:08:57+08:00",
-  "newCount": 23,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T17:02:55+08:00",
+  "newCount": 21,
   "title": "先读这几条，再形成判断",
   "articleIds": [
     "radar-c88313be8c158929",
+    "radar-ed2bf01bef2cad2f",
     "radar-b091ddcc9fa5c504",
-    "radar-bb321441a19d515b",
-    "radar-fd33b7ef0d5fa307",
-    "radar-d026096568eba2ac"
+    "radar-d026096568eba2ac",
+    "radar-fd33b7ef0d5fa307"
   ],
   "insightIds": [
     "echo-survey-to-behavior",
@@ -41,12 +41,12 @@
     "spark-radar-9843a07076d0e18a",
     "spark-radar-08cfa49ebf13a829",
     "spark-radar-0ee15d7815fe8a47",
-    "spark-radar-8d3d887daddec643",
     "spark-radar-787be0533f6b6192",
+    "spark-radar-8d3d887daddec643",
     "spark-radar-5eeb339b929af849",
     "spark-radar-58a201bcf7a17aea",
-    "spark-radar-a7dfff3278bb4650",
     "spark-radar-08fc0081b32026cc",
+    "spark-radar-a7dfff3278bb4650",
     "spark-radar-70c568aec5d46b06",
     "spark-radar-e325876670d82402",
     "spark-radar-a7d361858fd5ee9f",

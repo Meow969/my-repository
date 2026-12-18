@@ -1,8 +1,56 @@
 [
   {
+    "id": "radar-ed2bf01bef2cad2f",
+    "title": "Agentic payment detection",
+    "url": "https://docs.stripe.com/agentic-commerce/concepts/agent-identification",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-280f4218de41bb37",
+    "title": "Agentic commerce meets made-to-order: how Printful lets sellers create products inside Shopify's AI assistant",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/18/agentic-commerce-meets-made-to-order-how-printful-lets-sellers-create-products-inside-shopifys-ai-assistant",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-cead9bdf3db5d4f3",
+    "title": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it",
+    "url": "https://www.modernretail.co/sponsored/unpacked-the-cart-abandonment-crisis-and-how-agentic-commerce-helps-solve-it/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-eb14e57faf3590ed",
+    "title": "AI Shopping Agents Are Ready to Buy. Is Your Business Ready to Trust Them?",
+    "url": "https://www.digitalcommerce360.com/2026/12/17/ai-shopping-agents-are-ready-to-buy-is-your-business-ready-to-trust-them/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5c22e41f51c377e9",
+    "title": "AI drives Christmas shopping discovery, but sales lag",
+    "url": "https://itbrief.co.uk/story/ai-drives-christmas-shopping-discovery-but-sales-lag",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-243641f17ca6c901",
+    "title": "3名业务员配了24个AI“合伙人”，深圳外贸商家晒出新打法",
+    "url": "https://www.sohu.com/a/1116482533_121010226?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-c6a5918f386b5d42",
+    "title": "AI shopping chatbots: ideas, research and checkout",
+    "url": "https://www.neoteo.com/en/ai-shopping-chatbots-ideas-research-and-checkout",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-6344f565e88f461e",
     "title": "How Walmart, Newegg and Gap are adapting ecommerce for AI shopping agents",
     "url": "https://www.digitalcommerce360.com/2026/12/16/how-walmart-newegg-and-gap-are-adapting-ecommerce-for-ai-shopping-agents/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e5976b8823ab8711",
+    "title": "Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce",
+    "url": "https://arxiv.org/abs/2612.27733v1",
     "status": "evidence_question"
   },
   {
@@ -18,6 +66,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-6be8f73b9c432c3c",
+    "title": "Retail AI in 2026. What Moved Revenue and What Didn't",
+    "url": "https://aimmediahouse.com/retail/retail-ai-in-2026-what-moved-revenue-and-what-didnt",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-79ac187d1afdd592",
     "title": "OpenAI Cuts AI Agent Blocking by Half as ChatGPT Pushes Into Retail Checkout",
     "url": "https://finance.biggo.com/news/71395d93-134e-486d-ba0b-a93a56a0a849",
@@ -30,6 +84,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-3307ffbfa7412528",
+    "title": "Retailers Must Rethink AI, Customer Data and Loyalty Strategies for 2027, Amperity Executive Says",
+    "url": "https://retail-insider.com/retail-insider/2026/12/retailers-must-rethink-ai-customer-data-and-loyalty-strategies-for-2027-amperity-executive-says/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-650685a7a2dc809b",
     "title": "AI代理购物落地 自主成交不到总额1%",
     "url": "https://www.ebrun.com/20261217/728774.shtml",
@@ -39,6 +99,12 @@
     "id": "radar-854dfb653f235326",
     "title": "AI购物代理仍在早期：推荐见效，下单结算未成熟",
     "url": "https://www.digitaltoday.co.kr/cn/view/140854/ai-shopping-agents-recommendations-grow-autonomous-checkout-still-in-its-infancy",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f60f515113482f89",
+    "title": "红果豆包加入，抖音商城年货节拓展经营阵地- 零售",
+    "url": "https://www.ebrun.com/20261217/728786.shtml",
     "status": "evidence_question"
   },
   {
@@ -240,6 +306,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-a0c41df2cbbb4316",
+    "title": "How Do Online Stores Know an AI Agent Is Really Shopping for You?",
+    "url": "https://www.technocio.com/how-do-online-stores-know-an-ai-agent-is-really-shopping-for-you/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-aa2e22750312f688",
     "title": "12 Days of Agentic Shopping: How Global Retailers Use Google Cloud's Gemini for Customer Experience to Reinvent the Holiday Customer Journey",
     "url": "https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html",
@@ -354,6 +426,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-8f280475c6163b1f",
+    "title": "Hosted Checkout for Agents: Powering AI Commerce",
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/hosted-checkout-for-agents.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-586f3e2ab84de3b6",
     "title": "Holiday Shopping Surge Puts AI on Hardware Retailers’ Radar",
     "url": "https://hardwareretailing.com/holiday-shopping-surge-puts-ai-on-hardware-retailers-radar/",
@@ -381,12 +459,6 @@
     "id": "radar-7de098f996a51daf",
     "title": "Amex Offers in ChatGPT: a new commerce media channel",
     "url": "https://www.contentgrip.com/amex-offers-chatgpt-plugin/",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-5b347c79224c2946",
-    "title": "Ecommerce’s Bot Traffic Dilemma",
-    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
     "status": "evidence_question"
   },
   {
@@ -762,6 +834,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-bdcd8e80737f719c",
+    "title": "Agentic Commerce Runs On Trust",
+    "url": "https://cybersecurityventures.com/agentic-commerce-runs-on-trust/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-e1ebc31ad854ee95",
     "title": "TrendForce：2025 年全球零售 SSD 出货量同比下降 19%",
     "url": "https://www.ithome.com/1/039/543.htm",
@@ -939,6 +1017,12 @@
     "id": "radar-ac5e9707f10420ca",
     "title": "Shopify rises 5% as Meta’s Muse expansion fuels AI commerce optimism",
     "url": "https://finance.yahoo.com/technology/ai/articles/shopify-rises-5-meta-muse-150334789.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-7ce7abd1b46c3e3e",
+    "title": "JPMorgan Wants Control of AI Agent Payments. Who Pays When They Go Wrong?",
+    "url": "https://www.ctol.digital/news/jpmorgan-direct-ai-agent-credit-card-payments-liability/",
     "status": "evidence_question"
   },
   {
@@ -1185,6 +1269,12 @@
     "id": "radar-51810a595da20303",
     "title": "国内的AI购物助手已经落后太多了- AI",
     "url": "https://www.ebrun.com/20261204/727831.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-6f94eeadc873f53c",
+    "title": "Guarding the Agentic Conversation: How A2X Guard Secures Agent-to-Agent Commerce",
+    "url": "https://www.salesforce.com/blog/a2x-guard/?bc=OTH",
     "status": "evidence_question"
   },
   {
@@ -1518,6 +1608,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-b9fdd09095261e65",
+    "title": "Canadian Online Sales Surge 8.9% on Cyber Monday as AI Shopping Gains Momentum",
+    "url": "https://retail-insider.com/retail-insider/2026/12/canadian-online-sales-surge-8-9-on-cyber-monday-as-ai-shopping-gains-momentum/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-a69532d2d6b02a97",
     "title": "East-west traffic in retail: the hidden AI challenge",
     "url": "https://www.lumen.com/blog/en-us/east-west-traffic-retail-ai",
@@ -1599,6 +1695,12 @@
     "id": "radar-68acdce119589ce2",
     "title": "Meta Muse黑五实测：AI购物代理找得到货，成交仍须零售商放行",
     "url": "https://www.baijing.cn/article/57558",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-df8092e87c748ceb",
+    "title": "10点聊电商：美团：以ROI为导向预计明年AI相关资本开支将低于今年- 栏目",
+    "url": "https://www.ebrun.com/20261201/727462.shtml",
     "status": "evidence_question"
   },
   {
@@ -2682,6 +2784,18 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-1eb0977860d51c1b",
+    "title": "AI shopping assistant Pickle gains ground in Korea as platforms weigh risks",
+    "url": "https://biz.chosun.com/en/en-retail/2026/11/23/FVD34OP6V5EPFDKPRSNJMN3YZI/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-46d07e281e911bbc",
+    "title": "Walmart Enables Muse Shopping Through Its Agent Gateway",
+    "url": "https://www.unite.ai/walmart-enables-muse-shopping-through-its-agent-gateway/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-599ec3a9c12f02c6",
     "title": "Meta Muse can now do your Black Friday shopping at Walmart",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
@@ -3567,6 +3681,12 @@
     "id": "radar-79778bebe5104a17",
     "title": "Amazon launches Alexa for Shopping in India: How AI can help you find deals and track prices",
     "url": "https://www.zeebiz.com/technology/news-amazon-alexa-for-shopping-india-ai-features-405540",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-7cd38eac260da2e5",
+    "title": "OpenAI Rolls Out ChatGPT Wallet, Letting 'Dots' Agents Pay at Checkout",
+    "url": "https://finance.biggo.com/news/807144f0-4e0a-424a-872a-92d29ddb764a",
     "status": "evidence_question"
   },
   {
