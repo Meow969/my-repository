@@ -1,5 +1,35 @@
 [
   {
+    "id": "radar-40a1ef715060ce87",
+    "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8a136c364528221f",
+    "title": "5 ecommerce trends retailers should watch from the 2026 holiday shopping season",
+    "url": "https://www.digitalcommerce360.com/2026/12/18/ecommerce-trends-holiday-shopping-season/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e36bd08856a92eb8",
+    "title": "American Express's Casey Klyszeiko: Agentic Commerce Is Already Live, and the Average Ticket Is $240",
+    "url": "https://finance.biggo.com/news/df37b90c2c7a06a4",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-55058c8d6506e2ec",
+    "title": "Pushback Against Meta's Muse Highlights That Agentic Commerce Still Has Some Major Trust Issues",
+    "url": "https://www.ibtimes.com/meta-muse-trust-concerns-amazon-ai-shopping-agent-3811079",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-58e8ec72a8212782",
+    "title": "US Retail In 2031: E-Commerce Drives Growth As AI Reshapes Shopping",
+    "url": "https://www.forrester.com/blogs/us-retail-in-2031-e-commerce-drives-growth-as-ai-reshapes-shopping/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-ed2bf01bef2cad2f",
     "title": "Agentic payment detection",
     "url": "https://docs.stripe.com/agentic-commerce/concepts/agent-identification",
@@ -30,6 +60,18 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-92e3e3cf86cc4359",
+    "title": "Eagle Eye launches AI-powered tool to personalise weekly retail promotions",
+    "url": "https://marketech-apac.com/eagle-eye-launches-ai-powered-tool-to-personalise-weekly-retail-promotions/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d7efb5112fb80cd2",
+    "title": "Amazon vs. Walmart: Different Approaches To AI Shopping 12/17/2026",
+    "url": "https://www.mediapost.com/publications/article/420172/amazon-vs-walmart-different-approaches-to-ai-sho.html?edition=144789",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-243641f17ca6c901",
     "title": "3名业务员配了24个AI“合伙人”，深圳外贸商家晒出新打法",
     "url": "https://www.sohu.com/a/1116482533_121010226?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
@@ -39,6 +81,12 @@
     "id": "radar-c6a5918f386b5d42",
     "title": "AI shopping chatbots: ideas, research and checkout",
     "url": "https://www.neoteo.com/en/ai-shopping-chatbots-ideas-research-and-checkout",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-4f5ab6522bc922bf",
+    "title": "Walmart, Target and Costco Bet on AI to Drive Retail Growth in 2027",
+    "url": "https://www.tradingview.com/news/zacks:d5f9ec4fc094b:0-walmart-target-and-costco-bet-on-ai-to-drive-retail-growth-in-2027/",
     "status": "evidence_question"
   },
   {
@@ -462,6 +510,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-5b347c79224c2946",
+    "title": "Ecommerce’s Bot Traffic Dilemma",
+    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-c1fc94dd31eaf6c9",
     "title": "American Express plugs its offers into ChatGPT's shopping conversations",
     "url": "https://ppc.land/american-express-plugs-its-offers-into-chatgpts-shopping-conversations/",
@@ -750,6 +804,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-ab9f2af03976395b",
+    "title": "飞猪推出“AI旗舰店”：帮商家盯市场、管投放、做服务",
+    "url": "https://www.cqnews.net/web/content_1580622352278319104.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-9bbe2034946b2c8a",
     "title": "Thredd CEO Says Agentic Commerce Has a Demand Advantage and a Payments Problem",
     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/thredd-ceo-says-agentic-commerce-has-a-demand-advantage-and-a-payments-problem/",
@@ -978,6 +1038,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-45fc89bc270afaf3",
+    "title": "AI shopping agents are reaching retailers, but consumers are reluctant to hand over control",
+    "url": "https://www.digitaljournal.com/article/ai-shopping-agents-are-reaching-retailers-but-consumers-are-reluctant-to-hand-over-control/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-e1c0ec85b737e50c",
     "title": "谁在批量制造“AI卖家秀”？低质内容充斥电商平台 只生成、不标识乱象待解 | 调查",
     "url": "https://m.cls.cn/detail/2556910",
@@ -1152,6 +1218,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-d7e5f89f676a961d",
+    "title": "THG AI购物助手黑五周订单提升3.3倍",
+    "url": "https://www.ebrun.com/20261205/727749.shtml",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-355020c111b5e152",
     "title": "AI购物助手爆火！帮你挑商品、比价格，但买错了算谁的？",
     "url": "https://www.cyzone.cn/article/856253.html",
@@ -1257,6 +1329,12 @@
     "id": "radar-da748ca4d204227a",
     "title": "As AI shopping assistants multiply, retailers race to take back the purchase funnel",
     "url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-748f9dedbe83eb66",
+    "title": "Meta Muse落地英国：AI购物助手如何重塑零售与GEO",
+    "url": "https://zgeo.net/news/meta-muse-ai-shopping-assistant-geo-retail",
     "status": "evidence_question"
   },
   {
@@ -1800,6 +1878,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-3815a45470f9fb76",
+    "title": "AI shopping agents drove 3.3 times more Black Friday orders in 2026",
+    "url": "https://cryptobriefing.com/ai-shopping-agents-black-friday-2026/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-abfee049d05838b3",
     "title": "当AI帮你挑商品，谁在决定你看到什么？",
     "url": "https://k.sina.com.cn/article_3242158197_c13f687500101u9jj.html?from=tech&subch=otech",
@@ -2115,6 +2199,12 @@
     "id": "radar-a56100d8741c90ca",
     "title": "Black Friday will put AI shopping agents to the test. Consumers aren’t buying it yet",
     "url": "https://fortune.com/2026/11/27/black-friday-ai-agentic-shopping-consumer-trust/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e83f8639f914a0c6",
+    "title": "AI Black Friday Shopping: 59% Plan It, Models Miss 42%",
+    "url": "https://shattered.io/ai-black-friday-shopping-59-percent-plan-nrf-visa-models-miss-42-percent-nov-27/",
     "status": "evidence_question"
   },
   {
@@ -3048,6 +3138,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-c309d63e704e2f50",
+    "title": "京东AI agent已接入华为星芒新机，用户与AI助手对话可一步下单京东商品",
+    "url": "https://news.bjd.com.cn/2026/11/20/12037772.shtml",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-ae388c23db57023e",
     "title": "AI云持续加速阿里云外部收入升64% 电商稳健增长-阿里巴巴集团",
     "url": "https://www.alibabagroup.com/zh-CN/document-2060213191907999744",
@@ -3075,6 +3171,12 @@
     "id": "radar-6a68b71b31071b01",
     "title": "First for Loblaw as it ramps up AI shopping experiences push with Meta Muse move",
     "url": "https://retailtechinnovationhub.com/home/2026/11/19/first-for-loblaw-as-it-ramps-up-ai-shopping-experiences-push-with-meta-muse-move",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e8412b1da6711598",
+    "title": "BigCommerce and Firmly Hand Every Merchant a Walmart-Style AI Agent",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/bigcommerce-and-firmly-hand-every-merchant-a-walmart-style-ai-agent/",
     "status": "evidence_question"
   },
   {
@@ -3741,6 +3843,12 @@
     "id": "radar-23739f44cc5a8c3d",
     "title": "Amazon plans a 'World Product Graph' to own the world's product data and fend off AI shopping agents",
     "url": "https://mlq.ai/news/amazon-plans-a-world-product-graph-to-own-the-worlds-product-data-and-fend-off-ai-shopping-agents-reuters-reports/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-6a28c8fd5771fd69",
+    "title": "Best Beauty AI Mirror Solutions for Retail, Virtual Try-On, and Pop-Ups",
+    "url": "https://www.trillmag.com/lifestyle/beauty/best-beauty-ai-mirror-solutions-for-retail-virtual-try-on-and-pop-ups/",
     "status": "evidence_question"
   },
   {
@@ -6933,6 +7041,12 @@
     "id": "radar-c98b491dedddc2a7",
     "title": "Brands Briefing: As AI reshapes retail, brands are investing even more in stores",
     "url": "https://www.modernretail.co/operations/brands-briefing-as-ai-reshapes-retail-brands-are-investing-even-more-in-stores/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-6aae5344d31d634f",
+    "title": "Paymentology Says AI Agents Must Earn the Right to Move Money",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/paymentology-ai-agents-must-earn-the-right-to-move-money/",
     "status": "evidence_question"
   },
   {

@@ -1212,74 +1212,6 @@
     "takeaways": []
   },
   {
-    "id": "spark-radar-add787224281a5db",
-    "kind": "spark",
-    "category": "交易与信任",
-    "title": "商品页若成为发现入口应减少对首页叙事的依赖",
-    "summary": "如果“商品页成为新主页”的判断成立，导购内容投入应优先补足单页可引用的适用范围、限制与差异依据，而非要求代理先读懂品牌首页。代价是商品页维护负担增加，品牌故事在推荐比较中的权重也可能下降。",
-    "counterpoint": "这是演讲者对发现入口的判断，并非流量迁移证据；代理也可能依赖平台目录或第三方评价，改造商品页未必改变推荐。",
-    "experiment": "让同一导购任务分别仅访问商品页和访问完整站点，比较推荐依据缺失与错误引用。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "AI购物"
-    ],
-    "relatedArticleIds": [
-      "radar-add787224281a5db"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-add787224281a5db",
-        "title": "FT Live 2026:未来零售评论:为网络商店解锁代理商的下一阶段",
-        "source": "Retail Technology Innovation Hub",
-        "date": "2026-10-13",
-        "url": "https://retailtechinnovationhub.com/home/2026/10/12/ft-live-2026-future-of-retail-review-unlocking-the-next-phase-of-agentic-commerce-for-online-stores",
-        "quote": "“Your product page is your new home page,” when it comes to discovery in the agentic AI era, said Philip Hall, MD, Europe at Rithum, during FT Live 2026: Future of Retail in London last week.",
-        "role": "该材料的直接依据",
-        "sourceHash": "1660554c7d51a7ecccca7a645543eb33a8d247d0e072e0cc2202a57eb5b57417"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "1d19c0bee4571dcce2d9f3d8f7b408a0b0a843694409a62f9a188312f4537b61",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
-    "id": "spark-radar-6aae5344d31d634f",
-    "kind": "spark",
-    "category": "交易与信任",
-    "title": "责任框架落后线索支持导购与付款权限分层",
-    "summary": "如果技术快于责任框架的描述成立，将支付代理迁移到导购时，应把推荐权限与动用资金权限分开，付款升级以授权和争议责任可说明为前提。这样牺牲无停顿购买流程，但避免把接受推荐误当成接受扣款。",
-    "counterpoint": "摘录只有高管判断，没有具体责任缺口；问题可能是机构间赔付安排，而不是消费者授权不足，重复确认未必解决争议。",
-    "experiment": "用一笔代理误购情景，要求参与方分别说明授权凭据与赔付责任，判断缺口究竟在哪一层。",
-    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
-    "keywords": [
-      "电商观察"
-    ],
-    "relatedArticleIds": [
-      "radar-6aae5344d31d634f"
-    ],
-    "evidence": [
-      {
-        "articleId": "radar-6aae5344d31d634f",
-        "title": "支付学说,AI代理商必须获得移动钱财的权利",
-        "source": "PYMNTS",
-        "date": "2026-10-13",
-        "url": "https://www.pymnts.com/news/artificial-intelligence/2026/paymentology-ai-agents-must-earn-the-right-to-move-money/",
-        "quote": "“The technology is moving faster than the liability frameworks,” Paymentology Chief Technology Officer …",
-        "role": "该材料的直接依据",
-        "sourceHash": "b6bc7aad9c4645de3765902d1087db70f205c67c49d7c8d35ea4193014b982c4"
-      }
-    ],
-    "sourceCount": 1,
-    "fingerprint": "19fc9ffa17b67414d2c5763bb8256494a9622ccec0916e3b19bd66db4aecfac3",
-    "generatedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
-    "method": "原文短摘录驱动的模型推演，非已验证结论",
-    "takeaways": []
-  },
-  {
     "id": "spark-radar-a14c97f19ce9a8d3",
     "kind": "spark",
     "category": "交易与信任",
@@ -1452,6 +1384,40 @@
     ],
     "sourceCount": 1,
     "fingerprint": "2788f7e16b021ded6a251c919dabb566c322d1c54cb4ee85f9691a4d0a013a5d",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-add787224281a5db",
+    "kind": "spark",
+    "category": "交易与信任",
+    "title": "商品页若成为发现入口应减少对首页叙事的依赖",
+    "summary": "如果“商品页成为新主页”的判断成立，导购内容投入应优先补足单页可引用的适用范围、限制与差异依据，而非要求代理先读懂品牌首页。代价是商品页维护负担增加，品牌故事在推荐比较中的权重也可能下降。",
+    "counterpoint": "这是演讲者对发现入口的判断，并非流量迁移证据；代理也可能依赖平台目录或第三方评价，改造商品页未必改变推荐。",
+    "experiment": "让同一导购任务分别仅访问商品页和访问完整站点，比较推荐依据缺失与错误引用。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "AI购物"
+    ],
+    "relatedArticleIds": [
+      "radar-add787224281a5db"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-add787224281a5db",
+        "title": "FT Live 2026:未来零售评论:为网络商店解锁代理商的下一阶段",
+        "source": "Retail Technology Innovation Hub",
+        "date": "2026-10-12",
+        "url": "https://retailtechinnovationhub.com/home/2026/10/12/ft-live-2026-future-of-retail-review-unlocking-the-next-phase-of-agentic-commerce-for-online-stores",
+        "quote": "“Your product page is your new home page,” when it comes to discovery in the agentic AI era, said Philip Hall, MD, Europe at Rithum, during FT Live 2026: Future of Retail in London last week.",
+        "role": "该材料的直接依据",
+        "sourceHash": "1660554c7d51a7ecccca7a645543eb33a8d247d0e072e0cc2202a57eb5b57417"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "1d19c0bee4571dcce2d9f3d8f7b408a0b0a843694409a62f9a188312f4537b61",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
@@ -2466,6 +2432,40 @@
     ],
     "sourceCount": 1,
     "fingerprint": "5442eeae396c912bdab061d83db3762c4e9f20a521dfac458bcddec3075b6d6a",
+    "generatedAt": "2026-10-13",
+    "updatedAt": "2026-10-13",
+    "method": "原文短摘录驱动的模型推演，非已验证结论",
+    "takeaways": []
+  },
+  {
+    "id": "spark-radar-719b58a76a5da3d7",
+    "kind": "spark",
+    "category": "入口与交互",
+    "title": "跨平台发现线索更适合验证入口而非按代际分流",
+    "summary": "资料把AI、社交、游戏和流媒体并列为Gen Alpha的发现渠道，却未给出各渠道贡献。导购可优先试验承接不同来源的商品线索，而不直接按年龄配置入口；代价是需要分别维护线索识别与来源标记。",
+    "counterpoint": "“领先”可能指接触频率而非购买意愿，不能据此认定游戏或流媒体流量更容易成交，也不能把代际描述当作个体偏好。",
+    "experiment": "让用户从不同来源提交真实商品线索，观察能否识别目标商品及是否继续比较，区分曝光与购买需求。",
+    "limits": "单篇原文片段驱动的产品假设，尚非因果验证。",
+    "keywords": [
+      "AI购物"
+    ],
+    "relatedArticleIds": [
+      "radar-719b58a76a5da3d7"
+    ],
+    "evidence": [
+      {
+        "articleId": "radar-719b58a76a5da3d7",
+        "title": "AI、社交媒体与数字购物：零售商如何吸引 Alpha 世代和 Z 世代",
+        "source": "Retail Customer Experience",
+        "date": "2026-10-08",
+        "url": "https://www.retailcustomerexperience.com/articles/ai-social-media-digital-shopping-what-retailers-need-to-do-to-grab-gen-alpha-gen-z-shoppers/",
+        "quote": "Gen Alpha is leading the charge when it comes to product discovering through AI, social media, gaming and streaming platforms.",
+        "role": "该材料的直接依据",
+        "sourceHash": "6b5adae9a7ccbb9a83a10e7006708f824550e4250d59d8422327012e5a2010b3"
+      }
+    ],
+    "sourceCount": 1,
+    "fingerprint": "92864f8e830eb1379a7d599e96e69894ba435524d396e8530f6a41aff2d35649",
     "generatedAt": "2026-10-13",
     "updatedAt": "2026-10-13",
     "method": "原文短摘录驱动的模型推演，非已验证结论",
