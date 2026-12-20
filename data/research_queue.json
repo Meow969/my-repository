@@ -1,14 +1,32 @@
 [
   {
-    "id": "radar-40a1ef715060ce87",
-    "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
-    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
+    "id": "radar-ce50a4986bebebe7",
+    "title": "巴西AI购物推荐研究 美客多品牌提及率居首",
+    "url": "https://www.globalpod.cn/content/15370",
     "status": "evidence_question"
   },
   {
-    "id": "radar-8a136c364528221f",
-    "title": "5 ecommerce trends retailers should watch from the 2026 holiday shopping season",
-    "url": "https://www.digitalcommerce360.com/2026/12/18/ecommerce-trends-holiday-shopping-season/",
+    "id": "radar-c75054da66304049",
+    "title": "AI Shopping Agents Ask Too Little, Not Too Much",
+    "url": "https://news.lavx.hu/article/ai-shopping-agents-ask-too-little-not-too-much",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-9a0ac24114e57b94",
+    "title": "央视曝光多电商平台销售“藏手机神器”，号称可屏蔽安检",
+    "url": "https://www.ithome.com/1/044/731.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3abc56c14ddc3fed",
+    "title": "AI购物代理问得太少，而不是太多",
+    "url": "https://news.lavx.hu/zh-Hans/article/ai-gou-wu-dai-li-wen-de-tai-shao-er-bu-shi-tai-duo",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-40a1ef715060ce87",
+    "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
     "status": "evidence_question"
   },
   {
@@ -21,6 +39,18 @@
     "id": "radar-55058c8d6506e2ec",
     "title": "Pushback Against Meta's Muse Highlights That Agentic Commerce Still Has Some Major Trust Issues",
     "url": "https://www.ibtimes.com/meta-muse-trust-concerns-amazon-ai-shopping-agent-3811079",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f4b4c8da8df71cf4",
+    "title": "AI Shopping Agents Don't Know Too Much; They Ask Too Little",
+    "url": "https://hackernoon.com/ai-shopping-agents-dont-know-too-much-they-ask-too-little",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5460304eff8e839f",
+    "title": "Kenyans Shopping With AI But Won’t Let It Pay",
+    "url": "https://cioafrica.co/kenyans-shopping-with-ai-but-wont-let-it-pay/",
     "status": "evidence_question"
   },
   {
@@ -81,6 +111,12 @@
     "id": "radar-c6a5918f386b5d42",
     "title": "AI shopping chatbots: ideas, research and checkout",
     "url": "https://www.neoteo.com/en/ai-shopping-chatbots-ideas-research-and-checkout",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f6ee579f9164c24a",
+    "title": "How an AI Shopping Assistant Works, and Which One to Use",
+    "url": "https://www.chipin.com/ai-shopping-assistant/",
     "status": "evidence_question"
   },
   {
@@ -165,6 +201,12 @@
     "id": "radar-afc085170b4834a4",
     "title": "Bunnings AI assistant lifts online sales as retailers push",
     "url": "https://cfotech.com.au/story/bunnings-ai-assistant-lifts-online-sales-as-retailers-push",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-6a41f1116f726fd2",
+    "title": "Costco ecommerce sales grow 19.6% as it adds delivery options and AI features online",
+    "url": "https://www.digitalcommerce360.com/article/costco-ecommerce-sales/",
     "status": "evidence_question"
   },
   {
@@ -390,6 +432,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-128f9eafdd20747e",
+    "title": "Google进军消费级AI 智能体市场可代用户购物及致电商家",
+    "url": "https://m.cnbeta.com.tw/wap/view/1590774.htm",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-fc470c60c79b2caf",
     "title": "Google Gives Gemini AI Agent Autonomous Shopping and Calling",
     "url": "https://www.techbuzz.ai/articles/google-gives-gemini-ai-agent-autonomous-shopping-and-calling",
@@ -507,12 +555,6 @@
     "id": "radar-7de098f996a51daf",
     "title": "Amex Offers in ChatGPT: a new commerce media channel",
     "url": "https://www.contentgrip.com/amex-offers-chatgpt-plugin/",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-5b347c79224c2946",
-    "title": "Ecommerce’s Bot Traffic Dilemma",
-    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
     "status": "evidence_question"
   },
   {
@@ -900,6 +942,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-e4b2194798f57977",
+    "title": "15家电商AI购物助手盘点：当AI开始替你下单 电商入口变了",
+    "url": "https://timeline.sohu.com/news/ZabgapBRfG",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-e1ebc31ad854ee95",
     "title": "TrendForce：2025 年全球零售 SSD 出货量同比下降 19%",
     "url": "https://www.ithome.com/1/039/543.htm",
@@ -1071,6 +1119,12 @@
     "id": "radar-676de771cde1c6ab",
     "title": "AI购物吹了一整年，黑五交卷有点尬",
     "url": "https://www.cifnews.com/article/190584",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-bd40ef3f7bd13d38",
+    "title": "AI Product Discovery | Adobe Commerce",
+    "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview",
     "status": "evidence_question"
   },
   {
@@ -1359,6 +1413,12 @@
     "id": "radar-d455c90cdd898c4d",
     "title": "US retailer CITY HOME expands deployment of 3D Cloud AI design system following two-store pilot",
     "url": "https://retailtechinnovationhub.com/home/2026/12/3/us-retailer-city-home-expands-deployment-of-3d-cloud-ai-design-system-following-two-store-pilot",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e58fe915313e53cf",
+    "title": "Agentic commerce capabilities",
+    "url": "https://experienceleague.adobe.com/en/docs/commerce/information-center/explore-platforms-and-services/agentic-commerce",
     "status": "evidence_question"
   },
   {
@@ -3810,6 +3870,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-35cac59a70fe5da2",
+    "title": "12点聊电商：“点点”之后再推“搭搭” 小红书AI赛道又落一子- 栏目",
+    "url": "https://www.ebrun.com/20261113/720100.shtml",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-3031cb2dd8f17626",
     "title": "Amazon rolls out Alexa for Shopping with personalised AI assistance in India",
     "url": "https://www.fonearena.com/blog/496950/amazon-alexa-shopping-india.html",
@@ -4131,6 +4197,12 @@
     "id": "radar-c132819e4743f680",
     "title": "中国“双11”购物节 AI唱起主角？",
     "url": "https://www.hkcna.hk/h5/cn/content/s6af3129fe4b089a2db3ffe96.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3c146ac04d3f548a",
+    "title": "15点聊电商：雷鸟iO AI眼镜接入高德导航新增声纹识别与航班动态- 栏目",
+    "url": "https://www.ebrun.com/20261110/718736.shtml",
     "status": "evidence_question"
   },
   {
@@ -7788,6 +7860,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-ece72b83c9086cc3",
+    "title": "Festive shopping set to become more AI-led, last-minute as consumer budgets rise: Report",
+    "url": "https://www.aninews.in/news/business/festive-shopping-set-to-become-more-ai-led-last-minute-as-consumer-budgets-rise-report20260924135632/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-086069b9e2d9ff6a",
     "title": "进入代理式AI电商时代：重塑消费景观与投资策略",
     "url": "https://news.futunn.com/post/1000150596/entering-the-era-of-agent-based-ai-e-commerce-reshaping",
@@ -7911,6 +7989,12 @@
     "id": "radar-04c5d860b657ef06",
     "title": "Mastercard, Flybits and Rogers Bank Establish Secure Agentic Commerce Benchmark",
     "url": "https://www.thefastmode.com/technology-solutions/50695-mastercard-flybits-and-rogers-bank-establish-secure-agentic-commerce-benchmark",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d0c80474f3c45dd2",
+    "title": "Cardano joins Solana, XRP Ledger in race to power AI agent payments",
+    "url": "https://www.coindesk.com/tech/2026/09/21/cardano-joins-solana-xrp-ledger-in-race-to-power-ai-agent-payments",
     "status": "evidence_question"
   },
   {
