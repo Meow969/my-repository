@@ -1,5 +1,59 @@
 [
   {
+    "id": "radar-6bd2bee7c8c7c537",
+    "title": "Everseen CEO Joe White: physical retail will earn its place in an AI powered era during 2027",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/21/everseen-ceo-joe-white-physical-retail-will-earn-its-place-in-an-ai-powered-era-during-2027",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3ec5a3d62a15a732",
+    "title": "中国银联启动智能体支付开放合作计划，APOP 框架进入商业落地阶段",
+    "url": "https://www.ithome.com/1/045/177.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-180752e43582ee69",
+    "title": "Instant Payments and AI Challenge Traditional Payroll Providers",
+    "url": "https://www.pymnts.com/back-office/payroll/2026/instant-payments-and-ai-challenge-traditional-payroll-providers/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-31719a0c91b64139",
+    "title": "打通比价 / 下单 / 履约全流程：美团推出全新“小美”App，同步上线“AI 钱包”功能",
+    "url": "https://www.ithome.com/1/044/998.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-913bbda586e925f5",
+    "title": "美团重做小美：把线下履约装进 Personal Agent，接住物理世界的摩擦力",
+    "url": "https://www.woshipm.com/ai/6513937.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-67d3aef682bab224",
+    "title": "战局升级，美团Personal Agent「小美」上线，实测炸裂",
+    "url": "https://www.woshipm.com/ai/6514005.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d87c917c352cdfc1",
+    "title": "韩国电商平台限制外部AI购物代理 保护消费者数据",
+    "url": "https://www.globalpod.cn/content/15485",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f252b32d64ff6e44",
+    "title": "美团发布AI助手“小美”App，推出“AI钱包”功能",
+    "url": "https://www.mpaypass.com.cn/news/202612/21164203.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-2b8fb749eaefd23b",
+    "title": "美团重做独立App「小美」：直连20余项生活业务，推500元封顶AI钱包自动扣款",
+    "url": "https://www.theblockbeats.info/flash/383942",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-ce50a4986bebebe7",
     "title": "巴西AI购物推荐研究 美客多品牌提及率居首",
     "url": "https://www.globalpod.cn/content/15370",
@@ -12,9 +66,9 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-9a0ac24114e57b94",
-    "title": "央视曝光多电商平台销售“藏手机神器”，号称可屏蔽安检",
-    "url": "https://www.ithome.com/1/044/731.htm",
+    "id": "radar-491cf1745abb276b",
+    "title": "AI reshapes US retail as consumers change shopping habits",
+    "url": "https://www.zaobao.com.sg/en/news/world/ai-reshapes-us-retail-consumers-change-shopping-habits",
     "status": "evidence_question"
   },
   {
@@ -27,6 +81,12 @@
     "id": "radar-40a1ef715060ce87",
     "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8a136c364528221f",
+    "title": "5 ecommerce trends retailers should watch from the 2026 holiday shopping season",
+    "url": "https://www.digitalcommerce360.com/2026/12/18/ecommerce-trends-holiday-shopping-season/",
     "status": "evidence_question"
   },
   {
@@ -171,6 +231,12 @@
     "id": "radar-3307ffbfa7412528",
     "title": "Retailers Must Rethink AI, Customer Data and Loyalty Strategies for 2027, Amperity Executive Says",
     "url": "https://retail-insider.com/retail-insider/2026/12/retailers-must-rethink-ai-customer-data-and-loyalty-strategies-for-2027-amperity-executive-says/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-57530eafa63b8d08",
+    "title": "11点聊电商：从玩具到助手AI眼镜拿下大结果- 栏目",
+    "url": "https://www.ebrun.com/20261217/728791.shtml",
     "status": "evidence_question"
   },
   {
@@ -480,6 +546,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-492513dbc3645fa7",
+    "title": "AI Shopping Assistants Compared: Copilot, ChatGPT, Alexa, Google and Perplexity Checkout Options",
+    "url": "https://windowsforum.com/news/ai-shopping-assistants-compared-copilot-chatgpt-alexa-google-and-perplexity-checkout-options.456967/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-125b8c92eb796c3a",
     "title": "Agentic Commerce. Trust Starts with Testing.",
     "url": "https://www.atmmarketplace.com/blogs/agentic-commerce-trust-starts-with-testing/",
@@ -555,6 +627,12 @@
     "id": "radar-7de098f996a51daf",
     "title": "Amex Offers in ChatGPT: a new commerce media channel",
     "url": "https://www.contentgrip.com/amex-offers-chatgpt-plugin/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5b347c79224c2946",
+    "title": "Ecommerce’s Bot Traffic Dilemma",
+    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
     "status": "evidence_question"
   },
   {
@@ -2040,6 +2118,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-185c7ce0ba0c0955",
+    "title": "Stripe: Black Friday AI Agent Shopping Hit Record (2026)",
+    "url": "https://explainx.ai/blog/stripe-link-black-friday-agent-shopping-record-november-2026",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-aab3ccbab139c34d",
     "title": "小道消息！腾讯又偷偷做了个购物AI助手",
     "url": "https://www.woshipm.com/ai/6502329.html",
@@ -3396,6 +3480,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-80102d308d3b3d90",
+    "title": "Canadians Warm to AI Shopping Assistants but Hesitate at Checkout",
+    "url": "https://www.fintech.ca/2026/11/18/canadians-warm-to-ai-shopping-assistants/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-a158fd6393f7e6a2",
     "title": "[PRNewswire] Visa Expands Agentic Ready to Scale Trusted AI Commerce",
     "url": "https://en.yna.co.kr/view/RPR20261118005000353",
@@ -3471,6 +3561,12 @@
     "id": "radar-78c16dfae7969272",
     "title": "Visa Expands AI-Powered Payments Programme to More Than 140 Merchants and Payment Providers",
     "url": "https://finance.yahoo.com/technology/ai/articles/visa-expands-ai-powered-payments-113749966.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-25aec1481660e895",
+    "title": "欧美商家的AI应用，从工具减负到组织重构的三层分化",
+    "url": "https://cloud.tencent.com/developer/article/2787824?policyId=1003",
     "status": "evidence_question"
   },
   {
@@ -6762,27 +6858,21 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-1a0ecae5f00e644d",
-    "title": "How To Help AI Shopping Agents Find Your Products via @sejournal, @hethr_campbell",
-    "url": "https://www.searchenginejournal.com/how-to-help-ai-shopping-agents-find-your-products/592677/",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-15bd6e0aa4481479",
     "title": "The Agent Advantage: How Merchants Plan to Win AI Shopping",
     "url": "https://www.pymnts.com/study_posts/the-agent-advantage-how-merchants-plan-to-win-ai-shopping/",
     "status": "evidence_question"
   },
   {
-    "id": "radar-1f5cd1d646f23579",
-    "title": "Gradium powers global voice AI, powered by Stripe payments",
-    "url": "https://stripe.com/en-fi/customers/gradiumai",
+    "id": "radar-1a0ecae5f00e644d",
+    "title": "How To Help AI Shopping Agents Find Your Products via @sejournal, @hethr_campbell",
+    "url": "https://www.searchenginejournal.com/how-to-help-ai-shopping-agents-find-your-products/592677/",
     "status": "evidence_question"
   },
   {
-    "id": "radar-f67a4c26a885f368",
-    "title": "FT Live 2026: Future of Retail review: chasing operational improvements and better margins with AI",
-    "url": "https://retailtechinnovationhub.com/home/2026/10/13/ft-live-2026-future-of-retail-review-chasing-operational-improvements-and-better-margins-with-ai",
+    "id": "radar-1f5cd1d646f23579",
+    "title": "Gradium powers global voice AI, powered by Stripe payments",
+    "url": "https://stripe.com/en-fi/customers/gradiumai",
     "status": "evidence_question"
   },
   {
@@ -6810,12 +6900,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-7f5635a1878865d4",
-    "title": "QwenWork Unveiled E-Commerce Tool To Help Merchants in China Boost Efficiency",
-    "url": "https://www.alizila.com/qwenwork-unveiled-e-commerce-to-help-merchants-in-china-boost-efficiency/",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-8d7ae53f323f2ddf",
     "title": "电商商家， 悄悄把生意交给千问办公",
     "url": "https://www.huxiu.com/article/4897525.html",
@@ -6831,18 +6915,6 @@
     "id": "radar-b815d8b7af77b314",
     "title": "AI Shopping Recommendations and the Impulse Buying Economy",
     "url": "https://www.securities.io/ai-shopping-recommendations-impulse-buying/",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-b42549e12ac826e4",
-    "title": "阿里组织近百人开发千问办公电商版，计划在双十一预售前发布",
-    "url": "https://finance.china.com/TMT/13004688/20261014/49793866.html",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-ed3177221f55c4fb",
-    "title": "The Three Key Pillars for Agentic Commerce Are Now in Place",
-    "url": "https://coresight.com/featured/with-announcements-from-meta-stripe-and-anthropic-the-three-key-pillars-for-agentic-commerce-are-now-in-place-agents-payments-and-tools/",
     "status": "evidence_question"
   },
   {
@@ -6924,6 +6996,18 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-b42549e12ac826e4",
+    "title": "阿里组织近百人开发千问办公电商版，计划在双十一预售前发布",
+    "url": "https://finance.china.com/TMT/13004688/20261014/49793866.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ed3177221f55c4fb",
+    "title": "The Three Key Pillars for Agentic Commerce Are Now in Place",
+    "url": "https://coresight.com/featured/with-announcements-from-meta-stripe-and-anthropic-the-three-key-pillars-for-agentic-commerce-are-now-in-place-agents-payments-and-tools/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-1b7c2ce3fc9972d3",
     "title": "千问办公发布电商版并开启邀测 已接入多款主流商家经营工具",
     "url": "https://www.guandian.cn/article/20261014/613111.html",
@@ -6936,27 +7020,9 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-fe52c51e72d260d9",
-    "title": "千问办公电商版发布！正式开启邀测：可跨平台运营",
-    "url": "https://news.mydrivers.com/1/1157/1157374.htm",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-d48197455213ec4e",
-    "title": "千问办公推出电商版Agent，已接入生意参谋、有赞、千牛等平台_财经报道_财经",
-    "url": "https://wap.stockstar.com/detail/IG2026101400026318",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-e9e68edb602915ec",
     "title": "金台圆桌：从“会说”到“会做”，探寻AI赋能零售业转型路径",
     "url": "https://finance.eastmoney.com/a/202610143895253727.html",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-36ae2e5e50c9f75f",
-    "title": "Amex ‘Proof of Intent’: The Issuer Side Enters the Agentic Checkout Wars",
-    "url": "https://forkast.news/amex-proof-of-intent-the-issuer-side-enters-the-agentic-checkout-wars/",
     "status": "evidence_question"
   },
   {
@@ -7032,6 +7098,24 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-fe52c51e72d260d9",
+    "title": "千问办公电商版发布！正式开启邀测：可跨平台运营",
+    "url": "https://news.mydrivers.com/1/1157/1157374.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-36ae2e5e50c9f75f",
+    "title": "Amex ‘Proof of Intent’: The Issuer Side Enters the Agentic Checkout Wars",
+    "url": "https://forkast.news/amex-proof-of-intent-the-issuer-side-enters-the-agentic-checkout-wars/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d48197455213ec4e",
+    "title": "千问办公推出电商版Agent，已接入生意参谋、有赞、千牛等平台_财经报道_财经",
+    "url": "https://wap.stockstar.com/detail/IG2026101400026318",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-44e19cd7fc0c8c5b",
     "title": "Amazon, Walmart Face New AI Shopping Test: Will Chatbots Recommend Them?",
     "url": "https://www.tradingview.com/news/benzinga:11302d7df094b:0-amazon-walmart-face-new-ai-shopping-test-will-chatbots-recommend-them/",
@@ -7092,6 +7176,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-7f5635a1878865d4",
+    "title": "QwenWork Unveiled E-Commerce Tool To Help Merchants in China Boost Efficiency",
+    "url": "https://www.alizila.com/qwenwork-unveiled-e-commerce-to-help-merchants-in-china-boost-efficiency/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-24d0e2a7314aa302",
     "title": "Shopify向任意AI代理开放逾10亿商品目录",
     "url": "https://www.globalpod.cn/content/6618",
@@ -7104,15 +7194,15 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-b56ea144eba14c81",
-    "title": "Consultant Agentic Commerce Advisory & Growth",
-    "url": "https://www.accenture.com/nl-en/careers/jobdetails?id=R00363441_en",
+    "id": "radar-f67a4c26a885f368",
+    "title": "FT Live 2026: Future of Retail review: chasing operational improvements and better margins with AI",
+    "url": "https://retailtechinnovationhub.com/home/2026/10/13/ft-live-2026-future-of-retail-review-chasing-operational-improvements-and-better-margins-with-ai",
     "status": "evidence_question"
   },
   {
-    "id": "radar-c98b491dedddc2a7",
-    "title": "Brands Briefing: As AI reshapes retail, brands are investing even more in stores",
-    "url": "https://www.modernretail.co/operations/brands-briefing-as-ai-reshapes-retail-brands-are-investing-even-more-in-stores/",
+    "id": "radar-b56ea144eba14c81",
+    "title": "Consultant Agentic Commerce Advisory & Growth",
+    "url": "https://www.accenture.com/nl-en/careers/jobdetails?id=R00363441_en",
     "status": "evidence_question"
   },
   {
@@ -7122,9 +7212,9 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-3f9c4417579141f0",
-    "title": "Gen Z, Gen Alpha and the AI-ificiation of retail this holiday season",
-    "url": "https://www.retaildive.com/news/gen-z-gen-alpha-holiday-shopping-retail-trends/831838/",
+    "id": "radar-c98b491dedddc2a7",
+    "title": "Brands Briefing: As AI reshapes retail, brands are investing even more in stores",
+    "url": "https://www.modernretail.co/operations/brands-briefing-as-ai-reshapes-retail-brands-are-investing-even-more-in-stores/",
     "status": "evidence_question"
   },
   {
@@ -7203,6 +7293,12 @@
     "id": "radar-8ca5eadf9c22f041",
     "title": "Who Said ‘Buy’? Agentic Payments and the Evidence Problem",
     "url": "https://www.lowenstein.com/news-insights/publications/articles/who-said-buy-agentic-payments-and-the-evidence-problem-october-2026-mushahwar-venora-wagner",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3f9c4417579141f0",
+    "title": "Gen Z, Gen Alpha and the AI-ificiation of retail this holiday season",
+    "url": "https://www.retaildive.com/news/gen-z-gen-alpha-holiday-shopping-retail-trends/831838/",
     "status": "evidence_question"
   },
   {
