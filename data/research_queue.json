@@ -1,5 +1,89 @@
 [
   {
+    "id": "radar-cee58babacc74f92",
+    "title": "2026’s biggest stories in online retail",
+    "url": "https://www.digitalcommerce360.com/2026/12/22/2026s-biggest-stories-in-online-retail/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-fbdf66cb6cd33635",
+    "title": "Google explains how privacy-filtered keywords power its AI shopping insights",
+    "url": "https://superpowerdaily.com/posts/google-explains-how-privacy-filtered-keywords-power-its-ai-shopping-insights",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-978952d90090a5e1",
+    "title": "电商这一年：AI入口与自有品牌争夺战",
+    "url": "https://m.sohu.com/a/1118441266_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-50747b6922e30a1d",
+    "title": "从自建AI购物入口到加码自有品牌，电商靠差异化突围",
+    "url": "https://xinwen.bjd.com.cn/content/s6b2a9fd9e4b0e42f8f047c39.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ceb5bbe444d717f8",
+    "title": "Stripe launches Vault to store payment credentials for human and AI agent purchases",
+    "url": "https://cryptobriefing.com/stripe-launches-vault-payment-credentials-ai-agents/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-6b0b121f4ba955c2",
+    "title": "2026电商年终盘点｜从自建AI购物入口到加码自有品牌 电商靠差异化突围",
+    "url": "https://finance.eastmoney.com/a/202612223961583660.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-622a797dc1a3e799",
+    "title": "从办公到跨境支付，杭州AI应用又添新场景",
+    "url": "https://ori.hangzhou.com.cn/ornews/content/2026-12/23/content_9441922.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-80a9bee04487e412",
+    "title": "Twin selects Checkout.com to support agentic payments in Europe",
+    "url": "https://www.electronicpaymentsinternational.com/news/twin-selects-checkout-com-to-support-agentic-payments-in-europe/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d295f522558b4dbe",
+    "title": "An AI shopper got stuck at Walmart's checkout for 16 minutes. Now it has come to India",
+    "url": "https://community.nasscom.in/communities/e-commerce/ai-shopper-got-stuck-walmarts-checkout-16-minutes-now-it-has-come-india",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-30de9788932dadee",
+    "title": "Walmart Partners with Meta’s Muse for AI-Powered Black Friday Shopping",
+    "url": "https://vocal.media/01/walmart-partners-with-metas-muse-for-ai-powered-black-friday-shopping",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-6ccbb7f694cb5003",
+    "title": "Google’s AI gets a shopping list: Zepto, Swiggy Instamart and bigbasket join Gemini",
+    "url": "https://indiantelevision.com/mam/googles-ai-gets-a-shopping-list-zepto-swiggy-instamart-and-bigbasket-join-gemini/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-840e20a7133affaa",
+    "title": "美团交给“小美”？",
+    "url": "https://tech.ifeng.com/c/8z5kHMJZOoO",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-c0281296c78fa568",
+    "title": "Google详解购物洞察中的无嵌入式主题发现",
+    "url": "https://www.unite.ai/zh-cn/google-details-embedding-free-topic-discovery-for-shopping-insights/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-2858e0bb7491812a",
+    "title": "TinyFish automates usage-based billing and enables agentic payments with Stripe",
+    "url": "https://stripe.com/fr/customers/tinyfish",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-48f26b8a759e86e6",
     "title": "Open for entries: RTIH AI in Retail Awards returns in 2027 with winners being announced during May",
     "url": "https://retailtechinnovationhub.com/home/2026/12/22/open-for-entries-rtih-ai-in-retail-awards-returns-in-2027-with-winners-being-announced-during-may",
@@ -30,9 +114,27 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-1220094b283595af",
+    "title": "Major reversal for Amazon as it inks AI powered shopping deal with startup Instinct",
+    "url": "https://retailtechinnovationhub.com/home/2026/12/22/major-reversal-for-amazon-as-it-inks-ai-powered-shopping-deal-with-startup-instinct",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-fa06c561b7a35618",
     "title": "想用AI先领福利！支付宝上线AI福利社，每天还有三场限时抢购",
     "url": "https://www.leiphone.com/category/industrynews/okbKGz1j6Cj1iO3J.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-fe2515933119f5cd",
+    "title": "Retail’s AI Blind Spot: Personalization Can’t Improve What it Can’t See",
+    "url": "https://www.newsbreak.com/news/5084025231861-retail-s-ai-blind-spot-personalization-can-t-improve-what-it-can-t-see",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ca9ab1640551b589",
+    "title": "Q4 2026 Retail Technology: AI Can Find the Gift. Can the Store Deliver It?",
+    "url": "https://retail-insider.com/reports/2026/12/q4-2026-retail-technology-ai-can-find-the-gift-can-the-store-deliver-it/",
     "status": "evidence_question"
   },
   {
@@ -54,6 +156,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-324ee7e607ce1b0e",
+    "title": "熬过“一句话点外卖”的噱头期，美团“小美”重划Agent防线",
+    "url": "https://m.sohu.com/a/1118220969_121439537?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-dcd6b92ac36b2b64",
     "title": "Razorpay Launches ACE, a Gateway to Agentic Commerce for 5,000+ Brands",
     "url": "https://m.dailyhunt.in/news/india/english/the+times+of+bengal+english-epaper-timbanen/razorpay+launches+ace+a+gateway+to+agentic+commerce+for+5000+brands-newsid-n737456796",
@@ -63,6 +171,36 @@
     "id": "radar-bfa2a8adcdb9de04",
     "title": "Fashion’s AI shopping agents need a better brief from brands",
     "url": "https://www.glossy.co/fashion/fashion-brands-ai-shopping-agents-styling/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-4dbaafc90b47b1de",
+    "title": "京东注资追觅纾困美团小美上线AI助理 | 邦小白日报- 栏目",
+    "url": "https://www.ebrun.com/20261222/731135.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-279435fb08badda5",
+    "title": "Amazon Lets AI Agent Instinct Browse Its Store, but Checkout Still Goes Through Alexa",
+    "url": "https://marketingtrending.asoworld.com/en/discover/amazon-lets-ai-agent-instinct-browse-its-store-but-checkout-still-goes-through-alexa/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-3875d0cb207a2d4e",
+    "title": "What is happening with ChatGPT's shopping results?",
+    "url": "https://buttondown.com/davidrosam/archive/what-is-happening-with-chatgpts-shopping-results/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8725578328d8cd25",
+    "title": "Gary Vaynerchuk says Google and Meta will win the AI shopping war, and Walmart and Amazon should be worried",
+    "url": "https://finance.biggo.com/news/f50ba7e776dd3ac9",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-acca05064c3c6bb7",
+    "title": "AI Shopping Challenges Retailer Loyalty as Consumers Seek Deals",
+    "url": "https://www.limapagi.id/en/ai-shopping-retailer-loyalty-deals",
     "status": "evidence_question"
   },
   {
@@ -84,9 +222,27 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-c862efb9dffe96df",
+    "title": "Agentic Commerce Moves to Production as Checkout.com Backs Twin",
+    "url": "https://www.financexmagazine.com/post/agentic-commerce-moves-to-production-as-checkout-com-backs-twin",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-daf94056fa0efea0",
+    "title": "Checkout.com and Twin Partner to Power Agentic Commerce in Europe",
+    "url": "https://financialit.net/news/artificial-intelligence/checkoutcom-and-twin-partner-power-agentic-commerce-europe",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-92abee1f731b63d2",
     "title": "美团全新“小美”上线 AI助理覆盖外卖、打车等生活场景- AI",
     "url": "https://www.ebrun.com/20261222/731080.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-beafea9ee46ca857",
+    "title": "美团小美升级常驻任务能力：实测反复改需求不崩溃",
+    "url": "https://dosyahaber.com/post/zh-3809a6ad-17537384619773",
     "status": "evidence_question"
   },
   {
@@ -153,6 +309,18 @@
     "id": "radar-2d18ab0ea7b7f601",
     "title": "亚马逊首次向第三方AI助手开放购物服务，Instinct率先接入商品信息",
     "url": "https://tech.ifeng.com/c/8z2rd7nNKIM",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-b31ff8cf7309f4f9",
+    "title": "美团上线全新AI助手“小美”，独立App免费开放",
+    "url": "https://news.qq.com/rain/a/20261221A0BATQ00",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8aaab380f3fd04a8",
+    "title": "Adobe推出AI智能体购物优化功能",
+    "url": "https://www.moomoo.com/hans/news/post/1008139350",
     "status": "evidence_question"
   },
   {
@@ -774,6 +942,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-5b347c79224c2946",
+    "title": "Ecommerce’s Bot Traffic Dilemma",
+    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-c1fc94dd31eaf6c9",
     "title": "American Express plugs its offers into ChatGPT's shopping conversations",
     "url": "https://ppc.land/american-express-plugs-its-offers-into-chatgpts-shopping-conversations/",
@@ -1347,6 +1521,12 @@
     "id": "radar-d241c29b0f7cf5e9",
     "title": "Comeback kid Bodycare lands in RTIH Retailers of the Year series for AI and experience led stores push",
     "url": "https://retailtechinnovationhub.com/home/2026/12/7/comeback-kid-bodycare-lands-in-rtih-retailers-of-the-year-series-for-ai-and-experience-led-stores-push",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-49b6f392d1c35ef0",
+    "title": "黑五AI购物实测：AI带来高意向流量，但自动支付订单规模仍有限",
+    "url": "https://www.huxiu.com/article/4911618.html",
     "status": "evidence_question"
   },
   {
@@ -2841,6 +3021,12 @@
     "id": "radar-e324908fcdc4b676",
     "title": "Pine Labs launches research series on agentic commerce accountability",
     "url": "https://thepaypers.com/payments/news/pine-labs-launches-research-series-on-agentic-commerce-accountability",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-66d6f90726d05365",
+    "title": "Walmart Let Muse In, But Sparky Still Runs the Store |",
+    "url": "https://opusresearch.net/2026/11/25/walmart-let-muse-in-but-sparky-still-runs-the-store/",
     "status": "evidence_question"
   },
   {
@@ -4533,6 +4719,12 @@
     "id": "radar-5cfb996a3c64a084",
     "title": "Visa finds AI shopping agents fail 43% of buying tests as consumer trust lags",
     "url": "https://www.mi-3.com.au/09-11-2026/visa-finds-ai-shopping-agents-fail-43-buying-tests-consumer-trust-lags",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ee955be85172aac7",
+    "title": "美客多三季度延续亮眼增长：GMV达230亿美元、自建AI购物代理智能体！",
+    "url": "https://www.moomoo.com/hans/news/post/1003990866",
     "status": "evidence_question"
   },
   {
@@ -6864,27 +7056,9 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-af1c1c2576112cf6",
-    "title": "AI Agents Made 138 Million Crypto Payments in a Year. Most Were Tiny",
-    "url": "https://cryptonews.net/news/market/33593644/",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-e4f3dd801f207712",
     "title": "7天几百元开一家店！用千问办公电商版，立省启动资金5万元",
     "url": "https://www.qbitai.com/2026/10/503303.html",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-9da54252380e6a95",
-    "title": "再降650元！上市不足一个月，“豆包手机二代”多个电商渠道降价销售",
-    "url": "https://news.china.com/socialgd/10000169/20261015/49796410.html",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-6e3a30a7dd9cb53a",
-    "title": "AI agents have moved over 200 million payments on x402, but half may be fake",
-    "url": "https://startupfortune.com/ai-agents-have-moved-over-200-million-payments-on-x402-but-half-may-be-fake/",
     "status": "evidence_question"
   },
   {
@@ -6930,9 +7104,15 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-c7fff2da2804692d",
-    "title": "淘宝天猫境外双11高单价买家去年增10% 今年升级AI导购",
-    "url": "https://www.stheadline.com/zh-hans/realtime-finance/3626403/%E6%B7%98%E5%AE%9D%E5%A4%A9%E7%8C%AB%E5%A2%83%E5%A4%96%E5%8F%8C11%E9%AB%98%E5%8D%95%E4%BB%B7%E4%B9%B0%E5%AE%B6%E5%8E%BB%E5%B9%B4%E5%A2%9E10-%E4%BB%8A%E5%B9%B4%E5%8D%87%E7%BA%A7AI%E5%AF%BC%E8%B4%AD",
+    "id": "radar-9da54252380e6a95",
+    "title": "再降650元！上市不足一个月，“豆包手机二代”多个电商渠道降价销售",
+    "url": "https://news.china.com/socialgd/10000169/20261015/49796410.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-6e3a30a7dd9cb53a",
+    "title": "AI agents have moved over 200 million payments on x402, but half may be fake",
+    "url": "https://startupfortune.com/ai-agents-have-moved-over-200-million-payments-on-x402-but-half-may-be-fake/",
     "status": "evidence_question"
   },
   {
@@ -6996,6 +7176,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-c7fff2da2804692d",
+    "title": "淘宝天猫境外双11高单价买家去年增10% 今年升级AI导购",
+    "url": "https://www.stheadline.com/zh-hans/realtime-finance/3626403/%E6%B7%98%E5%AE%9D%E5%A4%A9%E7%8C%AB%E5%A2%83%E5%A4%96%E5%8F%8C11%E9%AB%98%E5%8D%95%E4%BB%B7%E4%B9%B0%E5%AE%B6%E5%8E%BB%E5%B9%B4%E5%A2%9E10-%E4%BB%8A%E5%B9%B4%E5%8D%87%E7%BA%A7AI%E5%AF%BC%E8%B4%AD",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-c8ebfa72930ab89c",
     "title": "Google Launches Universal Cart to Simplify AI Shopping",
     "url": "https://innovation-village.com/google-launches-universal-cart-to-simplify-ai-shopping/",
@@ -7014,6 +7200,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-af1c1c2576112cf6",
+    "title": "AI Agents Made 138 Million Crypto Payments in a Year. Most Were Tiny",
+    "url": "https://cryptonews.net/news/market/33593644/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-15bd6e0aa4481479",
     "title": "The Agent Advantage: How Merchants Plan to Win AI Shopping",
     "url": "https://www.pymnts.com/study_posts/the-agent-advantage-how-merchants-plan-to-win-ai-shopping/",
@@ -7029,12 +7221,6 @@
     "id": "radar-1f5cd1d646f23579",
     "title": "Gradium powers global voice AI, powered by Stripe payments",
     "url": "https://stripe.com/en-fi/customers/gradiumai",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-35e9f6763b4ba12b",
-    "title": "Consultant Agentic Commerce Advisory & Growth to our team in Stockholm",
-    "url": "https://www.accenture.com/se-en/careers/jobdetails?id=R00363445_en&title=Consultant+Agentic+Commerce+Advisory+%26+Growth+to+our+team+in+Stockholm",
     "status": "evidence_question"
   },
   {
@@ -7170,12 +7356,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-1b7c2ce3fc9972d3",
-    "title": "千问办公发布电商版并开启邀测 已接入多款主流商家经营工具",
-    "url": "https://www.guandian.cn/article/20261014/613111.html",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-41fd185a22928e8a",
     "title": "Target's Agentic Commerce Push Opens New Digital Growth Avenues",
     "url": "https://www.tradingview.com/news/zacks:a93d1bab3094b:0-target-s-agentic-commerce-push-opens-new-digital-growth-avenues/",
@@ -7275,6 +7455,12 @@
     "id": "radar-2fe646aeab24cdee",
     "title": "AI agents force payments industry to verify intent",
     "url": "https://cfotech.asia/story/ai-agents-force-payments-industry-to-verify-intent",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1b7c2ce3fc9972d3",
+    "title": "千问办公发布电商版并开启邀测 已接入多款主流商家经营工具",
+    "url": "https://www.guandian.cn/article/20261014/613111.html",
     "status": "evidence_question"
   },
   {
@@ -7386,15 +7572,15 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-048e2dd73ff64548",
-    "title": "AmEx’s Next Step for Agentic Commerce Is a Framework; Forter’s Agentic Verification Move",
-    "url": "https://www.digitaltransactions.net/amexs-next-step-for-agentic-commerce-is-a-framework-forters-agentic-verification-move/",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-81ef12210942619e",
     "title": "千问推出个人智能助理：可申请理赔、购物保价",
     "url": "https://m.bjnews.com.cn/detail/1791871625129586.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-048e2dd73ff64548",
+    "title": "AmEx’s Next Step for Agentic Commerce Is a Framework; Forter’s Agentic Verification Move",
+    "url": "https://www.digitaltransactions.net/amexs-next-step-for-agentic-commerce-is-a-framework-forters-agentic-verification-move/",
     "status": "evidence_question"
   },
   {
@@ -7428,12 +7614,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-1051afe355a0b0b4",
-    "title": "AI shopping assistants could become the next retail media battleground",
-    "url": "https://www.foodnavigator.com/Article/2026/10/13/how-ai-could-reshape-product-discovery-and-grocery-pricing/",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-1fa38c3e4ca53747",
     "title": "晚点独家丨阿里组织近百人开发千问办公电商版，计划在双十一预售前发布|Qwen|Agent|双11|陈宇森|淘宝",
     "url": "https://finance.sina.cn/stock/jdts/2026-10-13/detail-inivawnf8745154.d.html?oid=800&vt=4&cid=76993&node_id=76993",
@@ -7449,6 +7629,12 @@
     "id": "radar-b0727e7a4f3d2fca",
     "title": "深度 | 从发现到复购：AI如何重塑旅游零售新增量——科尔尼旅游零售报告系列之二",
     "url": "https://m.sohu.com/a/1087279828_121118712?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1051afe355a0b0b4",
+    "title": "AI shopping assistants could become the next retail media battleground",
+    "url": "https://www.foodnavigator.com/Article/2026/10/13/how-ai-could-reshape-product-discovery-and-grocery-pricing/",
     "status": "evidence_question"
   },
   {
