@@ -1,5 +1,29 @@
 [
   {
+    "id": "radar-20cabb34cd091778",
+    "title": "我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台",
+    "url": "https://www.ithome.com/1/048/175.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f498b3fe863f0321",
+    "title": "电商千万级卖家：AI 外星人带货剧情怎么写？（附开源 Skill）",
+    "url": "https://www.woshipm.com/ai/6517714.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-89ebcd711af8face",
+    "title": "Amazon reportedly in early talks to let outside AI shopping agents recommend its products",
+    "url": "https://digg.com/ai/m1yp0mks",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-2b0720812c7dd668",
+    "title": "Amazon Opens Door to Instinct AI Agent for Product Recommendations, Keeps Checkout via Alexa",
+    "url": "https://news.vocofm.com/en/%E7%94%A2%E6%A5%AD%E7%A7%91%E6%8A%80/225813/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-f32a6af8acb196de",
     "title": "亚马逊拟开放购物平台接入外部AI助手，已与OpenAI、Meta接洽",
     "url": "https://www.digitaltoday.co.kr/cn/view/144003/amazon-weighs-opening-shopping-to-external-ai-talks-with-openai-meta-after-instinct-deal",
@@ -30,6 +54,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-19026440b8091dd7",
+    "title": "Time-Bound Invoice Verification for Agentic Commerce",
+    "url": "https://hackernoon.com/time-bound-invoice-verification-for-agentic-commerce",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-591ea4ee0f62dc77",
     "title": "Advertisers Shift Budgets Toward AI Conversations and Retail Media",
     "url": "https://www.markhub24.com/post/advertisers-shift-budgets-toward-ai-conversations-and-retail-media",
@@ -48,9 +78,21 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-f76253e8fd2f790e",
+    "title": "亚马逊推AI购物合作：牵手Instinct，与Meta、OpenAI谈判滞后",
+    "url": "https://www.donews.com/news/detail/8/6844541.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-e9de2b75643a5fb5",
     "title": "美团“小美”上线，功能很全，用户决定授权",
     "url": "https://m.sohu.com/a/1119928489_120321309?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ba47700ee3d13431",
+    "title": "Meta Integrates Muse with Shopify, Reshaping the Agentic Commerce Infrastructure Landscape · OceanAlt",
+    "url": "https://oceanalt.com/en/articles/flash-auto-my23v2gz-fryu",
     "status": "evidence_question"
   },
   {
@@ -117,6 +159,12 @@
     "id": "radar-122a013ffa8587e7",
     "title": "Infobip：AI智能体将成为购物的重要组成部分",
     "url": "https://www.citnews.com.cn/news/226125",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-cee58babacc74f92",
+    "title": "2026’s biggest stories in online retail",
+    "url": "https://www.digitalcommerce360.com/2026/12/22/2026s-biggest-stories-in-online-retail/",
     "status": "evidence_question"
   },
   {
@@ -270,6 +318,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-69aeb595fa3f23e0",
+    "title": "23点聊电商：AI订单暴涨6.6倍！流量换道 跨境商家如何卡住新入口？",
+    "url": "https://www.ebrun.com/20261223/731255.shtml",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-52c0869d229e2664",
     "title": "Google Details Embedding-Free Topic Discovery for Shopping Insights",
     "url": "https://www.unite.ai/google-details-embedding-free-topic-discovery-for-shopping-insights/",
@@ -375,6 +429,12 @@
     "id": "radar-5c18fe5718568c79",
     "title": "首个开放！亚马逊与个人AI助手Instinct达成合作允许其访问商品列表- 跨境电商",
     "url": "https://www.ebrun.com/20261222/731136.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8e155c76db3febe8",
+    "title": "再看美团小美，可能是 PA 竞争里最贴近真实需求的一个",
+    "url": "https://feng.ifeng.com/c/8z3sR7SHcFz",
     "status": "evidence_question"
   },
   {
@@ -528,6 +588,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-ffdfb8f27f96e88a",
+    "title": "美团新版AI助手“小美”上线：能记住偏好、能自动下单，AI钱包初期额度封顶500元",
+    "url": "https://tech.ifeng.com/c/8z2Db6qktcl",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-67d3aef682bab224",
     "title": "战局升级，美团Personal Agent「小美」上线，实测炸裂",
     "url": "https://www.woshipm.com/ai/6514005.html",
@@ -651,12 +717,6 @@
     "id": "radar-40a1ef715060ce87",
     "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-8a136c364528221f",
-    "title": "5 ecommerce trends retailers should watch from the 2026 holiday shopping season",
-    "url": "https://www.digitalcommerce360.com/2026/12/18/ecommerce-trends-holiday-shopping-season/",
     "status": "evidence_question"
   },
   {
@@ -1209,6 +1269,12 @@
     "id": "radar-7de098f996a51daf",
     "title": "Amex Offers in ChatGPT: a new commerce media channel",
     "url": "https://www.contentgrip.com/amex-offers-chatgpt-plugin/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5b347c79224c2946",
+    "title": "Ecommerce’s Bot Traffic Dilemma",
+    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
     "status": "evidence_question"
   },
   {
@@ -2004,6 +2070,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-7c7b3f5b150bdcef",
+    "title": "Kroger's AI Shopping Assistant Has Reached 2 Million Customers",
+    "url": "https://aimmediahouse.com/retail/krogers-ai-shopping-assistant-has-reached-2-million-customers",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-d714947f6fab3bad",
     "title": "做了6年小红书，我总结了一套商品笔记带货和AI提效的实战方法",
     "url": "https://www.woshipm.com/share/6505174.html",
@@ -2175,6 +2247,12 @@
     "id": "radar-b7bc2f47e7444910",
     "title": "一个开放10亿件商品 一个拉黑47个AI：智能体购物撕开跨境电商新分野？",
     "url": "https://www.ebrun.com/20261203/727719.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-19ffbd42ecab2a53",
+    "title": "AI shopping agents are fueling a holiday shopping boom",
+    "url": "https://www.aol.com/articles/ai-shopping-agents-fueling-holiday-110000000.html",
     "status": "evidence_question"
   },
   {
@@ -3036,6 +3114,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-bd37ec939d3e509d",
+    "title": "US Holiday Shopping Season: AI Is Changing How Americans Shop, with Sales on Track to Top $1 Trillion",
+    "url": "https://finance.biggo.com/news/e59cb2c0-ed14-4deb-b808-dfb1d5f41ebd",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-e5548f3f61f0ebd3",
     "title": "支付宝新任总裁吴敏芝任后首次公开亮相：AI 已从能对话走向会办事，所有产品和场景都值得重做一遍",
     "url": "https://www.ithome.com/1/033/540.htm",
@@ -3189,6 +3273,12 @@
     "id": "radar-6fd26096bacd61a4",
     "title": "大厂争抢AI购物入口，先被订单泼了一盆冷水",
     "url": "https://t.cj.sina.com.cn/articles/view/6192937794/17120bb4202002wtm3",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-770db72113a2025d",
+    "title": "Walmart Partners With Meta to Bring Black Friday Shopping to Muse AI",
+    "url": "https://www.newsbreak.com/dmr-news-321522575/5030773586673-walmart-partners-with-meta-to-bring-black-friday-shopping-to-muse-ai",
     "status": "evidence_question"
   },
   {
@@ -3738,6 +3828,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-fd9daa4e04838ca6",
+    "title": "Walmart: Sparky Use Up 129% in a Year, Baskets 40% Larger",
+    "url": "https://fourweekmba.com/ai-walmart-sparky-use-up-129-in-a-year-baskets-40-larger/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-cf3f1047912a7524",
     "title": "Daydream – AI Fashion Shopping Agent, Personalized Search & Virtual Try-On",
     "url": "https://quasa.io/video/daydream-ai-fashion-shopping-agent-personalized-search-virtual-try-on",
@@ -3903,6 +3999,12 @@
     "id": "radar-65590bbe84e9a784",
     "title": "More than half of Canadians use AI during shopping journey: Ad Hoc Research",
     "url": "https://retail-insider.com/bulletin/2026/11/more-than-half-of-canadians-use-ai-during-shopping-journey-ad-hoc-research/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-2adb1814ac28e2d3",
+    "title": "阿里发布2027年Q2财报：阿里云AI收入增长53%，即时零售减亏",
+    "url": "https://finance.ifeng.com/c/8yD9ImaiKA2",
     "status": "evidence_question"
   },
   {
@@ -7458,42 +7560,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-f2011c21e9115ff4",
-    "title": "抢抓“双11”商机！中山中小商家迎来AI经营新帮手",
-    "url": "https://www.zsnews.cn/news/index/view/cateid/35/id/784566.html",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-a9e214aae6005708",
-    "title": "Accertify Tallies Agentic Checkout and other Digital Transactions News briefs from 10/15/26",
-    "url": "https://www.digitaltransactions.net/accertify-tallies-agentic-checkout-and-other-digital-transactions-news-briefs-from-10-15-26/",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-c8ef9777009726e1",
-    "title": "【#AI双向赋能双11商家与买家#】#AI成为双11购物军师# 10月15日，#年轻人开始用AI整顿双11了#引热议，2026 年双十一正式迈入AI全域应用阶段。据《中国新电商发展报告（2026）》，超九成电商商家已经接入AI工具，在本次大促备战中，商家使用AI承接商品作图、文案",
-    "url": "https://www.sina.cn/news/detail/5354388795426894.html",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-442d5b7d109609f6",
-    "title": "AmEx Releases Agentic Payment Standard That Declines Rogue AI Purchases Pre-Checkout",
-    "url": "https://www.techtimes.com/articles/329043/20261015/amex-releases-agentic-payment-standard-that-declines-rogue-ai-purchases-pre-checkout.htm",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-cfd86ea4eda305b2",
-    "title": "Can American Express Turn AI Commerce Into a New Growth Driver?",
-    "url": "https://www.tradingview.com/news/zacks:2deae83e0094b:0-can-american-express-turn-ai-commerce-into-a-new-growth-driver/",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-b87715c5d104df62",
-    "title": "FXC Intelligence launches an MCP server built on Amazon Web Services, delivering AI-native cross-border payments intelligence to clients",
-    "url": "https://press.aboutamazon.com/aws/2026/10/fxc-intelligence-launches-an-mcp-server-built-on-amazon-web-services-delivering-ai-native-cross-border-payments-intelligence-to-clients",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-fd2a5b4f8a8b5b4b",
     "title": "Shopify Opens Its Catalog and Checkout to Any AI Agent",
     "url": "https://www.thekeyword.co/news/shopify-shop-mcp-agent-checkout",
@@ -7530,6 +7596,36 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-c8ef9777009726e1",
+    "title": "【#AI双向赋能双11商家与买家#】#AI成为双11购物军师# 10月15日，#年轻人开始用AI整顿双11了#引热议，2026 年双十一正式迈入AI全域应用阶段。据《中国新电商发展报告（2026）》，超九成电商商家已经接入AI工具，在本次大促备战中，商家使用AI承接商品作图、文案",
+    "url": "https://www.sina.cn/news/detail/5354388795426894.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-a9e214aae6005708",
+    "title": "Accertify Tallies Agentic Checkout and other Digital Transactions News briefs from 10/15/26",
+    "url": "https://www.digitaltransactions.net/accertify-tallies-agentic-checkout-and-other-digital-transactions-news-briefs-from-10-15-26/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-442d5b7d109609f6",
+    "title": "AmEx Releases Agentic Payment Standard That Declines Rogue AI Purchases Pre-Checkout",
+    "url": "https://www.techtimes.com/articles/329043/20261015/amex-releases-agentic-payment-standard-that-declines-rogue-ai-purchases-pre-checkout.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-cfd86ea4eda305b2",
+    "title": "Can American Express Turn AI Commerce Into a New Growth Driver?",
+    "url": "https://www.tradingview.com/news/zacks:2deae83e0094b:0-can-american-express-turn-ai-commerce-into-a-new-growth-driver/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-b87715c5d104df62",
+    "title": "FXC Intelligence launches an MCP server built on Amazon Web Services, delivering AI-native cross-border payments intelligence to clients",
+    "url": "https://press.aboutamazon.com/aws/2026/10/fxc-intelligence-launches-an-mcp-server-built-on-amazon-web-services-delivering-ai-native-cross-border-payments-intelligence-to-clients",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-c8ebfa72930ab89c",
     "title": "Google Launches Universal Cart to Simplify AI Shopping",
     "url": "https://innovation-village.com/google-launches-universal-cart-to-simplify-ai-shopping/",
@@ -7554,15 +7650,21 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-15bd6e0aa4481479",
-    "title": "The Agent Advantage: How Merchants Plan to Win AI Shopping",
-    "url": "https://www.pymnts.com/study_posts/the-agent-advantage-how-merchants-plan-to-win-ai-shopping/",
+    "id": "radar-f2011c21e9115ff4",
+    "title": "抢抓“双11”商机！中山中小商家迎来AI经营新帮手",
+    "url": "https://www.zsnews.cn/news/index/view/cateid/35/id/784566.html",
     "status": "evidence_question"
   },
   {
     "id": "radar-1a0ecae5f00e644d",
     "title": "How To Help AI Shopping Agents Find Your Products via @sejournal, @hethr_campbell",
     "url": "https://www.searchenginejournal.com/how-to-help-ai-shopping-agents-find-your-products/592677/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-15bd6e0aa4481479",
+    "title": "The Agent Advantage: How Merchants Plan to Win AI Shopping",
+    "url": "https://www.pymnts.com/report/study/the-agent-advantage-how-merchants-plan-to-win-ai-shopping/",
     "status": "evidence_question"
   },
   {
@@ -7596,21 +7698,9 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-ecf79ab8a44f6c97",
-    "title": "这个双11，AI导购上岗，商家开始重写详情页|AI购物|Qwen|阿里巴巴|电商平台|视觉中国",
-    "url": "https://finance.sina.cn/stock/jdts/2026-10-14/detail-inivezmk4516977.d.html?vt=4&cid=76993&node_id=76993",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-8a4c592aed2defe6",
     "title": "千问办公推出电商版并开启邀测 陈宇森称定位独立第三方电商Agent",
     "url": "https://k.sina.com.cn/article_6348162667_17a61466b00101dihm.html?from=tech&subch=internet",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-08a061858c007a06",
-    "title": "NUMERATOR’S NEWLY LAUNCHED AI CONSUMER INDEX FINDS HEALTH & BEAUTY, APPAREL, AND ELECTRONICS PRIME FOR AI SHOPPING DISRUPTION",
-    "url": "https://finance.yahoo.com/technology/ai/articles/numerator-newly-launched-ai-consumer-130000668.html",
     "status": "evidence_question"
   },
   {
@@ -7686,9 +7776,15 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-7174ff525bb86070",
-    "title": "千问办公推出电商版Agent 已接入生意参谋、有赞、千牛等平台丨新经济观察",
-    "url": "https://www.sohu.com/a/1087731099_120952561?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "id": "radar-ecf79ab8a44f6c97",
+    "title": "这个双11，AI导购上岗，商家开始重写详情页|AI购物|Qwen|阿里巴巴|电商平台|视觉中国",
+    "url": "https://finance.sina.cn/stock/jdts/2026-10-14/detail-inivezmk4516977.d.html?vt=4&cid=76993&node_id=76993",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-08a061858c007a06",
+    "title": "NUMERATOR’S NEWLY LAUNCHED AI CONSUMER INDEX FINDS HEALTH & BEAUTY, APPAREL, AND ELECTRONICS PRIME FOR AI SHOPPING DISRUPTION",
+    "url": "https://finance.yahoo.com/technology/ai/articles/numerator-newly-launched-ai-consumer-130000668.html",
     "status": "evidence_question"
   },
   {
@@ -7794,9 +7890,9 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-4dc58b356160474b",
-    "title": "千问GO，不能只做阿里的导购",
-    "url": "https://m.sohu.com/a/1087647552_116132?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+    "id": "radar-7174ff525bb86070",
+    "title": "千问办公推出电商版Agent 已接入生意参谋、有赞、千牛等平台丨新经济观察",
+    "url": "https://www.sohu.com/a/1087731099_120952561?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
     "status": "evidence_question"
   },
   {
@@ -7827,6 +7923,12 @@
     "id": "radar-bccd6af51362ea9d",
     "title": "Shopify (SHOP) Is Up 7.3% After Analysts Spotlight Its Expanding AI Commerce Infrastructure Role",
     "url": "https://finance.yahoo.com/technology/ai/articles/shopify-shop-7-3-analysts-051520222.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-4dc58b356160474b",
+    "title": "千问GO，不能只做阿里的导购",
+    "url": "https://m.sohu.com/a/1087647552_116132?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
     "status": "evidence_question"
   },
   {
