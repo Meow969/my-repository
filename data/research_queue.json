@@ -1,5 +1,29 @@
 [
   {
+    "id": "radar-b74999768d2ffe76",
+    "title": "Merchants Expect AI to Capture 13% of Digital Sales by 2028",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-expect-ai-agents-capture-13percent-digital-sales-2028/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-970f6196bddad469",
+    "title": "全新小美一手实测：这款消费 Personal Agent 能“杀死”美团吗？",
+    "url": "https://www.woshipm.com/ai/6518867.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1b00d82b6a29a8da",
+    "title": "How E-Commerce Brands Are Adapting to AI Shopping Assistants",
+    "url": "https://techbullion.com/how-e-commerce-brands-are-adapting-to-ai-shopping-assistants/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5d0327791f517492",
+    "title": "零售信贷贷后第三篇：贷后案件建案、分案、并案、结案与担保追偿全场景规则",
+    "url": "https://www.woshipm.com/pd/6518774.html",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-c0497fc5f6ab45f7",
     "title": "AI powered shopping can help retailers and brands win time poor consumers, GlobalData research",
     "url": "https://retailtechinnovationhub.com/home/2026/12/28/ai-powered-shopping-can-help-retailers-and-brands-win-time-poor-consumers-globaldata-research",
@@ -15,6 +39,18 @@
     "id": "radar-65172d76d1bfb2e3",
     "title": "AI-powered shopping can help retailers win time-poor consumers, says GlobalData",
     "url": "https://www.technologyforyou.org/ai-powered-shopping-can-help-retailers-win-time-poor-consumers-says-globaldata/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-77790a3880dbfd0b",
+    "title": "亚马逊首开AI外购入口美客多卖家GMV翻倍| 邦小白跨境周报- 跨境电商",
+    "url": "https://www.ebrun.com/20261228/733483.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-01622668353f8044",
+    "title": "Meta旗下AI购物助手Muse进军巴西市场；AI 宠物翻译公司Traini 即将发布新款硬件「Egg Robot」| 品牌方舟早报",
+    "url": "https://www.brandark.com/t/AS7LPhaP",
     "status": "evidence_question"
   },
   {
@@ -36,6 +72,18 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-68743f7ff3b27a3d",
+    "title": "Amazon Opens Shopping Platform to External AI Agents, in Talks with OpenAI and Meta",
+    "url": "https://finance.biggo.com/news/a4314520-5c67-434f-9b59-b46b906a46db",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-ae98d41b44528f3e",
+    "title": "Shopify Is Up 14.5% in 2026 as AI Agents Start Shopping: Take Profits, or Buy More?",
+    "url": "https://www.tikr.com/zh/blog/shopify-is-up-14-5-in-2026-as-ai-agents-start-shopping-take-profits-or-buy-more",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-f498b3fe863f0321",
     "title": "电商千万级卖家：AI 外星人带货剧情怎么写？（附开源 Skill）",
     "url": "https://www.woshipm.com/ai/6517714.html",
@@ -45,6 +93,12 @@
     "id": "radar-82e93bfd380f8eff",
     "title": "跨境电商周报：亚马逊接入个人AI助手Instinct；阿里B2B两大计划扶持工厂出海",
     "url": "https://www.ebrun.com/20261227/732459.shtml",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-03cd635aaf364376",
+    "title": "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks",
+    "url": "https://www.storyboard18.com/digital/amazon-rethinks-ai-shopping-strategy-opens-platform-to-third-party-agents-amid-meta-and-openai-talks-ws-l-117578.htm",
     "status": "evidence_question"
   },
   {
@@ -120,6 +174,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-eee6eef45333f639",
+    "title": "2025年度电商趋势报告：AI驱动、消费趋势与跨境机遇",
+    "url": "https://cloud.tencent.com/developer/article/2821423?policyId=1004",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-f76253e8fd2f790e",
     "title": "亚马逊推AI购物合作：牵手Instinct，与Meta、OpenAI谈判滞后",
     "url": "https://www.donews.com/news/detail/8/6844541.html",
@@ -141,6 +201,12 @@
     "id": "radar-6155d7c2c2d2555e",
     "title": "亚马逊探讨向Meta和OpenAI购物智能体开放平台，780亿美元广告业务面临考验",
     "url": "https://www.xitu-tech.com/news/amazon-ai-shopping-agents-instinct-meta-openai-advertising-profit-risk-2027/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-0632ce8e14b77755",
+    "title": "王兴为何将小美置于美团主App之外 深度解析美团业务布局战略考量",
+    "url": "https://eu.36kr.com/zh/p/4128430134288900",
     "status": "evidence_question"
   },
   {
@@ -207,6 +273,12 @@
     "id": "radar-122a013ffa8587e7",
     "title": "Infobip：AI智能体将成为购物的重要组成部分",
     "url": "https://www.citnews.com.cn/news/226125",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-cee58babacc74f92",
+    "title": "2026’s biggest stories in online retail",
+    "url": "https://www.digitalcommerce360.com/2026/12/22/2026s-biggest-stories-in-online-retail/",
     "status": "evidence_question"
   },
   {
@@ -564,6 +636,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-de8fb266c534960f",
+    "title": "11点聊电商：产业智能体系列| 前亚马逊高管创办的Auger，是1亿美元的PPT，还是供应链- 栏目",
+    "url": "https://www.ebrun.com/20261222/731083.shtml",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-92abee1f731b63d2",
     "title": "美团全新“小美”上线 AI助理覆盖外卖、打车等生活场景- AI",
     "url": "https://www.ebrun.com/20261222/731080.shtml",
@@ -759,12 +837,6 @@
     "id": "radar-40a1ef715060ce87",
     "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-8a136c364528221f",
-    "title": "5 ecommerce trends retailers should watch from the 2026 holiday shopping season",
-    "url": "https://www.digitalcommerce360.com/2026/12/18/ecommerce-trends-holiday-shopping-season/",
     "status": "evidence_question"
   },
   {
@@ -1320,6 +1392,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-5b347c79224c2946",
+    "title": "Ecommerce’s Bot Traffic Dilemma",
+    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-c1fc94dd31eaf6c9",
     "title": "American Express plugs its offers into ChatGPT's shopping conversations",
     "url": "https://ppc.land/american-express-plugs-its-offers-into-chatgpts-shopping-conversations/",
@@ -1575,6 +1653,12 @@
     "id": "radar-d891b43c6d8a5a7e",
     "title": "Eagle Eye Uses AI To Rank Weekly Retail Promotions For Each Shopper",
     "url": "https://smbtech.au/news/eagle-eye-uses-ai-to-rank-weekly-retail-promotions-for-each-shopper/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-876e5ab187ed2ff1",
+    "title": "Amazon brings AI shopping assistant 'Alexa for Shopping' to India, launches AI tool to run sellers' daily tasks",
+    "url": "https://www.businesstoday.in/technology/news/story/amazon-brings-ai-shopping-assistant-alexa-for-shopping-to-india-launches-ai-tool-to-run-sellers-daily-tasks-572406-2026-12-10",
     "status": "evidence_question"
   },
   {
@@ -1887,6 +1971,12 @@
     "id": "radar-676de771cde1c6ab",
     "title": "AI购物吹了一整年，黑五交卷有点尬",
     "url": "https://www.cifnews.com/article/190584",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-c92a5c8dbc6fc3f3",
+    "title": "Data & AI Architect - Consumer Product Retail Job Details",
+    "url": "https://careers.capgemini.com/job/Gurgaon-Data-&-AI-Architect-Consumer-Product-Retail/1463745433/",
     "status": "evidence_question"
   },
   {
@@ -4212,6 +4302,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-48681ce07d195770",
+    "title": "Amazon draws 24% of retailer searches but 11% of AI shopping answers",
+    "url": "https://ppc.land/amazon-draws-24-of-retailer-searches-but-11-of-ai-shopping-answers/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-d4efb965060f5e90",
     "title": "ChatGPT杀入电商，中国卖家先别急着\"开店\"!",
     "url": "https://www.globalpod.cn/article/5294",
@@ -4587,6 +4683,12 @@
     "id": "radar-6536e86bb2b85a23",
     "title": "Amazon is reportedly moving forward with its 'World Product Graph' project, which aims to aggregate product information from around the world, as a countermeasure against AI shopping agents.",
     "url": "https://gigazine.net/gsc_news/en/20261116-amazon-world-product-graph/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-44c440879cf647cb",
+    "title": "Amazon plan: own world’s product data to fight AI shopping agents",
+    "url": "https://www.denvergazette.com/2026/11/16/amazon-plan-own-worlds-product-data-to-fight-ai-shopping-agents/",
     "status": "evidence_question"
   },
   {
@@ -7368,15 +7470,15 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-d74c7c7054d14df5",
-    "title": "“双11”大战提前启幕 头部电商借AI开辟竞争新维度",
-    "url": "https://www.stcn.com/article/detail/4223561.html",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-5780259901fc6e89",
     "title": "a16z Warned about \"Wallet Wars\": How AI Agents to Reshape Online Payments",
     "url": "https://incrypted.com/en/a16z-warned-about-wallet-wars-how-ai-agents-to-reshape-online-payments/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-d74c7c7054d14df5",
+    "title": "“双11”大战提前启幕 头部电商借AI开辟竞争新维度",
+    "url": "https://www.stcn.com/article/detail/4223561.html",
     "status": "evidence_question"
   },
   {
@@ -7476,12 +7578,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-23b4efdae880e033",
-    "title": "AI帮你盯降价，谷歌上线通用购物车",
-    "url": "https://m.sohu.com/a/1088449381_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-a70a0b9ba5bd8d91",
     "title": "亚马逊封锁Grok购物智能体，马斯克考虑打造电商竞争平台",
     "url": "https://timeline.sohu.com/news/UrHsvcyX7f",
@@ -7491,6 +7587,12 @@
     "id": "radar-f392344195c75ee2",
     "title": "What AI Shopping Agents Actually Do When They Start Buying Products on Your Behalf",
     "url": "https://www.aol.ca/articles/ai-shopping-agents-actually-start-200000000.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-23b4efdae880e033",
+    "title": "AI帮你盯降价，谷歌上线通用购物车",
+    "url": "https://m.sohu.com/a/1088449381_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
     "status": "evidence_question"
   },
   {
