@@ -1,5 +1,35 @@
 [
   {
+    "id": "radar-1c3be7c5e77c60c9",
+    "title": "一段复杂提示词都没写，我用豆包工作把一张商品图做成了上新海报",
+    "url": "https://www.woshipm.com/ai/6520849.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1502cb3469ae13ca",
+    "title": "Shopify (SHOP) Positioned as Primary Beneficiary as Commerce Expands Across AI-Enabled Channels",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-positioned-primary-beneficiary-161203762.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e8768ccc50479638",
+    "title": "What Is Walmart (WMT) Doing With AI To Predict Your Next Shopping Trip?",
+    "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-doing-ai-predict-180702789.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-e0fe973391a3730d",
+    "title": "Walmart Rolls Out AI Tools That Build Shopping Baskets and Auto-Replenish Essentials",
+    "url": "https://finance.biggo.com/news/986d0de2-a631-49b9-b9fe-08a2dd693417",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f8a0abde07a35706",
+    "title": "What Is Shopify (SHOP) Doing With Agentic Storefronts For AI Shopping?",
+    "url": "https://simplywall.st/stocks/us/software/nasdaq-shop/shopify/news/what-is-shopify-shop-doing-with-agentic-storefronts-for-ai-s",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-1bc5676a4eb1c0bd",
     "title": "How agentic commerce could shake out in 2027",
     "url": "https://www.modernretail.co/technology/how-agentic-commerce-could-shake-out-in-2027/",
@@ -18,15 +48,33 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-8204aa5f912aa709",
-    "title": "工信部发布风险提示：防范攻击篡改银企直联支付指令实施资金盗转",
-    "url": "https://www.ithome.com/1/050/384.htm",
+    "id": "radar-0970e6f2998490bb",
+    "title": "Agentic Payments Live Action: South Korea’s 2027 AX Shift, K-Agent Verification, and Fintech Security Hardening + Video",
+    "url": "https://undercodetesting.com/agentic-payments-live-action-south-koreas-2027-ax-shift-k-agent-verification-and-fintech-security-hardening-video/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-f0da8de02c1850eb",
+    "title": "韩国零售业加速布局AI购物服务 个人信息泄露频发引发数据安全担忧",
+    "url": "https://www.jpchinapress.com/static/content/SS/2026-12-31/1588358263514374144.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-edc03dc387297c55",
+    "title": "AI抢入口，即时零售抢供给：互联网巨头进入效率竞争时代",
+    "url": "https://cj.sina.com.cn/articles/view/2853016445/aa0d937d02001a4yl",
     "status": "evidence_question"
   },
   {
     "id": "radar-230c522bd5b428f4",
     "title": "Beyond product recommendations to shopping... Retail industry ramps up AI capabilities for the new year",
     "url": "https://www.mt.co.kr/en/living/2026/12/31/2026123014003877780",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-97842c69401f8df6",
+    "title": "AI截流电商流量：59．4％的消费者为何不再搜索- 科技商业",
+    "url": "https://businesstimescn.com/articles/635783.html",
     "status": "evidence_question"
   },
   {
@@ -69,6 +117,12 @@
     "id": "radar-0cf4481ab3caf733",
     "title": "Everli Builds Agent-Ready Grocery Platform as AI Shopping Race Heats Up",
     "url": "https://finance.biggo.com/news/ef892f7b-10db-4bdc-b4cf-9c9201965327",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-6f09c0b4933d5f58",
+    "title": "电商 AI 购物助手：2027 虚拟试穿技术指南",
+    "url": "https://www.perfectcorp.com/zh-cn/business/blog/commerce/ai-shopping-assistant-for-ecommerce",
     "status": "evidence_question"
   },
   {
@@ -375,12 +429,6 @@
     "id": "radar-122a013ffa8587e7",
     "title": "Infobip：AI智能体将成为购物的重要组成部分",
     "url": "https://www.citnews.com.cn/news/226125",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-cee58babacc74f92",
-    "title": "2026’s biggest stories in online retail",
-    "url": "https://www.digitalcommerce360.com/2026/12/22/2026s-biggest-stories-in-online-retail/",
     "status": "evidence_question"
   },
   {
@@ -939,6 +987,12 @@
     "id": "radar-40a1ef715060ce87",
     "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-8a136c364528221f",
+    "title": "5 ecommerce trends retailers should watch from the 2026 holiday shopping season",
+    "url": "https://www.digitalcommerce360.com/2026/12/18/ecommerce-trends-holiday-shopping-season/",
     "status": "evidence_question"
   },
   {
@@ -1512,12 +1566,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-5b347c79224c2946",
-    "title": "Ecommerce’s Bot Traffic Dilemma",
-    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-c1fc94dd31eaf6c9",
     "title": "American Express plugs its offers into ChatGPT's shopping conversations",
     "url": "https://ppc.land/american-express-plugs-its-offers-into-chatgpts-shopping-conversations/",
@@ -1749,6 +1797,12 @@
     "id": "radar-a6f2d27514b219c7",
     "title": "S&C Global Network - AI - Retail - Consultant",
     "url": "https://www.accenture.com/sk-en/careers/jobdetails?id=R00303585_en",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-c8c18a36df6a1ef3",
+    "title": "Competitive Agentic Shopping May Hurt Consumers",
+    "url": "https://arxiv.org/abs/2612.49572v1",
     "status": "evidence_question"
   },
   {
@@ -3270,6 +3324,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-3ef7d2ec1953d32f",
+    "title": "AI Shopping Agents: 4 Sites Limit Them, 2 Open the Door",
+    "url": "https://shattered.io/ai-shopping-agents-amazon-ebay-united-kohls-limit-walmart-sephora-open-nov-28/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-8d8064326161b73b",
     "title": "Shopify Adds Payment Proof to AI Chargeback Responses",
     "url": "https://wisevoter.com/world/2026/11/27/shopify-chargeback-responses-ai-agent-orders",
@@ -3381,6 +3441,12 @@
     "id": "radar-e83f8639f914a0c6",
     "title": "AI Black Friday Shopping: 59% Plan It, Models Miss 42%",
     "url": "https://shattered.io/ai-black-friday-shopping-59-percent-plan-nrf-visa-models-miss-42-percent-nov-27/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-249a4efb5e3fdc31",
+    "title": "Black Friday Shoppers Turn to AI for Bargains but Still Prefer Buying Directly From Retailers",
+    "url": "https://www.fashiontimes.co.uk/european-shoppers-ai-black-friday-deals-1768685",
     "status": "evidence_question"
   },
   {
@@ -4695,6 +4761,18 @@
     "id": "radar-25aec1481660e895",
     "title": "欧美商家的AI应用，从工具减负到组织重构的三层分化",
     "url": "https://cloud.tencent.com/developer/article/2787824?policyId=1003",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-489caed9bb615182",
+    "title": "五款 AI 设计工具横向测评：从电商生图到工作流完整度",
+    "url": "https://news.mydrivers.com/1/1166/1166746.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-c5da1140b718932e",
+    "title": "泰国电商告别价格战！消费者转向品质与信任，AI 购物成新趋势",
+    "url": "https://www.thaiheadlines.com/195033/",
     "status": "evidence_question"
   },
   {
@@ -8574,6 +8652,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-90923df83ec2925c",
+    "title": "TikTok to add AI-powered discovery and one-click checkout",
+    "url": "https://www.retaildive.com/news/tiktok-ai-powered-discovery-one-click-checkout/832326/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-c7eb13a4fa584c3e",
     "title": "YouTube unveils AI creator tools, shopping features at annual event",
     "url": "https://interaksyon.philstar.com/trends-spotlights/2026/10/07/319703/youtube-ai-creator-tools-shopping-features-annual-event/",
@@ -9891,6 +9975,12 @@
     "id": "radar-993da951eaf07a24",
     "title": "How to make agentic commerce a reality for eCommerce businesses with Mirakl Agentic Activation",
     "url": "https://www.mirakl.com/blogs/agentic-commerce/how-to-make-agentic-commerce-a-reality-for-ecommerce-businesses-with-mirakl-agentic-activation/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-15b7e1ba6bd83ac9",
+    "title": "Agentic Commerce: What Happens When Your Next Customer Is an AI Agent",
+    "url": "https://startup.info/",
     "status": "evidence_question"
   },
   {
