@@ -1,5 +1,17 @@
 [
   {
+    "id": "radar-e766480436eacb00",
+    "title": "How Mexican Retailers Turn Returns Into Revenue With AI Exchanges",
+    "url": "https://mexicobusiness.news/ecommerce/news/how-mexican-retailers-turn-returns-revenue-ai-exchanges",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-1b3400261ebcc0b0",
+    "title": "Korean retailers deploy AI shopping assistants to advise customers",
+    "url": "https://biz.chosun.com/en/en-retail/2027/01/02/ASBLRHHOBVDY7KBLME3KLWTKVE/",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-1c3be7c5e77c60c9",
     "title": "一段复杂提示词都没写，我用豆包工作把一张商品图做成了上新海报",
     "url": "https://www.woshipm.com/ai/6520849.html",
@@ -27,6 +39,12 @@
     "id": "radar-f8a0abde07a35706",
     "title": "What Is Shopify (SHOP) Doing With Agentic Storefronts For AI Shopping?",
     "url": "https://simplywall.st/stocks/us/software/nasdaq-shop/shopify/news/what-is-shopify-shop-doing-with-agentic-storefronts-for-ai-s",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-a2965c9d65fa38a7",
+    "title": "Shoppers Trust AI Agents More Than Retailers, New Holiday Poll Finds",
+    "url": "https://wwd.com/sourcing-journal/industry-news/shoppers-trust-ai-agents-more-than-retailers-1239516202/",
     "status": "evidence_question"
   },
   {
@@ -162,6 +180,12 @@
     "status": "evidence_question"
   },
   {
+    "id": "radar-7d7b33100d477231",
+    "title": "零售日报：交个朋友AI营销能力产品化智能体工作台从内部提效走向规模化输出- 栏目",
+    "url": "https://www.ebrun.com/20261229/733635.shtml",
+    "status": "evidence_question"
+  },
+  {
     "id": "radar-c0497fc5f6ab45f7",
     "title": "AI powered shopping can help retailers and brands win time poor consumers, GlobalData research",
     "url": "https://retailtechinnovationhub.com/home/2026/12/28/ai-powered-shopping-can-help-retailers-and-brands-win-time-poor-consumers-globaldata-research",
@@ -243,6 +267,12 @@
     "id": "radar-03cd635aaf364376",
     "title": "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks",
     "url": "https://www.storyboard18.com/digital/amazon-rethinks-ai-shopping-strategy-opens-platform-to-third-party-agents-amid-meta-and-openai-talks-ws-l-117578.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-a409d71e18d46980",
+    "title": "2026年电商市场洞察报告：AI与新兴市场双引擎",
+    "url": "https://cloud.tencent.com/developer/article/2823025?policyId=1004",
     "status": "evidence_question"
   },
   {
@@ -429,6 +459,12 @@
     "id": "radar-122a013ffa8587e7",
     "title": "Infobip：AI智能体将成为购物的重要组成部分",
     "url": "https://www.citnews.com.cn/news/226125",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-cee58babacc74f92",
+    "title": "2026’s biggest stories in online retail",
+    "url": "https://www.digitalcommerce360.com/2026/12/22/2026s-biggest-stories-in-online-retail/",
     "status": "evidence_question"
   },
   {
@@ -987,12 +1023,6 @@
     "id": "radar-40a1ef715060ce87",
     "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-8a136c364528221f",
-    "title": "5 ecommerce trends retailers should watch from the 2026 holiday shopping season",
-    "url": "https://www.digitalcommerce360.com/2026/12/18/ecommerce-trends-holiday-shopping-season/",
     "status": "evidence_question"
   },
   {
@@ -1563,6 +1593,12 @@
     "id": "radar-7de098f996a51daf",
     "title": "Amex Offers in ChatGPT: a new commerce media channel",
     "url": "https://www.contentgrip.com/amex-offers-chatgpt-plugin/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5b347c79224c2946",
+    "title": "Ecommerce’s Bot Traffic Dilemma",
+    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
     "status": "evidence_question"
   },
   {
@@ -3645,6 +3681,12 @@
     "id": "radar-f2c4d4baaa258df5",
     "title": "Black Friday shopping: Can you trust AI for the best deals?",
     "url": "https://www.siasat.com/black-friday-shopping-can-you-trust-ai-for-the-best-deals-3587259/",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-a2780afbca8cbd1a",
+    "title": "AI in the Fashion Industry: 8 Ways Brands and Retailers Use It",
+    "url": "https://www.perfectcorp.com/business/blog/ai-clothes/ai-in-fashion-industry",
     "status": "evidence_question"
   },
   {
@@ -7686,12 +7728,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-b7a67b00de686af9",
-    "title": "I&P - GN - SONG - AI & Data - Commerce - Decision Science - Manager",
-    "url": "https://www.accenture.com/in-en/careers/jobdetails?id=R00318136_en",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-697aa93b4fb68b14",
     "title": "小红书的AI，开始和自己的生意算账|Dots|钛媒体|模型|笔记|商品",
     "url": "https://finance.sina.cn/stock/jdts/2026-10-18/detail-inivrers1088619.d.html?oid=%F0%9F%87%A8%F0%9F%8E%A0%40kkddyy88%E2%AC%9B%E2%8F%A3%EC%A6%9D%EA%B1%B0%EC%9E%90%EB%A3%8C%EC%88%98%EC%A7%91+%ED%83%90%EC%A0%95%EC%82%AC%EB%AC%B4%EC%86%8C%F0%9F%93%96%ED%86%B5%EC%9E%A5%EC%9E%85%EC%B6%9C%EA%B8%88%EB%82%B4%EC%97%AD+%EC%88%98%EC%A0%95%EC%97%85%EC%B2%B4%E2%87%AA%ED%96%89%EB%B0%A9%EC%A1%B0%EC%82%AC+%EC%A4%91%EA%B0%9C%EC%86%8C%F0%9F%A6%AC&vt=4",
@@ -7728,12 +7764,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-4273eea168d4387d",
-    "title": "“你有没有想过来我手下工作？”……预订、支付样样在行，“AI秘书时代”",
-    "url": "https://www.mk.co.kr/cn/business/12178685",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-29fcfb7004de0c35",
     "title": "AI Raises Concerns Over Personalized Retail Pricing",
     "url": "https://suaragarut.id/en/ai-personalized-retail-pricing",
@@ -7749,6 +7779,12 @@
     "id": "radar-fd3613f95c4c9a99",
     "title": "1688全面接入AI工作台Accio，AI帮商家做生意的时代要来了",
     "url": "https://timeline.sohu.com/news/NHCqFWRLp4",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-4273eea168d4387d",
+    "title": "“你有没有想过来我手下工作？”……预订、支付样样在行，“AI秘书时代”",
+    "url": "https://www.mk.co.kr/cn/business/12178685",
     "status": "evidence_question"
   },
   {
@@ -7770,27 +7806,27 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-5780259901fc6e89",
-    "title": "a16z Warned about \"Wallet Wars\": How AI Agents to Reshape Online Payments",
-    "url": "https://incrypted.com/en/a16z-warned-about-wallet-wars-how-ai-agents-to-reshape-online-payments/",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-d74c7c7054d14df5",
     "title": "“双11”大战提前启幕 头部电商借AI开辟竞争新维度",
     "url": "https://www.stcn.com/article/detail/4223561.html",
     "status": "evidence_question"
   },
   {
-    "id": "radar-5c16a0fa5aa8ef04",
-    "title": "How American Retailers Are Using AI to Personalise Shopping",
-    "url": "https://businessnewsthisweek.com/technology/how-american-retailers-are-using-ai-to-personalise-shopping/",
+    "id": "radar-5780259901fc6e89",
+    "title": "a16z Warned about \"Wallet Wars\": How AI Agents to Reshape Online Payments",
+    "url": "https://incrypted.com/en/a16z-warned-about-wallet-wars-how-ai-agents-to-reshape-online-payments/",
     "status": "evidence_question"
   },
   {
     "id": "radar-6b14a7406b89e1b0",
     "title": "How Small Businesses, Banks, and Fintechs Can Implement Agentic Payments",
     "url": "https://www.analyticsinsight.net/artificial-intelligence/agentic-ai/how-small-businesses-banks-and-fintechs-can-implement-agentic-payments",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-5c16a0fa5aa8ef04",
+    "title": "How American Retailers Are Using AI to Personalise Shopping",
+    "url": "https://businessnewsthisweek.com/technology/how-american-retailers-are-using-ai-to-personalise-shopping/",
     "status": "evidence_question"
   },
   {
@@ -7818,12 +7854,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-496f7be93f91e55d",
-    "title": "Amazon Stocks Fall Although Bee Devices Open a New AI Shopping Channel",
-    "url": "https://www.tradingview.com/news/gurufocus:2f9f9d653094b:0-amazon-stocks-fall-although-bee-devices-open-a-new-ai-shopping-channel/",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-5f601212d66ab8f0",
     "title": "What Is PayPal Holdings (PYPL) Gaining From Its First Major AI Commerce Rollout?",
     "url": "https://finance.yahoo.com/technology/ai/articles/paypal-holdings-pypl-gaining-first-211155808.html",
@@ -7845,6 +7875,12 @@
     "id": "radar-2a0dc471e8ec365c",
     "title": "Google's Universal Cart Launches New Shopping Tool Powered by Gemini AI—What Are Its Features?",
     "url": "https://www.techtimes.com/articles/329147/20261016/googles-universal-cart-launches-new-shopping-tool-powered-gemini-ai-what-are-its-features.htm",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-496f7be93f91e55d",
+    "title": "Amazon Stocks Fall Although Bee Devices Open a New AI Shopping Channel",
+    "url": "https://www.tradingview.com/news/gurufocus:2f9f9d653094b:0-amazon-stocks-fall-although-bee-devices-open-a-new-ai-shopping-channel/",
     "status": "evidence_question"
   },
   {
@@ -7896,12 +7932,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-9e980f156c48bcdc",
-    "title": "抢攻双十一 千问办公上线“电商版”",
-    "url": "https://m.sohu.com/a/1088395017_120044912?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-ec3a3b7f532ea642",
     "title": "千问办公近日发布电商版，目前已开启邀测",
     "url": "https://news.qq.com/rain/a/20261016A0BRZS00",
@@ -7917,6 +7947,12 @@
     "id": "radar-60f07fae8593e9fc",
     "title": "双11实测AI导购：天猫不帮忙盯降价，京东不知大促开始",
     "url": "https://t.cj.sina.com.cn/articles/view/9171525735/222aa606700103iss2",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-9e980f156c48bcdc",
+    "title": "抢攻双十一 千问办公上线“电商版”",
+    "url": "https://m.sohu.com/a/1088395017_120044912?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
     "status": "evidence_question"
   },
   {
@@ -8016,12 +8052,6 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-0e64a9e8c5be8a52",
-    "title": "10月15日电商早报：千问办公发布电商版开启邀测；亚马逊美国站10月15日起收旺季配送费- 栏目",
-    "url": "https://m.ebrun.com/714456.html",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-f84a05f5a400186c",
     "title": "Glance and PayPal Bring AI-Powered Shopping and Checkout to Tens of Millions of U.S. Consumers",
     "url": "https://finance.yahoo.com/technology/ai/articles/glance-paypal-bring-ai-powered-150200338.html",
@@ -8079,6 +8109,12 @@
     "id": "radar-fd2a5b4f8a8b5b4b",
     "title": "Shopify Opens Its Catalog and Checkout to Any AI Agent",
     "url": "https://www.thekeyword.co/news/shopify-shop-mcp-agent-checkout",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-0e64a9e8c5be8a52",
+    "title": "10月15日电商早报：千问办公发布电商版开启邀测；亚马逊美国站10月15日起收旺季配送费- 栏目",
+    "url": "https://m.ebrun.com/714456.html",
     "status": "evidence_question"
   },
   {
@@ -8151,12 +8187,6 @@
     "id": "radar-d11aa3c727b38596",
     "title": "Your AI shopping assistant may be quoting prices stores never posted",
     "url": "https://www.thenews.com.pk/latest/1419872-your-ai-shopping-assistant-may-be-quoting-prices-stores-never-posted",
-    "status": "evidence_question"
-  },
-  {
-    "id": "radar-77ed0818dc183933",
-    "title": "千问办公电商版发布：AI to B的深水区，从电商开始|21世纪经济报道|Agent|Qwen|双11|陈宇森",
-    "url": "https://finance.sina.cn/stock/jdts/2026-10-14/detail-inivfmyx7542315.d.html?vt=4",
     "status": "evidence_question"
   },
   {
@@ -8244,9 +8274,9 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-fa8263b1b94b6b54",
-    "title": "刚刚，千问办公发布千问办公电商版！",
-    "url": "http://www.iheima.com/article-402956.html",
+    "id": "radar-77ed0818dc183933",
+    "title": "千问办公电商版发布：AI to B的深水区，从电商开始|21世纪经济报道|Agent|Qwen|双11|陈宇森",
+    "url": "https://finance.sina.cn/stock/jdts/2026-10-14/detail-inivfmyx7542315.d.html?vt=4",
     "status": "evidence_question"
   },
   {
@@ -8349,6 +8379,12 @@
     "id": "radar-434ba19b3cd6acf7",
     "title": "传阿里百人团队开发千问办公电商版，拟双十一预售前夕发布",
     "url": "http://www.iheima.com/article-402937.html",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-fa8263b1b94b6b54",
+    "title": "刚刚，千问办公发布千问办公电商版！",
+    "url": "http://www.iheima.com/article-402956.html",
     "status": "evidence_question"
   },
   {
@@ -8958,15 +8994,15 @@
     "status": "evidence_question"
   },
   {
-    "id": "radar-01f7d0c209546696",
-    "title": "移卡YeahPay参加Stripe行业论坛：AI重塑商业链路，支付平台角色加速演进",
-    "url": "https://news.qq.com/rain/a/20260929A05L9R00",
-    "status": "evidence_question"
-  },
-  {
     "id": "radar-a3221813e1c3c355",
     "title": "Shopify lets AI agents complete checkout via WebMCP",
     "url": "https://thepaypers.com/payments/news/shopify-extends-webmcp-support-to-checkout-for-ai-agents",
+    "status": "evidence_question"
+  },
+  {
+    "id": "radar-01f7d0c209546696",
+    "title": "移卡YeahPay参加Stripe行业论坛：AI重塑商业链路，支付平台角色加速演进",
+    "url": "https://news.qq.com/rain/a/20260929A05L9R00",
     "status": "evidence_question"
   },
   {
